@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问</title><link>https://www.chinanews.com.cn/cj/2026/12-12/10747502.shtml</link><description>
+　　问：有消息人士表示，商务部近期约谈了通用汽车等美国车企，能否介绍有关情况？</description>
+<pubDate>Sat, 12 Dec 2026 18:28:10 +0800</pubDate>
+</item>
+<item><title>“回到废墟上的家”</title><link>https://www.chinanews.com.cn/gj/2026/12-12/10747501.shtml</link><description>
+　　作者：李知默</description>
+<pubDate>Sat, 12 Dec 2026 18:25:00 +0800</pubDate>
+</item>
+<item><title>习近平主席赴美国出席二十国集团领导人峰会前瞻</title><link>https://www.chinanews.com.cn/gn/2026/12-12/10747483.shtml</link><description>
+
+　　应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。</description>
+<pubDate>Sat, 12 Dec 2026 18:13:09 +0800</pubDate>
+</item>
+<item><title>警方通报“国家电网招聘考试试题疑似泄题”：立案调查</title><link>https://www.chinanews.com.cn/sh/2026/12-12/10747494.shtml</link><description>
+　　中新网12月12日电 据武汉市东湖新技术开发区公安分局官方微博消息，12月12日，武汉市东湖新技术开发区公安分局发布警情通报：12月8日，国家电网有限公司到东湖新技术开发区公安分局报案称，其招聘考试试题疑似泄题。武汉市东湖新技术开发区公安分局迅速开展立案调查，将对相关涉案人员严格依法处理。</description>
+<pubDate>Sat, 12 Dec 2026 18:12:21 +0800</pubDate>
+</item>
+<item><title>直播海报：南京大屠杀死难者国家公祭日：勿忘国殇 以史砺行</title><link>https://www.chinanews.com.cn/gn/2026/12-12/10747496.shtml</link><description>
+</description>
+<pubDate>Sat, 12 Dec 2026 18:09:23 +0800</pubDate>
+</item>
+<item><title>塞尔维亚一军工厂爆炸“几乎被夷为平地” 已确认一名消防员殉职、700余人受伤</title><link>https://www.chinanews.com.cn/gj/2026/12-12/10747479.shtml</link><description>
+　　中新网北京12月12日电  据塞尔维亚广播电视台报道，12月12日凌晨，塞尔维亚首都贝尔格莱德西南约20公里处的巴里奇地区一家军工厂发生剧烈爆炸，已造成700多人受伤，当地居民已被疏散。</description>
+<pubDate>Sat, 12 Dec 2026 17:54:42 +0800</pubDate>
+</item>
+<item><title>2026年中央经济工作会议侧记</title><link>https://www.chinanews.com.cn/gn/2026/12-12/10747459.shtml</link><description>
+　　新华社北京12月12日电#8195;题：“确保经济工作始终沿着正确方向稳步前进”——2026年中央经济工作会议侧记</description>
+<pubDate>Sat, 12 Dec 2026 17:52:32 +0800</pubDate>
+</item>
+<item><title>国家电网通报“招考撞题”：已报案，将重新组织电工类招考</title><link>https://www.chinanews.com.cn/sh/2026/12-12/10747492.shtml</link><description>
+　　中新网12月12日电 据国家电网官网消息，国家电网有限公司12月12日发布情况通报。通报称，近日，网传“某教育培训机构题库试题与国家电网招聘考试试题部分重合”。国家电网有限公司高度重视，对违反考试公平现象零容忍，立即组织开展核查，在发现2027年第一批招聘考试中的电工类本科专业试卷部分试题与网传题库试题存在相似情况后，立即向公安机关报案。</description>
+<pubDate>Sat, 12 Dec 2026 17:49:08 +0800</pubDate>
+</item>
+<item><title>北京：托班老师同台比拼“带娃” 考的都是日常功夫</title><link>https://www.chinanews.com.cn/tp/2026/12-12/10747484.shtml</link><description>
+
+12月12日，北京，通州区2026年教育系统托育职业技能竞赛——托班教师“回应性照护”实践能力交流与展示活动举办，41名一线托班老师比拼带娃技能。中新社记者 杨可佳 摄
+
+12月12日，北京，通州区2026年教育系统托育职业技能竞赛——托班教师“回应性照护”实践能力交流与展示活动举办，41名一线托班老师比拼带娃技能。中新社记者 杨可佳 摄
+
+12月12日，北京，通州区2026年教育系统托育职业技能竞赛——托班教师“回应性照护”实践能力交流与展示活动举办，41名一线托班老师比拼带娃技能。中新社记者 杨可佳 摄
+
+12月12日，北京，通州区2026年教育系统托育职业技能竞赛——托班教师“回应性照护”实践能力交流与展示活动举办，41名一线托班老师比拼带娃技能。中新社记者 杨可佳 摄
+
+12月12日，北京，通州区2026年教育系统托育职业技能竞赛——托班教师“回应性照护”实践能力交流与展示活动举办，41名一线托班老师比拼带娃技能。中新社记者 杨可佳 摄
+
+12月12日，北京，通州区2026年教育系统托育职业技能竞赛——托班教师“回应性照护”实践能力交流与展示活动举办，41名一线托班老师比拼带娃技能。中新社记者 杨可佳 摄
+
+12月12日，北京，通州区2026年教育系统托育职业技能竞赛——托班教师“回应性照护”实践能力交流与展示活动举办，41名一线托班老师比拼带娃技能。中新社记者 杨可佳 摄</description>
+<pubDate>Sat, 12 Dec 2026 17:43:48 +0800</pubDate>
+</item>
+<item><title>2026“智创未来”福建文旅高质量发展研讨活动在泉州举办</title><link>https://www.chinanews.com.cn/edu/2026/12-12/10747490.shtml</link><description>
+　　中新网泉州12月12日电 (记者 孙虹)2026智创未来福建文旅高质量发展研讨活动12日在福建泉州举办，与会专家学者围绕福建文旅发展对策、闽式生活赋能文旅发展、政产学研用融合发展与研究联盟的职责担当等议题展开深入研讨，为福建文旅经济高质量发展凝聚智慧、贡献对策。</description>
+<pubDate>Sat, 12 Dec 2026 17:41:50 +0800</pubDate>
+</item>
+<item><title>河南柘城：人造金刚石生产忙</title><link>https://www.chinanews.com.cn/tp/2026/12-12/10747482.shtml</link><description>
+
+图为工人操作六面顶压机放置合成块。  李恒 摄  
+
+12月11日，河南柘城惠丰钻石股份有限公司人造金刚石生产车间内，工人在生产线上加紧作业。柘城被誉为“中国钻石之都”，现有超硬材料及配套企业307家，年产金刚石单晶60亿克拉、培育钻石1200万克拉。李恒 摄  
+
+12月11日，河南柘城惠丰钻石股份有限公司人造金刚石生产车间内，工人在生产线上加紧作业。柘城被誉为“中国钻石之都”，现有超硬材料及配套企业307家，年产金刚石单晶60亿克拉、培育钻石1200万克拉。  李恒 摄  
+
+12月11日，河南柘城惠丰钻石股份有限公司人造金刚石生产车间内，工人在生产线上加紧作业。柘城被誉为“中国钻石之都”，现有超硬材料及配套企业307家，年产金刚石单晶60亿克拉、培育钻石1200万克拉。  李恒 摄  
+
+图为工人操作六面顶压机放置合成块。  李恒 摄  </description>
+<pubDate>Sat, 12 Dec 2026 17:41:46 +0800</pubDate>
+</item>
+<item><title>（乡村行·看振兴）浙江乡村拔河邀请赛三进畲族镇 一根绳拉旺乡村产业</title><link>https://www.chinanews.com.cn/ty/2026/12-12/10747489.shtml</link><description>
+　　中新网丽水12月12日电(胡丰盛 黄晓俊)冬日寒意渐浓，浙江省丽水市老竹畲族镇却是热火朝天、人声鼎沸。12月11日至13日，由浙江省社会体育指导中心、浙江省民族宗教研究服务中心主办的2026浙江省乡村拔河邀请赛在这里举行，来自该省11个地市的18支乡村代表队以绳会友、聚力争锋。</description>
+<pubDate>Sat, 12 Dec 2026 17:40:20 +0800</pubDate>
+</item>
+<item><title>柬埔寨吊销或暂停全国49家赌场营业执照</title><link>https://www.chinanews.com.cn/gj/2026/12-12/10747476.shtml</link><description>
+　　中新网金边12月12日电 (张堰林 杨强)柬埔寨商业博彩管理委员会秘书处当地时间11日发布公告称，截至今年11月30日，该委员会决定吊销全国22家赌场的营业执照，并暂停27家赌场的营业执照。</description>
+<pubDate>Sat, 12 Dec 2026 17:39:06 +0800</pubDate>
+</item>
+<item><title>2026柬埔寨中文教育年终工作交流会在金边举行</title><link>https://www.chinanews.com.cn/hr/2026/12-12/10747488.shtml</link><description>
+　　中新网金边12月12日电 (张堰林)2026柬埔寨中文教育年终工作交流会11日在中国驻柬埔寨大使馆举行。会议围绕2026世界中文大会“中文，不止于语言”主题，梳理柬埔寨中文教育和“汉语桥”赛事年度工作，部署2027年重点任务。中国驻柬埔寨大使馆教育事务负责人王辉主持会议。</description>
+<pubDate>Sat, 12 Dec 2026 17:39:00 +0800</pubDate>
+</item>
+<item><title>2026人才势能大会在沪举行 共探AI时代人才发展新路径</title><link>https://www.chinanews.com.cn/sh/2026/12-12/10747487.shtml</link><description>
+　　中新网上海12月12日电(范宇斌)11日，上海MOMENTUM2026人才势能大会在上海模速空间举行。大会汇聚来自全球知名企业、高校、人力资源领域的管理者、专家及行业代表，围绕人工智能驱动下的人力资源变革、产业人才战略、人才供需与未来就业等热点议题展开深入探讨。</description>
+<pubDate>Sat, 12 Dec 2026 17:37:01 +0800</pubDate>
+</item>
+<item><title>全球首艘11.4万吨阿芙拉型甲醇双燃料油船在扬州首航出境</title><link>https://www.chinanews.com.cn/cj/2026/12-12/10747486.shtml</link><description>
+　　中新网扬州12月12日电 (徐珊珊 杨庆林)12月12日，由我国自主研发建造的全球首艘11.4万吨阿芙拉型甲醇双燃料油船“赋能北京”轮，从扬州中远海运重工有限公司码头启航前往韩国，开启首航之旅。</description>
+<pubDate>Sat, 12 Dec 2026 17:36:53 +0800</pubDate>
+</item>
+<item><title>把混凝土变浪漫：奥斯卡·尼迈耶“流动的曲线”首次亮相北京</title><link>https://www.chinanews.com.cn/cul/2026/12-12/10747481.shtml</link><description>
+　　中新网北京12月12日电 (记者 应妮)“诗意的混凝土乌托邦：奥斯卡·尼迈耶建筑中国展”12日在北京嘉德艺术中心向公众开放。这是尼迈耶大型建筑专题展首次来到中国内地，也是“中巴文化年”重点文化交流项目。</description>
+<pubDate>Sat, 12 Dec 2026 17:36:47 +0800</pubDate>
+</item>
+<item><title>“搜妙创真·王心刚中国画作品展”启幕</title><link>https://www.chinanews.com.cn/cul/2026/12-12/10747480.shtml</link><description>
+　　中新网天津12月12日电 “搜妙创真·王心刚中国画作品展”日前在天津美术学院美术馆开幕。展出的60幅王心刚近作，被认为是对艺术家十余年艺术转型的学术梳理。</description>
+<pubDate>Sat, 12 Dec 2026 17:35:25 +0800</pubDate>
+</item>
+<item><title>小说如河流经人间 黎紫书2026年中国行收官</title><link>https://www.chinanews.com.cn/cul/2026/12-12/10747478.shtml</link><description>
+　　中新网北京12月12日电(记者 高凯)马来西亚华人作家黎紫书日前在南宁结束最后一场分享活动，其为期五十天的2026年中国行也迎来正式收官。</description>
+<pubDate>Sat, 12 Dec 2026 17:30:21 +0800</pubDate>
+</item>
+<item><title>哈尔滨冰雪大世界与迪士尼中国联名推出“冰雪奇缘”主题雪糕</title><link>https://www.chinanews.com.cn/sh/2026/12-12/10747477.shtml</link><description>
+　　中新网哈尔滨12月12日电 (记者 王琳)哈尔滨冰雪大世界于12日发布消息，今年冬天，该景区将与华特迪士尼(中国)有限公司合作打造冰雪奇缘主题区域，并在园区内推出限定款冰雪奇缘主题雪糕。</description>
+<pubDate>Sat, 12 Dec 2026 17:30:01 +0800</pubDate>
+</item>
+<item><title>第十六届中国航展飞行表演精彩纷呈</title><link>https://www.chinanews.com.cn/tp/2026/12-12/10747475.shtml</link><description>
+
+图为阿联酋“骑士”飞行表演队进行飞行表演。中新社记者 陈骥旻 摄  
+
+图为阿联酋“骑士”飞行表演队进行飞行表演。中新社记者 陈骥旻 摄  
+
+图为中国空军运-20B进行飞行表演。中新社记者 陈骥旻 摄  
+
+图为中国空军歼-20A完成飞行表演后降落至停机坪，飞行员向观众挥手致意。中新社记者 陈骥旻 摄  
+
+图为中国空军歼-20A完成飞行表演后滑入停机坪。中新社记者 陈骥旻 摄  
+
+图为中国空军歼-35A进行飞行表演。中新社记者 陈骥旻 摄  
+
+图为中国空军歼-35A完成飞行表演后滑入停机坪。中新社记者 陈骥旻 摄  </description>
+<pubDate>Sat, 12 Dec 2026 17:29:47 +0800</pubDate>
+</item>
+<item><title>美籍华人鲁照宁捐赠南京大屠杀史料二十载：对真相的打捞永不停止</title><link>https://www.chinanews.com.cn/hr/2026/12-12/10747470.shtml</link><description>
+　　中新社南京12月12日电 (记者 朱晓颖)在2026年南京大屠杀死难者国家公祭日将近之际，美籍华人鲁照宁一如既往将他搜集到的文物资料分别捐赠给多地纪念馆。据侵华日军南京大屠杀遇难同胞纪念馆(下称“纪念馆”)统计，2004年以来，鲁照宁已累计向该馆捐赠各类文物资料2360余件，并向南京抗日航空烈士纪念馆、江苏淮安张纯如纪念馆、中国人民抗日战争纪念馆等处多次捐赠。</description>
+<pubDate>Sat, 12 Dec 2026 17:29:17 +0800</pubDate>
+</item>
+<item><title>太锡铁路河北段进入铺轨施工阶段</title><link>https://www.chinanews.com.cn/cj/2026/12-12/10747468.shtml</link><description>
+　　中新网石家庄12月12日电 (艾广德 董策 国为民)12月12日，在太锡铁路塞北管理区站外，随着铺轨机组将首对500米长钢轨平稳精准铺设在道床上，太锡铁路河北段正式进入铺轨施工阶段。</description>
+<pubDate>Sat, 12 Dec 2026 17:28:23 +0800</pubDate>
+</item>
+<item><title>广珠（澳）高铁鹤洲至横琴段正式开工</title><link>https://www.chinanews.com.cn/dwq/2026/12-12/10747466.shtml</link><description>
+　　中新网珠海12月12日电 (记者 邓媛雯)广珠(澳)高铁鹤洲至横琴段12日正式开工，预计2031年建成通车。随着工程启动，琴澳居民从横琴乘高铁通达全国的愿景，正一步步成为现实。</description>
+<pubDate>Sat, 12 Dec 2026 17:28:17 +0800</pubDate>
+</item>
+<item><title>湖北遭强低温雨雪冰冻天气 多部门出台应急措施</title><link>https://www.chinanews.com.cn/sh/2026/12-12/10747465.shtml</link><description>
+　　中新网武汉12月12日电 (记者 武一力)记者12日从湖北省防办获悉，12日凌晨至15日，湖北省将有一轮强低温雨雪冰冻过程。整个过程持续时间一周以上，最大积雪深度可达25厘米以上，致灾风险高。</description>
+<pubDate>Sat, 12 Dec 2026 17:28:15 +0800</pubDate>
+</item>
+<item><title>在阿斯塔纳，品中餐里的“百味”中国</title><link>https://www.chinanews.com.cn/ydyl/2026/12-12/10747464.shtml</link><description>
+　　【中亚专线】在阿斯塔纳，品中餐里的“百味”中国</description>
+<pubDate>Sat, 12 Dec 2026 17:27:31 +0800</pubDate>
+</item>
+<item><title>雄安“未来农业”的三块试验田：让“会种地”变“慧种地”</title><link>https://www.chinanews.com.cn/sh/2026/12-12/10747463.shtml</link><description>
+　　中新社河北雄安12月12日电 题：雄安“未来农业”的三块试验田：让“会种地”变“慧种地”</description>
+<pubDate>Sat, 12 Dec 2026 17:27:25 +0800</pubDate>
+</item>
+<item><title>中国科研团队发现油菜多性状协同改良新路径</title><link>https://www.chinanews.com.cn/gn/2026/12-12/10747462.shtml</link><description>
+　　中新社武汉12月12日电 (梁婷 张惠雯)中国农业科学院油料作物研究所油料作物分子改良理论与技术创新团队，在国际上首次将油菜近缘植物的一个转录因子基因导入油菜，实现了通过单基因调控促进油菜生长发育、产量、品质和抗逆性等，破解油菜多性状协同改良的技术瓶颈。</description>
+<pubDate>Sat, 12 Dec 2026 17:26:29 +0800</pubDate>
+</item>
+<item><title>江西省委原常委、宣传部原部长卢小青接受审查调查</title><link>https://www.chinanews.com.cn/gn/2026/12-12/10747472.shtml</link><description>
+　　中新网12月12日电 据中央纪委国家监委网站消息，江西省委原常委、宣传部原部长卢小青涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。</description>
+<pubDate>Sat, 12 Dec 2026 17:18:40 +0800</pubDate>
+</item>
+<item><title>第三届“西部青训杯”青少年足球交流赛在江西赣州开赛</title><link>https://www.chinanews.com.cn/tp/2026/12-12/10747473.shtml</link><description>
+
+图为赣州U14男子足球队(红衣)球员在比赛中。中新社记者 刘力鑫 摄
+
+图为赣州U14男子足球队(红衣)和通辽U14男子足球队(白衣)比赛现场。中新社记者 刘力鑫 摄
+
+图为凉山U14男子足球队(白衣)和伊犁U14男子足球队(红衣)比赛现场。中新社记者 刘力鑫 摄
+
+图为伊犁U14男子足球队(红衣)和凉山U14男子足球队(白衣)比赛现场。中新社记者 刘力鑫 摄
+
+图为伊犁U14男子足球队(红衣)和凉山U14男子足球队(白衣)比赛现场。中新社记者 刘力鑫 摄
+
+图为凉山U14男子足球队(白衣)和伊犁U14男子足球队(红衣)比赛现场。中新社记者 刘力鑫 摄
+
+图为伊犁U14男子足球队(红衣)和凉山U14男子足球队(白衣)比赛现场。中新社记者 刘力鑫 摄
+
+图为伊犁U14男子足球队(红衣)和凉山U14男子足球队(白衣)比赛现场。中新社记者 刘力鑫 摄
+
+图为赣州U14女子足球队(红衣)和桂林U14女子足球队(白衣)比赛现场。中新社记者 刘力鑫 摄
+
+图为赣州U14女子足球队(红衣)和桂林U14女子足球队(白衣)比赛现场。中新社记者 刘力鑫 摄
+
+图为赣州U14女子足球队(红衣)和桂林U14女子足球队(白衣)比赛现场。中新社记者 刘力鑫 摄
+
+图为志丹U14女子足球队(白衣)和伊犁U14女子足球队(红衣)比赛现场。中新社记者 刘力鑫 摄</description>
+<pubDate>Sat, 12 Dec 2026 17:16:56 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
