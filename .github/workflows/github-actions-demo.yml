@@ -1,18 +1,59 @@
-name: GitHub Actions Demo
-run-name: ${{ github.actor }} is testing out GitHub Actions 🚀
-on: [push]
+name: Fetch China News RSS Every 10 Minutes
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: china-news-rss
+  cancel-in-progress: false
+
 jobs:
-  Explore-GitHub-Actions:
+  fetch-rss:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "🎉 The job was automatically triggered by a ${{ github.event_name }} event."
-      - run: echo "🐧 This job is now running on a ${{ runner.os }} server hosted by GitHub!"
-      - run: echo "🔎 The name of your branch is ${{ github.ref }} and your repository is ${{ github.repository }}."
-      - name: Check out repository code
-        uses: actions/checkout@v6
-      - run: echo "💡 The ${{ github.repository }} repository has been cloned to the runner."
-      - run: echo "🖥️ The workflow is now ready to test your code on the runner."
-      - name: List files in the repository
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Fetch RSS and save with timestamp
+        shell: bash
         run: |
-          ls ${{ github.workspace }}
-      - run: echo "🍏 This job's status is ${{ job.status }}."
+          set -euo pipefail
+
+          mkdir -p rss
+          timestamp=$(date -u '+%Y%m%d-%H%M%S')
+          output="rss/${timestamp}.txt"
+
+          curl --fail --location --retry 3 \
+            --user-agent "GitHub-Actions-RSS-Fetcher/1.0" \
+            "https://www.chinanews.com.cn/rss/scroll-news.xml" \
+            --output "${output}"
+
+          if [[ ! -s "${output}" ]]; then
+            echo "Downloaded RSS file is empty"
+            exit 1
+          fi
+
+          echo "Saved RSS response to ${output}"
+
+      - name: Commit and push RSS file
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rss/*.txt
+
+          if git diff --cached --quiet; then
+            echo "No RSS file to commit"
+            exit 0
+          fi
+
+          git commit -m "Add RSS snapshot $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
