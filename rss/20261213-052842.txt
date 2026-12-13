@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>原创民族歌剧《呼兰清知府》在哈尔滨首演</title><link>https://www.chinanews.com.cn/cul/2026/12-13/10747779.shtml</link><description>
+　　中新网哈尔滨12月13日电 (刘述波 刘锡菊)12日晚，由黑龙江省歌舞剧院打造的原创民族歌剧《呼兰清知府》在哈尔滨首演。该剧以历史人物为载体、民族歌剧为媒介、廉洁文化为内核，让传统勤廉文化可感可触、入脑入心，既是对龙江百年人文历史的回望与致敬，更是新时代弘扬清风正气、传递正能量、推进廉洁文化建设的生动文艺实践。</description>
+<pubDate>Sun, 13 Dec 2026 13:21:22 +0800</pubDate>
+</item>
+<item><title>2026年第五届全国游泳城市系列赛在山东青岛收官</title><link>https://www.chinanews.com.cn/ty/2026/12-13/10747777.shtml</link><description>
+　　中新网青岛12月13日电 (王禹)2026年第五届全国游泳城市系列赛(青岛站)13日在位于青岛市崂山区的青岛国信体育中心游泳跳水馆落下帷幕。至此，本届系列赛正式收官。</description>
+<pubDate>Sun, 13 Dec 2026 13:20:40 +0800</pubDate>
+</item>
+<item><title>德语原版音乐剧《爱因斯坦：时间相对论》上海首秀</title><link>https://www.chinanews.com.cn/cul/2026/12-13/10747774.shtml</link><description>
+　　中新网上海12月13日电 (记者 王笈)德语原版音乐剧《爱因斯坦：时间相对论》12日晚在上海文化广场迎来上海首秀，将科学巨匠爱因斯坦的人生搬上舞台，在剧场中探寻一场关于宇宙与生命的终极思考。</description>
+<pubDate>Sun, 13 Dec 2026 13:19:32 +0800</pubDate>
+</item>
+<item><title>驶向东海岸：中国铁路标准随马东铁落地马来西亚</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-13/10747772.shtml</link><description>
+　　中新网吉隆坡12月12日电(记者 刘育英)随着12月12日马来西亚东海岸铁路(马东铁)首段工程的开通运营，一套在中国经过多年实践检验的铁路运营体系正在这里投入应用。从运营规章、设备维护到人员培训，中马双方正通过一系列调整，使这套体系适应当地的运行环境和服务需求。</description>
+<pubDate>Sun, 13 Dec 2026 13:18:54 +0800</pubDate>
+</item>
+<item><title>湾区XAIR大会：粤港澳携手，AI向实而生</title><link>https://www.chinanews.com.cn/dwq/2026/12-13/10747771.shtml</link><description>
+　　中新网深圳12月13日电 (记者 郭军)当人工智能走出屏幕与云端，向真实物理世界落地，具身智能正成为新一轮产业竞争的关键方向。正在深圳举行的2026粤港澳大湾区人工智能与机器人产业大会上，各界围绕“AI跃迁、具身明智”共话趋势，大湾区依托深厚的制造业根基、多元应用场景与开放协同优势，正为人工智能扎根实体经济探路。</description>
+<pubDate>Sun, 13 Dec 2026 13:17:30 +0800</pubDate>
+</item>
+<item><title>试飞英雄走进科创节：把“未知新域”交给孩子去闯</title><link>https://www.chinanews.com.cn/sh/2026/12-13/10747769.shtml</link><description>
+　　中新网广州12月13日电 (记者 方伟彬)“2026年中小学科学教育黄埔实验区交流活动暨爱莎科创节”(下称“科创节”)12日在广州科学城举行。活动现场，从试飞精神到学生科创项目，从VEX机器人赛场到公益展位，一整天的安排面向粤港澳大湾区青少年展开。</description>
+<pubDate>Sun, 13 Dec 2026 13:14:34 +0800</pubDate>
+</item>
+<item><title>（乡村行·看振兴）福建沙县：“一院三堂”让留守老人暖胃又暖心</title><link>https://www.chinanews.com.cn/sh/2026/12-13/10747773.shtml</link><description>
+　　中新网福建沙县12月13日电 (黄其魁)仲冬时节，在福建省三明市沙县区凤岗街道古县村幸福院，一群老人正在乐龄学堂里学唱红歌、练习手操，现场一片欢声笑语。课后，老人们来到烟火气十足的暖心长者食堂，有的排队打饭，有的围坐在一起边吃边聊，其乐融融，幸福感满满。</description>
+<pubDate>Sun, 13 Dec 2026 13:14:04 +0800</pubDate>
+</item>
+<item><title>（经济观察）四川一般贸易“换挡”加速</title><link>https://www.chinanews.com.cn/cj/2026/12-13/10747767.shtml</link><description>
+　　中新社成都12月13日电 (单鹏)近期成都海关数据显示，四川前11个月外贸额首次突破万亿元人民币，其中一般贸易进出口4206.3亿元，同比增长32.5%，占该省进出口总值41.2%；长期占据主导的加工贸易进出口4314.7亿元，同比下降4.9%，占比42.2%。这是四川大规模承接加工贸易产业转移以来，两类贸易方式占比最接近的一次。</description>
+<pubDate>Sun, 13 Dec 2026 13:12:50 +0800</pubDate>
+</item>
+<item><title>中新网评：证人垂暮，记忆永存</title><link>https://www.chinanews.com.cn/gn/2026/12-13/10747766.shtml</link><description>
+　　中新网南京12月13日电 (记者 程励)2026年12月13日是南京大屠杀惨案发生89周年的日子。亲历者的身影慢慢远去，但刻骨铭心的历史记忆并未随之消散。纵向接续、横向延展，记忆在纵横交错中不断生长，无数人以不同方式接续使命，让苦难真相永存，和平薪火永续。</description>
+<pubDate>Sun, 13 Dec 2026 13:12:11 +0800</pubDate>
+</item>
+<item><title>各界人士在长春悼念南京大屠杀死难者</title><link>https://www.chinanews.com.cn/gn/2026/12-13/10747765.shtml</link><description>
+　　中新社长春12月13日电 (记者 郭佳)12月13日，各界代表齐聚长春伪满皇宫博物院东北沦陷史陈列馆，参加“山河永念 薪火承光”伪满皇宫博物院南京大屠杀死难者国家公祭日悼念活动。</description>
+<pubDate>Sun, 13 Dec 2026 13:10:25 +0800</pubDate>
+</item>
+<item><title>CBA常规赛：北京首钢队战胜天津先行者队</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-13/1213821.shtml</link><description></description>
+<pubDate>Sun, 13 Dec 2026 13:09:48 +0800</pubDate>
+</item>
+<item><title>鹭岛初冬弦歌不辍 厦门三百余师生唱响“凤凰花开”</title><link>https://www.chinanews.com.cn/cj/2026/12-13/10747763.shtml</link><description>
+　　中新网厦门12月13日电 (记者 李思源)“脑海之中有一个凤凰花开的路口，有我最珍惜的朋友……”12日晚，厦门五缘音乐厅内乐声流淌，“凤凰花开”2026年厦门鹭岛之声教师合唱团合唱教育汇报音乐会在此间上演。厦门全市三百多名中小学师生以歌相聚，同台献声。</description>
+<pubDate>Sun, 13 Dec 2026 13:09:27 +0800</pubDate>
+</item>
+<item><title>注资60亿元，海南生态软件园重组落地</title><link>https://www.chinanews.com.cn/cj/2026/12-13/10747762.shtml</link><description>
+　　中新网海南澄迈12月13日电 (陈英清)据海南自贸港生态软件园消息，海南生态软件园投资控股有限公司投资协议签约仪式暨软件园联席会12日在海南省澄迈县政府举行。澄迈县属国资平台与海南生态软件园集团等完成投资协议签约，注资60亿元，重组成立园区新运营平台，标志着海南生态软件园协议重组工作取得实质进展。</description>
+<pubDate>Sun, 13 Dec 2026 13:08:45 +0800</pubDate>
+</item>
+<item><title>专家学者：铸牢中华民族共同体意识应融入日常场景</title><link>https://www.chinanews.com.cn/txy/2026/12-13/10747761.shtml</link><description>
+　　中新网昆明12月13日电 (记者 韩帅南 李晓琳)“中华民族共同体建设经验调查通过围绕共有精神家园、交往交流交融、共同现代化、民族社会治理等设计指标调查发现：近年来，中国各民族构筑共有精神家园成效明显，交往交流交融持续深化，民族地区物质基础不断夯实，民族事务治理现代化成效突出，群众对政府工作满意度较高。”云南大学民族学与社会学学院院长、教授何明12日如是说。</description>
+<pubDate>Sun, 13 Dec 2026 13:07:53 +0800</pubDate>
+</item>
+<item><title>海南借旅交会扩容国际“朋友圈”</title><link>https://www.chinanews.com.cn/cj/2026/12-13/10747760.shtml</link><description>
+　　中新网海口12月13日电 (记者 张茜翼)以支付便利化优化体验、以“一程多站”串联琼港……12日在海口启幕的2026中国国际旅游交易会(旅交会)上，海南一系列文旅推介与签约活动，释放出入境旅游合作提速信号。</description>
+<pubDate>Sun, 13 Dec 2026 13:07:11 +0800</pubDate>
+</item>
+<item><title>黄土塬上“羊牛菌光”融合路</title><link>https://www.chinanews.com.cn/cj/2026/12-13/10747759.shtml</link><description>
+　　中新网兰州12月13日电 (刘漾 高文)黄土塬上菌菇棚错落、羊舍里声响阵阵、光伏板在日光下泛着光泽。在甘肃庆阳市环县产业基地现场，环县车道镇镇长方一绪介绍说，长庆油田第二采油厂多年扎根当地持续帮扶，顺着“羊+”特色产业思路，养羊、肉牛、食用菌、分布式光伏多点布局，企地携手把黄土坡一步步变成富民田。</description>
+<pubDate>Sun, 13 Dec 2026 13:06:11 +0800</pubDate>
+</item>
+<item><title>山海无界，爱意相通：中外新人广州南沙共赴水乡婚礼</title><link>https://www.chinanews.com.cn/sh/2026/12-13/10747758.shtml</link><description>
+　　中新网广州12月13日电 (记者 王坚)多对新人12日齐聚广州南沙濠涌之畔，跨越山海、不分国界，沉浸式体验原汁原味的岭南非物质文化遗产(下称“非遗”)水乡婚俗。</description>
+<pubDate>Sun, 13 Dec 2026 13:04:41 +0800</pubDate>
+</item>
+<item><title>2026中国国际旅游交易会海口开幕</title><link>https://www.chinanews.com.cn/cj/2026/12-13/10747756.shtml</link><description>
+　　中新网海口12月13日电 (记者 张茜翼)2026中国国际旅游交易会12日在海口拉开帷幕。本届旅交会以“你好！中国”为主题，展览面积约6.5万平方米，吸引60余个国家和地区700余名旅行商参加。</description>
+<pubDate>Sun, 13 Dec 2026 13:01:57 +0800</pubDate>
+</item>
+<item><title>6000余个国内外优新品种亮相广东种业博览会</title><link>https://www.chinanews.com.cn/cj/2026/12-13/10747755.shtml</link><description>
+　　中新网广州12月13日电 (记者 程景伟)第二十五届广东种业博览会和广东省现代农机装备展示对接活动12日在广州开幕，集中示范展示6000余个国内外优新品种及配套绿色高效栽培技术模式。</description>
+<pubDate>Sun, 13 Dec 2026 13:01:29 +0800</pubDate>
+</item>
+<item><title>安徽滁州打造阳明文化城市文旅IP</title><link>https://www.chinanews.com.cn/sh/2026/12-13/10747754.shtml</link><description>
+　　中新网安徽滁州12月13日电(记者 张俊)滁州市第四届阳明文化活动周12日开幕。</description>
+<pubDate>Sun, 13 Dec 2026 13:00:47 +0800</pubDate>
+</item>
+<item><title>中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式 刘国中出席并讲话</title><link>https://www.chinanews.com.cn/gn/2026/12-13/10747752.shtml</link><description>
+　　新华社南京12月13日电 中共中央、国务院13日上午在南京隆重举行2026年南京大屠杀死难者国家公祭仪式。中共中央政治局委员、国务院副总理刘国中出席并讲话。</description>
+<pubDate>Sun, 13 Dec 2026 13:00:35 +0800</pubDate>
+</item>
+<item><title>广东森林防火线扎在基层 守好1.55亿亩林海</title><link>https://www.chinanews.com.cn/gn/2026/12-13/10747753.shtml</link><description>
+　　中新网广州12月13日电 题：广东森林防火线扎在基层  守好1.55亿亩林海</description>
+<pubDate>Sun, 13 Dec 2026 13:00:03 +0800</pubDate>
+</item>
+<item><title>推动经济持续“向新向优向好”，实干是最好的通行证</title><link>https://www.chinanews.com.cn/ll/2026/12-13/10747737.shtml</link><description>
+　　【好评中国】推动经济持续“向新向优向好”，实干是最好的通行证</description>
+<pubDate>Sun, 13 Dec 2026 12:54:35 +0800</pubDate>
+</item>
+<item><title>在高质量发展中把民生底线兜得更实&#8204;</title><link>https://www.chinanews.com.cn/ll/2026/12-13/10747736.shtml</link><description>
+　　【好评中国】在高质量发展中把民生底线兜得更实#8204;</description>
+<pubDate>Sun, 13 Dec 2026 12:54:25 +0800</pubDate>
+</item>
+<item><title>扎根人民生活 坚守艺术本心</title><link>https://www.chinanews.com.cn/ll/2026/12-13/10747735.shtml</link><description>
+　　人民论坛网评｜扎根人民生活 坚守艺术本心</description>
+<pubDate>Sun, 13 Dec 2026 12:54:17 +0800</pubDate>
+</item>
+<item><title>寰宇平：锚定合作初心 笃行多边主义</title><link>https://www.chinanews.com.cn/gn/2026/12-13/10747717.shtml</link><description>
+　　原标题：锚定合作初心 笃行多边主义(寰宇平)</description>
+<pubDate>Sun, 13 Dec 2026 12:54:07 +0800</pubDate>
+</item>
+<item><title>（近观中国）从深圳到迈阿密，习近平再启多边之行</title><link>https://www.chinanews.com.cn/gn/2026/12-13/10747745.shtml</link><description>
+　　中新社北京12月13日电 题：从深圳到迈阿密，习近平再启多边之行</description>
+<pubDate>Sun, 13 Dec 2026 12:54:05 +0800</pubDate>
+</item>
+<item><title>谋篇布局明年经济工作 领会这“六个重大问题”</title><link>https://www.chinanews.com.cn/cj/2026/12-13/10747715.shtml</link><description>
+　　焦点访谈｜谋篇布局明年经济工作 领会这“六个重大问题”</description>
+<pubDate>Sun, 13 Dec 2026 12:53:44 +0800</pubDate>
+</item>
+<item><title>“为世界共同繁荣注入更多正能量”——访非盟委员会前副主席姆温查</title><link>https://www.chinanews.com.cn/gn/2026/12-13/10747701.shtml</link><description>
+　　在习近平主席即将出席二十国集团领导人第二十一次峰会之际，非盟委员会前副主席姆温查接受本报记者专访并表示，从通过高质量共建“一带一路”助力非洲夯实发展根基，到率先支持非盟加入二十国集团，再到携手广大发展中国家推动全球治理改革，中国始终站在全球南方一边，以实打实的行动为发展中国家争取发展权益、拓宽发展空间。</description>
+<pubDate>Sun, 13 Dec 2026 12:53:36 +0800</pubDate>
+</item>
+<item><title>记者手记：从“蒲氏荔枝”到凯特芒，果香里的中美农业交流</title><link>https://www.chinanews.com.cn/gn/2026/12-13/10747751.shtml</link><description>
+　　中新社迈阿密/北京12月12日电 题：从“蒲氏荔枝”到凯特芒，果香里的中美农业交流</description>
+<pubDate>Sun, 13 Dec 2026 12:42:20 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
