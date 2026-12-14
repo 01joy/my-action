@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>简单规则如何造就复杂世界？天体物理学家鼓励青少年保持好奇</title><link>https://www.chinanews.com.cn/sh/2026/12-14/10748402.shtml</link><description>
+　　中新网北京12月14日电 (记者 张素)一只鸟不会“指挥”整群鸟转向，那么成千上万只椋鸟同时转向，究竟是什么原因？</description>
+<pubDate>Mon, 14 Dec 2026 17:15:01 +0800</pubDate>
+</item>
+<item><title>竞速与休闲同行 广西南宁解锁千人骑行运动盛宴</title><link>https://www.chinanews.com.cn/tp/2026/12-14/10748411.shtml</link><description>
+
+图为活动现场。滕忠 摄
+
+图为活动现场。滕忠 摄
+
+图为活动现场。滕忠 摄
+
+图为活动现场，参赛选手冒雨参赛。滕忠 摄
+
+图为活动现场。滕忠 摄
+
+图为活动现场。滕忠 摄
+
+图为活动现场。滕忠 摄
+
+图为活动现场。滕忠 摄
+
+图为活动现场。滕忠 摄</description>
+<pubDate>Mon, 14 Dec 2026 17:14:49 +0800</pubDate>
+</item>
+<item><title>中国地震局：甘肃会宁5.8级地震为一次逆冲型破裂 余震衰减基本正常</title><link>https://www.chinanews.com.cn/sh/2026/12-14/10748403.shtml</link><description>
+　　中新网北京12月14日电 (记者 孙自法)中国地震局12月14日向媒体通报说，甘肃白银市会宁县当天清晨发生的5.8级地震，经专家研究分析震源机制认为，该地震为一次逆冲型破裂，目前余震衰减基本正常。</description>
+<pubDate>Mon, 14 Dec 2026 17:12:41 +0800</pubDate>
+</item>
+<item><title>甘肃白银市会宁县发生5.8级地震｜多方力量已奔赴灾区开展抢险救援</title><link>https://www.chinanews.com.cn/sh/2026/12-14/10748352.shtml</link><description>
+　　央视网消息：12月14日凌晨5点13分，甘肃白银市会宁县老君坡镇发生5.8级地震，震源深度10千米，甘肃白银、兰州、定西等地有较强震感。中国地震局启动三级应急响应。甘肃省抗震救灾指挥部启动抗震救灾三级应急响应，工作组已赶赴震区指导开展抢险救灾工作。甘肃省消防救援总队首批600名消防救援人员赶赴现场开展抢险救援。</description>
+<pubDate>Mon, 14 Dec 2026 17:12:13 +0800</pubDate>
+</item>
+<item><title>2026年度山东省五大考古新发现揭晓 岗上遗址发现大型成规模祭祀区</title><link>https://www.chinanews.com.cn/cul/2026/12-14/10748408.shtml</link><description>
+　　中新网济南12月14日电 (记者 赵晓)“2026年，考古人员在滕州市岗上遗址核心区发现一处独立规划、社会性和集体性突出、性质明确的大型祭祀区，这是海岱地区首次发现大汶口文化时期大型成规模祭祀区。”山东省文物考古研究院副院长、岗上遗址考古发掘领队朱超14日接受中新网记者采访时说。</description>
+<pubDate>Mon, 14 Dec 2026 17:10:39 +0800</pubDate>
+</item>
+<item><title>湖北出现低温雨雪冰冻天气 发布文旅行业风险提示</title><link>https://www.chinanews.com.cn/sh/2026/12-14/10748400.shtml</link><description>
+　　中新网武汉12月14日电 (梁婷 李巧玲)湖北省文旅厅14日发布《全省文旅行业风险工作提示》，各地文旅部门应加强安全生产各类风险研判，做好所属区域旅游景区风险点位防范应对。</description>
+<pubDate>Mon, 14 Dec 2026 17:09:23 +0800</pubDate>
+</item>
+<item><title>“岚”字当选日本2026年度汉字</title><link>https://www.chinanews.com.cn/gj/2026/12-14/10748407.shtml</link><description>
+　　中新网12月14日电 综合报道，当地时间12月14日，日本汉字能力检定协会在京都清水寺公布2026年度汉字评选结果，“岚”字以45473票当选。</description>
+<pubDate>Mon, 14 Dec 2026 17:09:17 +0800</pubDate>
+</item>
+<item><title>冰雪消费升温 开辟文旅产业新的增长空间</title><link>https://www.chinanews.com.cn/sh/2026/12-14/10748361.shtml</link><description>
+　　视频丨冰雪消费升温 开辟文旅产业新的增长空间</description>
+<pubDate>Mon, 14 Dec 2026 17:08:49 +0800</pubDate>
+</item>
+<item><title>我国成功发射卫星互联网低轨31组卫星</title><link>https://www.chinanews.com.cn/gn/2026/12-14/10748412.shtml</link><description>
+　　中新网北京12月14日电 (记者 马帅莎 骆云飞)北京时间12月14日15时25分，我国在海南商业航天发射场使用长征十二号运载火箭，成功将卫星互联网低轨31组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满成功。(完)</description>
+<pubDate>Mon, 14 Dec 2026 17:07:53 +0800</pubDate>
+</item>
+<item><title>我国成功发射卫星互联网低轨31组卫星</title><link>https://www.chinanews.com.cn/gn/2026/12-14/10748405.shtml</link><description>
+　　新华社海南文昌12月14日电(记者陈凯姿)12月14日15时25分，我国在海南商业航天发射场使用长征十二号运载火箭，成功将卫星互联网低轨31组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满成功。(完)</description>
+<pubDate>Mon, 14 Dec 2026 17:06:09 +0800</pubDate>
+</item>
+<item><title>2026年11月金融统计数据报告</title><link>https://www.chinanews.com.cn/cj/2026/12-14/10748401.shtml</link><description>
+　　一、社会融资规模存量同比增长7%</description>
+<pubDate>Mon, 14 Dec 2026 17:04:53 +0800</pubDate>
+</item>
+<item><title>中国石化首个千吨级丙烯基弹性体项目成功投产</title><link>https://www.chinanews.com.cn/cj/2026/12-14/10748397.shtml</link><description>
+　　12月14日，据中国石化新闻办消息，近日，采用中国石化自主研发技术的首个千吨级丙烯基弹性体(PBE)项目在茂名石化成功投产，装置一次开车成功，仅用12小时便打通生产全流程、产出合格产品，标志着我国PBE自主技术工业化应用取得全新的进展，对推动我国高端聚烯烃材料国产化、提升产业链供应链自主可控水平具有重要意义。</description>
+<pubDate>Mon, 14 Dec 2026 17:04:31 +0800</pubDate>
+</item>
+<item><title>从一辆单车到城市能源网络，科曼与哈啰共话绿色出行下一程</title><link>https://www.chinanews.com.cn/cj/2026/12-14/10748395.shtml</link><description>
+　　一辆共享单车、一块可以循环使用的电池、一辆能够自主行驶的汽车，看似属于不同的产业，却可能在未来的城市能源系统中产生新的交集。</description>
+<pubDate>Mon, 14 Dec 2026 17:03:39 +0800</pubDate>
+</item>
+<item><title>“抖inCity·沸腾重庆”落地山城，抖音生活服务联动百家火锅店带动到店消费</title><link>https://www.chinanews.com.cn/cj/2026/12-14/10748394.shtml</link><description>
+　　12月11日至12日，“抖inCity·沸腾重庆”系列活动在重庆举行。抖音生活服务将火锅市集、百人火锅宴与主题街区、全城100家特色火锅主题店联动起来。市民游客现场逛市集、品火锅，同时线上观看探店内容、领取优惠券，再到参与活动的门店用餐消费。</description>
+<pubDate>Mon, 14 Dec 2026 17:02:37 +0800</pubDate>
+</item>
+<item><title>宁夏固原启动地震灾害四级应急响应 救援力量急赴西吉震区</title><link>https://www.chinanews.com.cn/sh/2026/12-14/10748392.shtml</link><description>
+　　中新网固原12月14日电 (记者 李佩珊 杨迪)12月14日6时13分，宁夏固原市西吉县震湖乡政府向消防部门报告，红庄村两户房屋倒塌，有人员被困。西吉县消防救援力量随即赶赴现场，经核实，被困人员为一名女性，已救出并紧急送医。</description>
+<pubDate>Mon, 14 Dec 2026 17:01:55 +0800</pubDate>
+</item>
+<item><title>向“新”而行，推动高质量发展行稳致远</title><link>https://www.chinanews.com.cn/cj/2026/12-14/10748393.shtml</link><description>
+　　人民论坛网评 | 向“新”而行，推动高质量发展行稳致远</description>
+<pubDate>Mon, 14 Dec 2026 17:01:45 +0800</pubDate>
+</item>
+<item><title>从养老到享老，银发经济越来越潮</title><link>https://www.chinanews.com.cn/cj/2026/12-14/10748369.shtml</link><description>
+　　从养老到享老，银发经济越来越潮(推动消费扩容提质)</description>
+<pubDate>Mon, 14 Dec 2026 17:00:48 +0800</pubDate>
+</item>
+<item><title>聚焦AI与多学科交叉融合 格致论道举办“当机器想象科学”演讲专场</title><link>https://www.chinanews.com.cn/gn/2026/12-14/10748391.shtml</link><description>
+　　中新网北京12月14日电 (记者 孙自法)当前，人工智能赋能科学研究(即科学智能；英文AI for Science，AI4S)迎来快速发展，从科研平台建设到具体学科应用，AI正在深入科学研究的各个领域，备受关注。</description>
+<pubDate>Mon, 14 Dec 2026 16:59:30 +0800</pubDate>
+</item>
+<item><title>少林功夫在柬埔寨受青睐</title><link>https://www.chinanews.com.cn/ty/2026/12-14/10748387.shtml</link><description>
+　　中新网金边12月14日电  当地时间12月13日，柬埔寨少林寺文化中心在金边举行2026年度少林功夫年终考核，这场融合多元面孔、饱含禅武精神的年终考功吸引众多不同国籍、不同年龄层次的学员参与。当地各界代表齐聚一堂，以武会友，以拳传情，持续深化中柬人文交流互鉴。</description>
+<pubDate>Mon, 14 Dec 2026 16:58:46 +0800</pubDate>
+</item>
+<item><title>宁夏：初步排查暂未发现地震造成的公路基础设施安全隐患</title><link>https://www.chinanews.com.cn/sh/2026/12-14/10748390.shtml</link><description>
+　　中新网银川12月14日电 (记者 杨迪)12月14日，甘肃会宁县发生5.8级地震，宁夏固原市西吉县震感强烈。地震发生后，宁夏交通运输厅迅速响应、紧急部署，公路管养、执法、运营企业等单位迅速上路，对辖区公路、桥梁、隧道、涵洞等重要交通基础设施开展重点排查。</description>
+<pubDate>Mon, 14 Dec 2026 16:58:14 +0800</pubDate>
+</item>
+<item><title>从高原长风到数字深海 《源生·穿越》“看见”青海三江源</title><link>https://www.chinanews.com.cn/cul/2026/12-14/10748389.shtml</link><description>
+　　中新网北京12月14日电 (记者 应妮)“云中·看见”系列2026年度大展《源生·穿越》14日在北京时代美术馆正式开展。15位中外艺术家的12组跨媒介作品，涵盖AI装置、影像、精密机械与交互装置，在技术加速与文明交叠之间重新追问“人”的位置。</description>
+<pubDate>Mon, 14 Dec 2026 16:57:54 +0800</pubDate>
+</item>
+<item><title>HSK3.0全球首考顺利举行，90国近八万考生参考</title><link>https://www.chinanews.com.cn/edu/2026/12-14/10748396.shtml</link><description>
+　　12月13日，HSK3.0在全球90个国家和地区、496个考点举行，考生人数近8万人次。这是HSK由2.0向3.0升级后举行的首次全球正式考试，标志着HSK向3.0的平稳过渡。截至目前，2026年HSK等中文考试全球考生已达113万人次，累计考生超916万人次。</description>
+<pubDate>Mon, 14 Dec 2026 16:57:12 +0800</pubDate>
+</item>
+<item><title>浙江宁波年内出口额首次突破万亿元</title><link>https://www.chinanews.com.cn/cj/2026/12-14/10748368.shtml</link><description>
+　　中新社宁波12月14日电 (张斌)据宁波海关14日发布消息，浙江省宁波市年内出口额首次突破万亿元(人民币，下同)大关，成为继深圳、上海、苏州之后全国第4个出口万亿级城市。这也是近15年来，全国出口万亿级城市的首次“扩容”。</description>
+<pubDate>Mon, 14 Dec 2026 16:56:18 +0800</pubDate>
+</item>
+<item><title>康弘药业“弘康说”再获金旗奖公益传播案例金奖</title><link>https://www.chinanews.com.cn/cj/2026/12-14/10748342.shtml</link><description>
+　　近日，2026全球品牌经济大会暨第17届金旗品牌大赏在北京举办，康弘药业公益科普项目“弘康说”荣获“公益传播案例金奖”。这是该项目连续第二年摘得金旗奖，印证了康弘药业将专业领域资源转化为公益传播的独特价值。</description>
+<pubDate>Mon, 14 Dec 2026 16:56:14 +0800</pubDate>
+</item>
+<item><title>海岱地区首次发现大汶口文化时期大型成规模祭祀区</title><link>https://www.chinanews.com.cn/cul/2026/12-14/10748339.shtml</link><description>
+　　中新社济南12月14日电 (记者 赵晓)“2026年，考古人员在滕州市岗上遗址核心区发现一处独立规划、社会性和集体性突出、性质明确的大型祭祀区，这是海岱地区首次发现大汶口文化时期大型成规模祭祀区。”山东省文物考古研究院副院长、岗上遗址考古发掘领队朱超14日接受中新社记者采访时说。</description>
+<pubDate>Mon, 14 Dec 2026 16:55:40 +0800</pubDate>
+</item>
+<item><title>中国“西电东送”新通道山西段贯通</title><link>https://www.chinanews.com.cn/cj/2026/12-14/10748340.shtml</link><description>
+　　中新社太原12月14日电 (杨杰英 高雨晴)每年约100亿千瓦时新能源电量将从晋北直送京津冀。记者14日从中国国家电网山西省电力有限公司建设分公司获悉，大同—怀来—天津南1000千伏特高压交流线路工程山西段已完成紧线作业、附件安装，实现全线贯通。</description>
+<pubDate>Mon, 14 Dec 2026 16:55:08 +0800</pubDate>
+</item>
+<item><title>第十五届海峡两岸电视艺术节昆明开幕</title><link>https://www.chinanews.com.cn/cul/2026/12-14/10748341.shtml</link><description>
+　　中新社昆明12月14日电 (记者 陈静)第十五届海峡两岸电视艺术节14日在云南昆明开幕。两岸视听行业专家、创作者以及青年主持新秀齐聚，通过两岸视听主题研讨会、两岸青年影像创作营、两岸艺术家主题采风、海峡两岸电视主持新秀会等系列活动，推动两岸文化交流、产业发展。</description>
+<pubDate>Mon, 14 Dec 2026 16:54:56 +0800</pubDate>
+</item>
+<item><title>中国今年对重点人群流感疫苗接种出台一系列支持性政策</title><link>https://www.chinanews.com.cn/gn/2026/12-14/10748379.shtml</link><description>
+　　中新社北京12月14日电 (记者 李纯)中国国家卫生健康委员会14日在北京举行发布会。中国疾病预防控制中心研究员安志杰在会上表示，中国的流感疫苗接种越来越经济便捷，今年对重点人群流感疫苗接种出台了一系列免费和支持性政策。</description>
+<pubDate>Mon, 14 Dec 2026 16:53:00 +0800</pubDate>
+</item>
+<item><title>宁夏固原启动地震灾害四级应急响应  救援力量急赴西吉震区</title><link>https://www.chinanews.com.cn/sh/2026/12-14/10748328.shtml</link><description>
+　　中新社宁夏固原12月14日电 (记者 李佩珊 杨迪)12月14日6时13分，宁夏固原市西吉县震湖乡政府向消防部门报告，红庄村两户房屋倒塌，有人员被困。西吉县消防救援力量随即赶赴现场，经核实，被困人员为一名女性，已救出并紧急送医。</description>
+<pubDate>Mon, 14 Dec 2026 16:52:56 +0800</pubDate>
+</item>
+<item><title>打造特色统战工作品牌  省委统战部“星光茶馆—同心故事社”揭牌</title><link>https://www.chinanews.com.cn/txy/2026/12-14/10748321.shtml</link><description>
+　　12月8日，由省委统战部主办的“星光茶馆—同心故事社”揭牌仪式在大秦印社举行。部二级巡视员张英，民盟省委会副主委、陕西城市经济文化研究会会长张涛为品牌活动揭牌。部研究室(宣传办)负责同志等参加活动。</description>
+<pubDate>Mon, 14 Dec 2026 16:52:42 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
