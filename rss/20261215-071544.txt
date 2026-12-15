@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>日本右翼势力不择手段狂热推进“新型军国主义”</title><link>https://www.chinanews.com.cn/gn/2026/12-15/10748946.shtml</link><description>
+　　12月15日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。</description>
+<pubDate>Tue, 15 Dec 2026 15:09:01 +0800</pubDate>
+</item>
+<item><title>国防部：强大的祖国和人民军队才是台湾最坚实的靠山</title><link>https://www.chinanews.com.cn/gn/2026/12-15/10748940.shtml</link><description>
+　　12月15日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。</description>
+<pubDate>Tue, 15 Dec 2026 15:05:49 +0800</pubDate>
+</item>
+<item><title>时政镜距离｜共同发展才是真发展</title><link>https://www.chinanews.com.cn/gn/2026/12-15/10748916.shtml</link><description>
+
+　　作为二十国集团(G20)重要成员和最大发展中国家，中国一以贯之推动二十国集团加强团结、聚焦发展。</description>
+<pubDate>Tue, 15 Dec 2026 14:51:50 +0800</pubDate>
+</item>
+<item><title>12月15日“农产品批发价格200指数”比昨天上升0.89个点</title><link>https://www.chinanews.com.cn/cj/2026/12-15/10748934.shtml</link><description>
+　　中新网12月15日电 据农业农村部网站消息，据农业农村部监测，12月15日“农产品批发价格200指数”为116.90，比昨天上升0.89个点，“菜篮子”产品批发价格指数为117.44，比昨天上升1.04个点。</description>
+<pubDate>Tue, 15 Dec 2026 14:51:32 +0800</pubDate>
+</item>
+<item><title>学习·知行丨感受中国经济新动能</title><link>https://www.chinanews.com.cn/gn/2026/12-15/10748921.shtml</link><description>
+
+　　2026年12月9日至10日，中央经济工作会议在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。会议指出，“我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强”。</description>
+<pubDate>Tue, 15 Dec 2026 14:48:46 +0800</pubDate>
+</item>
+<item><title>多名中国公民因涉嫌违法携带管制品被拘留 驻马达加斯加使馆发布提醒</title><link>https://www.chinanews.com.cn/hr/2026/12-15/10748931.shtml</link><description>
+　　中新网12月15日电 据“中国驻马达加斯加大使馆直通车”微信公众号消息，12月15日，中国驻马达加斯加使馆发布“关于提醒中国公民严格遵守马达加斯加出入境法律法规”的领事提醒，具体内容如下：</description>
+<pubDate>Tue, 15 Dec 2026 14:47:26 +0800</pubDate>
+</item>
+<item><title>政府致市民的感谢信，为何越来越常见？</title><link>https://www.chinanews.com.cn/ll/2026/12-15/10748910.shtml</link><description>
+　　“致敬每一份付出。”第十六届中国航展圆满落下帷幕之后，珠海市委、市政府向珠海市民致感谢信，感谢展馆内外、城市街巷里的每一位平凡而热忱的市民朋友。</description>
+<pubDate>Tue, 15 Dec 2026 14:39:49 +0800</pubDate>
+</item>
+<item><title>爸妈每天一把药 真的吃对了吗？</title><link>https://www.chinanews.com.cn/jk/2026/12-15/10748909.shtml</link><description>
+　　《小城良方》里 大爷那一袋子药 戳中无数人</description>
+<pubDate>Tue, 15 Dec 2026 14:37:17 +0800</pubDate>
+</item>
+<item><title>互联网“汉字听写挑战”走红，你今天“提笔忘字”了吗</title><link>https://www.chinanews.com.cn/sh/2026/12-15/10748906.shtml</link><description>
+　　先给大家做一个小型听写挑战：</description>
+<pubDate>Tue, 15 Dec 2026 14:35:21 +0800</pubDate>
+</item>
+<item><title>中国历史名园“管家”聚首苏州 共话世界文化遗产“活态传承”</title><link>https://www.chinanews.com.cn/cul/2026/12-15/10748926.shtml</link><description>
+　　中新网苏州12月15日电 题：中国历史名园“管家”聚首苏州 共话世界文化遗产“活态传承”</description>
+<pubDate>Tue, 15 Dec 2026 14:34:03 +0800</pubDate>
+</item>
+<item><title>中餐申遗成功 你家餐桌“及格”吗？</title><link>https://www.chinanews.com.cn/jk/2026/12-15/10748859.shtml</link><description>
+　　12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”正式列入联合国教科文组织人类非物质文化遗产代表作名录。这次申报整合了全国34个省级行政单位、82个子项，从全聚德烤鸭到沙县小吃，从金华火腿到柳州螺蛳粉，拼出的是一整套关于中国人“怎么吃”的生活系统。</description>
+<pubDate>Tue, 15 Dec 2026 14:32:51 +0800</pubDate>
+</item>
+<item><title>习近平出席二十国集团领导人峰会欢迎晚宴</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214031.shtml</link><description></description>
+<pubDate>Tue, 15 Dec 2026 14:32:42 +0800</pubDate>
+</item>
+<item><title>荷兰著名儿童动画《嘟嘟喵》引进在中国 陈铎担任旁白</title><link>https://www.chinanews.com.cn/cul/2026/12-15/10748904.shtml</link><description>
+　　中新网12月15日电 近日，电影《嘟嘟喵的雪地新伙伴》中文版特别放映活动在北京举行，该片为荷兰《嘟嘟喵》系列儿童动画电影的冬季篇。</description>
+<pubDate>Tue, 15 Dec 2026 14:30:15 +0800</pubDate>
+</item>
+<item><title>河北秦皇岛：明长城与双子座流星雨同框</title><link>https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214037.shtml</link><description>
+
+12月14日晚至15日凌晨，河北省秦皇岛市海港区板厂峪长城上空出现双子座流星雨，吸引众多摄影爱好者前来拍摄。板厂峪长城墙体错落、地貌险峻，保留着完整的明代长城风貌。据了解，双子座流星雨的显著特点是流星体速度较慢、颜色偏白、亮流星很多，常有火流星出现，成为每年年末“天象剧场”的“流量担当”。图为12月15日凌晨在板厂峪长城拍摄到的双子座流星雨。中新社发 赵春龙 摄
+
+12月14日晚至15日凌晨，河北省秦皇岛市海港区板厂峪长城上空出现双子座流星雨，吸引众多摄影爱好者前来拍摄。板厂峪长城墙体错落、地貌险峻，保留着完整的明代长城风貌。据了解，双子座流星雨的显著特点是流星体速度较慢、颜色偏白、亮流星很多，常有火流星出现，成为每年年末“天象剧场”的“流量担当”。图为12月15日凌晨在板厂峪长城拍摄到的双子座流星雨。中新社发 赵春龙 摄
+
+12月14日晚至15日凌晨，河北省秦皇岛市海港区板厂峪长城上空出现双子座流星雨，吸引众多摄影爱好者前来拍摄。板厂峪长城墙体错落、地貌险峻，保留着完整的明代长城风貌。据了解，双子座流星雨的显著特点是流星体速度较慢、颜色偏白、亮流星很多，常有火流星出现，成为每年年末“天象剧场”的“流量担当”。图为12月15日凌晨在板厂峪长城拍摄到的双子座流星雨。中新社发 赵春龙 摄
+
+12月14日晚至15日凌晨，河北省秦皇岛市海港区板厂峪长城上空出现双子座流星雨，吸引众多摄影爱好者前来拍摄。板厂峪长城墙体错落、地貌险峻，保留着完整的明代长城风貌。据了解，双子座流星雨的显著特点是流星体速度较慢、颜色偏白、亮流星很多，常有火流星出现，成为每年年末“天象剧场”的“流量担当”。图为12月15日凌晨在板厂峪长城拍摄到的双子座流星雨。中新社发 赵春龙 摄</description>
+<pubDate>Tue, 15 Dec 2026 14:29:48 +0800</pubDate>
+</item>
+<item><title>从深圳到迈阿密</title><link>https://www.chinanews.com.cn/gn/2026/12-15/10748920.shtml</link><description>
+　　中美之间哪对城市有相似性？中国网友提及两座：中国深圳、美国迈阿密。</description>
+<pubDate>Tue, 15 Dec 2026 14:18:54 +0800</pubDate>
+</item>
+<item><title>内蒙古草原小城锡林浩特：-30℃的寒夜光柱</title><link>https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214032.shtml</link><description>
+
+12月14日晚，内蒙古锡林浩特迎来入冬后最低气温#8722;30℃，城市夜空中出现罕见寒夜光柱奇观。夜色之中，一道道五彩光柱自城市地面直刺苍穹，灯光经由空中悬浮冰晶反射，化作笔直绚丽的光带，装点冬日静谧夜空，如梦似幻。寒夜光柱属于冰晕类大气光学现象，多在低温、静风、水汽条件适宜的冬夜形成。空气中大量细小冰晶如同无数反光镜片，将街灯、楼宇灯光向上反射，造就这一浪漫景象。图为寒夜光柱景象。王志伟 摄  
+
+12月14日晚，内蒙古锡林浩特迎来入冬后最低气温#8722;30℃，城市夜空中出现罕见寒夜光柱奇观。夜色之中，一道道五彩光柱自城市地面直刺苍穹，灯光经由空中悬浮冰晶反射，化作笔直绚丽的光带，装点冬日静谧夜空，如梦似幻。寒夜光柱属于冰晕类大气光学现象，多在低温、静风、水汽条件适宜的冬夜形成。空气中大量细小冰晶如同无数反光镜片，将街灯、楼宇灯光向上反射，造就这一浪漫景象。图为寒夜光柱景象。穆仁 摄  
+
+12月14日晚，内蒙古锡林浩特迎来入冬后最低气温#8722;30℃，城市夜空中出现罕见寒夜光柱奇观。夜色之中，一道道五彩光柱自城市地面直刺苍穹，灯光经由空中悬浮冰晶反射，化作笔直绚丽的光带，装点冬日静谧夜空，如梦似幻。寒夜光柱属于冰晕类大气光学现象，多在低温、静风、水汽条件适宜的冬夜形成。空气中大量细小冰晶如同无数反光镜片，将街灯、楼宇灯光向上反射，造就这一浪漫景象。图为寒夜光柱景象。王志伟 摄  
+
+12月14日晚，内蒙古锡林浩特迎来入冬后最低气温#8722;30℃，城市夜空中出现罕见寒夜光柱奇观。夜色之中，一道道五彩光柱自城市地面直刺苍穹，灯光经由空中悬浮冰晶反射，化作笔直绚丽的光带，装点冬日静谧夜空，如梦似幻。寒夜光柱属于冰晕类大气光学现象，多在低温、静风、水汽条件适宜的冬夜形成。空气中大量细小冰晶如同无数反光镜片，将街灯、楼宇灯光向上反射，造就这一浪漫景象。图为寒夜光柱景象。王志伟 摄  </description>
+<pubDate>Tue, 15 Dec 2026 14:16:41 +0800</pubDate>
+</item>
+<item><title>“拉美最大露天批发市场”巴西圣保罗25街发生严重火灾</title><link>https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214026.shtml</link><description></description>
+<pubDate>Tue, 15 Dec 2026 14:14:58 +0800</pubDate>
+</item>
+<item><title>跑完马拉松到底要休息多久再跑步，请记住这些原则</title><link>https://www.chinanews.com.cn/jk/2026/12-15/10748917.shtml</link><description>
+　　2026年的秋冬季马拉松赛季依旧在继续，不少跑者还在经历着“甜蜜的烦恼”。每个周末或者隔一个周末，就会有一场中签的赛事。</description>
+<pubDate>Tue, 15 Dec 2026 14:08:01 +0800</pubDate>
+</item>
+<item><title>4年150余起事故 票据重复露马脚 男子碰瓷骗保获刑4年</title><link>https://www.chinanews.com.cn/sh/2026/12-15/10748919.shtml</link><description>
+　　两起不同的交通事故，却出现了同一张医疗收费单据。就是这重复出现的票据，让一名兼职网约车司机露出破绽。2026年6月，天津市红桥区人民法院一审以诈骗罪判处白某有期徒刑四年，并处罚金4万元。</description>
+<pubDate>Tue, 15 Dec 2026 14:03:01 +0800</pubDate>
+</item>
+<item><title>新华图讯丨习近平出席二十国集团领导人峰会欢迎晚宴</title><link>https://www.chinanews.com.cn/gn/2026/12-15/10748913.shtml</link><description>
+　　当地时间12月14日晚，国家主席习近平出席美国总统特朗普夫妇在海湖庄园为二十国集团领导人第二十一次峰会各代表团团长举行的欢迎晚宴。</description>
+<pubDate>Tue, 15 Dec 2026 13:48:20 +0800</pubDate>
+</item>
+<item><title>大厂砸了千亿为何还缺算力？</title><link>https://www.chinanews.com.cn/cj/2026/12-15/10748908.shtml</link><description>
+　　显卡和内存悄悄涨了不少，中端手机普遍贵了几百元</description>
+<pubDate>Tue, 15 Dec 2026 13:44:20 +0800</pubDate>
+</item>
+<item><title>新建重庆至万州高速铁路进入运行试验阶段</title><link>https://www.chinanews.com.cn/cj/2026/12-15/10748907.shtml</link><description>
+　　中新社重庆12月15日电 (张旭)中国铁路成都局集团有限公司15日发布消息称，当日，55902次检测列车从重庆东站驶出，标志着新建重庆至万州高速铁路(以下简称“渝万高铁”)正式进入运行试验阶段，为后续开通运营奠定坚实基础。</description>
+<pubDate>Tue, 15 Dec 2026 13:40:06 +0800</pubDate>
+</item>
+<item><title>（文化新纪行）山东“微短剧+文旅”风起 “剧游联动”带火县域小城</title><link>https://www.chinanews.com.cn/cul/2026/12-15/10748903.shtml</link><description>
+　　中新社济南12月15日电 (记者 赵晓)数据显示，当前中国微短剧累计用户规模已突破8.5亿，市场迈入千亿量级，微短剧日渐成为大众文化消费里不容忽视的文艺形态。山东多地借此契机，将风土人情、非遗民俗、舌尖美食“搬”进微短剧，以线上流量引线下客流。</description>
+<pubDate>Tue, 15 Dec 2026 13:38:50 +0800</pubDate>
+</item>
+<item><title>古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任</title><link>https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml</link><description>
+　　中新网12月15日电 综合报道，当地时间12月14日，即将卸任的联合国秘书长古特雷斯在联合国大会发表告别演说，对当前国际局势深表忧虑，并称“怀着沉重的心情”离开联合国。</description>
+<pubDate>Tue, 15 Dec 2026 13:24:45 +0800</pubDate>
+</item>
+<item><title>《大道之行：我们的“十五五”》第四集｜一家孵化器，何以长出“产业森林”？</title><link>https://www.chinanews.com.cn/gn/2026/12-15/10748840.shtml</link><description>
+　　开栏语：探寻“十五五”开局鲜活实践，解码“十五五”规划宏伟蓝图。由江苏省委宣传部指导，江苏省委网信办支持，江苏省广播电视总台出品的大型通俗理论节目《大道之行：我们的 “十五五”》12月7日起上线荔枝新闻、ai 荔枝等网络平台。节目紧扣习近平经济思想的核心要义和实践要求，以“十五五”规划的主要部署为框架，对“十五五”规划重大部署、重点任务进行解读。节目强化年轻态、在场感，通过蹲点式记录和场景化对话，着重呈现“我们”与“十五五”规划之间密不可分的关系。一方面以个体为锚点，描摹个体投身“十五五”蓝图建设的奋斗身影；另一方面以政策为脉络，展现国家发展的方向始终锚定人民的获得感、幸福感、安全感。节目围绕“十五五”规划的重点篇章，共制作10集，每集45分钟。</description>
+<pubDate>Tue, 15 Dec 2026 13:21:31 +0800</pubDate>
+</item>
+<item><title>午后，三大指数全部翻红，科创50指数拉升涨近1%</title><link>https://www.chinanews.com.cn/cj/2026/12-15/10748905.shtml</link><description>
+　　15日午后，A股三大指数全部翻红，科创50指数拉升涨近1%，创业板指早盘一度跌超1%。全市超2300只个股上涨。</description>
+<pubDate>Tue, 15 Dec 2026 13:19:13 +0800</pubDate>
+</item>
+<item><title>演员刘奕君遭冒名购票，隐私风控不能留缺口</title><link>https://www.chinanews.com.cn/sh/2026/12-15/10748895.shtml</link><description>
+　　“刘奕君被冒名买高铁票又退票”话题冲上热搜。12月13日上午，演员刘奕君在微博发文称：“今天早上我的手机软件突然跳出一条消息说我买了高铁票，又退掉了，你们是怎么做到的？可以盗用我的名字买高铁票，能成功地退掉，真是无所不能啊！你还能用我的身份干啥事儿？谁能来保护我们最基本的隐私！”(12月13日《南方都市报》)</description>
+<pubDate>Tue, 15 Dec 2026 13:17:15 +0800</pubDate>
+</item>
+<item><title>北京公共交通控股（集团）有限公司原副总经理高明一审获刑十一年</title><link>https://www.chinanews.com.cn/gn/2026/12-15/10748897.shtml</link><description>
+　　中新网12月15日电 据“京法网事”微信公众号消息，2026年12月15日，北京市第二中级人民法院依法公开宣判北京公共交通控股(集团)有限公司原副总经理高明受贿一案，对被告人高明以受贿罪判处有期徒刑十一年，并处罚金人民币一百五十万元；对高明受贿犯罪所得及孳息予以没收，上缴国库。</description>
+<pubDate>Tue, 15 Dec 2026 13:13:51 +0800</pubDate>
+</item>
+<item><title>G20晚宴，为何选在这里？</title><link>https://www.chinanews.com.cn/gn/2026/12-15/10748890.shtml</link><description>
+　　当地时间12月14日晚，美国总统特朗普夫妇在海湖庄园为G20峰会各代表团团长举行欢迎晚宴。</description>
+<pubDate>Tue, 15 Dec 2026 13:07:56 +0800</pubDate>
+</item>
+<item><title>今年前11个月民企发债规模同比增长超三成 融资不再“一条腿走路”</title><link>https://www.chinanews.com.cn/cj/2026/12-15/10748893.shtml</link><description>
+　　做生意的朋友可能比较关心两件事：钱好不好借，利息高不高。今年有一个明显的变化——企业融资不再只靠银行贷款“一条腿走路”，发债、上市，门路越来越多，这背后是中国金融供给结构的深层调整。</description>
+<pubDate>Tue, 15 Dec 2026 12:58:08 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
