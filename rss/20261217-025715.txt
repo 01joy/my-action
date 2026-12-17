@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>日本执政联盟就“无核三原则”磋商仍存分歧</title><link>https://www.chinanews.com.cn/gj/2026/12-17/10750165.shtml</link><description>
+　　视频丨日本执政联盟就“无核三原则”磋商仍存分歧</description>
+<pubDate>Thu, 17 Dec 2026 10:55:38 +0800</pubDate>
+</item>
+<item><title>早期宇宙形成恒星为何大很多？天文研究发现迄今最贫金属星系揭秘</title><link>https://www.chinanews.com.cn/gj/2026/12-17/10750174.shtml</link><description>
+　　中新网北京12月17日电 (记者 孙自法)为何早期宇宙形成的恒星比近期形成的恒星要大得多？天文学家最新研究发现来自宇宙大爆炸后10亿年、迄今所知最贫金属星系，为破解这一宇宙谜题提供了直接证据。</description>
+<pubDate>Thu, 17 Dec 2026 10:55:10 +0800</pubDate>
+</item>
+<item><title>日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕</title><link>https://www.chinanews.com.cn/gj/2026/12-17/10750158.shtml</link><description>
+　　视频丨日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕</description>
+<pubDate>Thu, 17 Dec 2026 10:52:34 +0800</pubDate>
+</item>
+<item><title>新思想引领新征程·南疆新貌 |“五环”聚力织就南疆发展新格局</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750163.shtml</link><description>
+
+　　占新疆总面积近三分之二的南疆，高山环抱盆地、大漠绿洲相邻。党的十八大以来，在习近平总书记关于南疆工作的重要指示精神指引下，新疆聚焦“牵一发而动全身”的重点领域，持续夯实南疆发展根基，公路、铁路、机场、电力、生态环环联动、互为支撑，推动南疆迈向高质量发展新阶段。</description>
+<pubDate>Thu, 17 Dec 2026 10:52:14 +0800</pubDate>
+</item>
+<item><title>封关一年，海南热度持续攀升</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750167.shtml</link><description>
+　　中新网海口12月17日电 (记者 张茜翼)在海口从事国际贸易业务的斯洛伐克客商雅恩·克里克思(Jan Kerekes)眼里，海南是“境外投资商、生产商的试验场”：进口商品享受免税，先在这里试市场反响，销路不错再拓展到中国内地。</description>
+<pubDate>Thu, 17 Dec 2026 10:49:42 +0800</pubDate>
+</item>
+<item><title>视频丨学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750152.shtml</link><description>
+
+　　15日至16日，学习贯彻党的二十届五中全会精神中央宣讲团在澳门特区为中央驻澳机构和中资企业代表、澳门特区管治团队和社会各界代表进行了两场宣讲，并现场交流互动。</description>
+<pubDate>Thu, 17 Dec 2026 10:49:08 +0800</pubDate>
+</item>
+<item><title>展览场馆服务两项新国标发布 明年3月起实施</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750171.shtml</link><description>
+　　记者今天了解到，市场监管总局修订发布《展览场馆服务管理规范》《展览物流服务基本要求》两项国家标准，新版标准将于2027年3月1日起实施。</description>
+<pubDate>Thu, 17 Dec 2026 10:46:02 +0800</pubDate>
+</item>
+<item><title>南方多地冻雨来袭：如何形成、危害多大？</title><link>https://www.chinanews.com.cn/life/2026/12-17/10750151.shtml</link><description>
+
+　　新华社武汉12月16日电(记者张阳)近期，大范围雨雪冰冻天气影响我国中东部多地。据气象预报，17日夜间至19日，黄河以南大部地区将再次出现大范围雨雪冰冻天气过程，湖北南部、湖南中西部、贵州中北部等地部分地区有冻雨或冰粒，尤其是湖北、湖南、贵州等地，局地冻雨持续时间可达3天以上，此次过程与前期雨雪落区重叠度较高。冻雨是如何形成的？为何多发于南方？危害有多大，又该如何防范？记者就此采访了气象专家。</description>
+<pubDate>Thu, 17 Dec 2026 10:42:42 +0800</pubDate>
+</item>
+<item><title>视频丨争分夺秒抢救被困群众 武警官兵奋战在柳家岔村的24小时</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750138.shtml</link><description>
+
+　　12月14日5时13分，甘肃省白银市会宁县发生5.8级地震。地震发生后，武警甘肃总队官兵迅速向震中集结。地震后的第一天，官兵们争分夺秒抢救被困群众，连续奋战24个小时。完成人员搜救转移后，又马上转入受灾群众的安置和保障工作中。</description>
+<pubDate>Thu, 17 Dec 2026 10:40:46 +0800</pubDate>
+</item>
+<item><title>唱响家国同心的和声</title><link>https://www.chinanews.com.cn/ll/2026/12-17/10750121.shtml</link><description>
+　　唱响家国同心的和声(暖闻热评)</description>
+<pubDate>Thu, 17 Dec 2026 10:38:50 +0800</pubDate>
+</item>
+<item><title>湖南省生态环境厅原党组副书记、副厅长黄宇被“双开”</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750148.shtml</link><description>
+　　中新网12月17日电 据湖南省纪委监委消息：经湖南省委批准，湖南省纪委监委对湖南省生态环境厅原党组副书记、副厅长黄宇严重违纪违法问题进行了立案审查调查。</description>
+<pubDate>Thu, 17 Dec 2026 10:37:33 +0800</pubDate>
+</item>
+<item><title>用中华优秀传统文化涵养党性</title><link>https://www.chinanews.com.cn/ll/2026/12-17/10750129.shtml</link><description>
+　　【学习贯彻党的二十届五中全会精神】</description>
+<pubDate>Thu, 17 Dec 2026 10:36:21 +0800</pubDate>
+</item>
+<item><title>中柬音乐交流专场活动在柬埔寨金边举行</title><link>https://www.chinanews.com.cn/gj/2026/12-17/10750160.shtml</link><description>
+　　中新网金边12月17日电(张安琪 杨强)当地时间16日，“澜湄民心相通·中柬音乐交流专场”在柬埔寨王家农业大学举行，柬农林渔业部副国务秘书苏恩·塞雷、王家农业大学校长吴文檀，以及该校师生和各界代表约500人出席活动。</description>
+<pubDate>Thu, 17 Dec 2026 10:34:25 +0800</pubDate>
+</item>
+<item><title>持续筑牢粮食安全屏障</title><link>https://www.chinanews.com.cn/ll/2026/12-17/10750125.shtml</link><description>
+　　保障粮食安全，从来不是一个孤立的农业议题，必须放在经济社会大盘子里审视。贯彻落实中央经济工作会议精神，应毫不放松抓好粮食生产，还应优化供给结构、确保市场平稳运行、增强抗风险能力，持续筑牢粮食安全屏障，牢牢掌握粮食安全主动权。</description>
+<pubDate>Thu, 17 Dec 2026 10:33:27 +0800</pubDate>
+</item>
+<item><title>为全球经济治理贡献中国方案</title><link>https://www.chinanews.com.cn/ll/2026/12-17/10750161.shtml</link><description>
+　　当地时间12月14日，国家主席习近平在美国迈阿密出席二十国集团(G20)领导人第二十一次峰会并发表重要讲话，着眼世界经济面临的新形势新挑战，立足G20使命任务，就如何促进全球增长提出中国方案，展现了中国不断以自身发展为世界提供新机遇的天下情怀，为变乱交织的世界注入更多确定性和正能量。</description>
+<pubDate>Thu, 17 Dec 2026 10:32:57 +0800</pubDate>
+</item>
+<item><title>美国网红“甲亢哥”重返重庆 与街舞团队热情互动</title><link>https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-17/1214251.shtml</link><description>
+
+12月16日晚，美国网红“甲亢哥”现身重庆两江新区钻石广场，与不齐舞团重聚，并与重庆#8204;霹雳舞少年#8204;秋秋（李勇秋）团队互动交流。其间，“甲亢哥”与街舞爱好者一起跳舞、切磋，感受重庆街舞文化，并欣赏山城璀璨夜景。图为“甲亢哥”与霹雳舞少年#8204;秋秋团队切磋。中新社记者 何蓬磊 摄
+
+12月16日晚，美国网红“甲亢哥”现身重庆两江新区钻石广场，与不齐舞团重聚，并与重庆#8204;霹雳舞少年#8204;秋秋（李勇秋）团队互动交流。其间，“甲亢哥”与街舞爱好者一起跳舞、切磋，感受重庆街舞文化，并欣赏山城璀璨夜景。图为“甲亢哥”与霹雳舞少年#8204;秋秋交流。中新社记者 何蓬磊 摄
+
+12月16日晚，美国网红“甲亢哥”现身重庆两江新区钻石广场，与不齐舞团重聚，并与重庆#8204;霹雳舞少年#8204;秋秋（李勇秋）团队互动交流。其间，“甲亢哥”与街舞爱好者一起跳舞、切磋，感受重庆街舞文化，并欣赏山城璀璨夜景。图为“甲亢哥”（左二）与不齐舞团互动，齐跳“科目三”舞蹈。中新社记者 何蓬磊 摄
+
+12月16日晚，美国网红“甲亢哥”现身重庆两江新区钻石广场，与不齐舞团重聚，并与重庆#8204;霹雳舞少年#8204;秋秋（李勇秋）团队互动交流。其间，“甲亢哥”与街舞爱好者一起跳舞、切磋，感受重庆街舞文化，并欣赏山城璀璨夜景。图为“甲亢哥”在钻石广场欣赏重庆夜景。中新社记者 何蓬磊 摄</description>
+<pubDate>Thu, 17 Dec 2026 10:31:38 +0800</pubDate>
+</item>
+<item><title>2030年世界杯名额分配方案确定 亚洲区获8个直通名额</title><link>https://www.chinanews.com.cn/ty/2026/12-17/10750157.shtml</link><description>
+　　中新社北京12月17日电 当地时间16日，国际足联理事会在卡塔尔多哈举行会议，确认2030年世界杯决赛圈将有48支球队参赛，并敲定决赛阶段名额分配方案。亚洲区仍获8个直通名额和1个洲际附加赛席位。</description>
+<pubDate>Thu, 17 Dec 2026 10:30:01 +0800</pubDate>
+</item>
+<item><title>11项农产品辐照工艺国标陆续实施 护航储运安全与营养品质</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750162.shtml</link><description>
+　　记者今天了解到，市场监管总局修订发布的《农产品辐照工艺》等11项农产品辐照工艺系列国家标准近期陆续实施，涵盖了豆类及其制品、谷物及其制品、干果、莲子、脱水蔬菜、香料和调味品、熟肉制品、冷却肉、大蒜、桂圆干和花粉农产品。</description>
+<pubDate>Thu, 17 Dec 2026 10:29:45 +0800</pubDate>
+</item>
+<item><title>台湾大提琴手：一曲《故乡的云》，两岸皆是故乡</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750156.shtml</link><description>
+　　中新社福州12月17日电 题：台湾大提琴手：一曲《故乡的云》，两岸皆是故乡</description>
+<pubDate>Thu, 17 Dec 2026 10:28:49 +0800</pubDate>
+</item>
+<item><title>三地共种一棚菜</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750123.shtml</link><description>
+　　冬日的阳光，照进沧州市青县司马庄绿豪农业专业合作社。暖意融融的连拱3号蔬菜大棚里，黑长茄油亮饱满，白玉茄条顺莹润，拇指茄玲珑透亮。</description>
+<pubDate>Thu, 17 Dec 2026 10:28:11 +0800</pubDate>
+</item>
+<item><title>甘肃会宁震中见闻：板房搭建有序推进 中小学陆续复课</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750155.shtml</link><description>
+　　中新社甘肃会宁12月17日电 (记者 闫姣 邢翀)夜幕降临，甘肃会宁山区气温骤降。在此次地震震中区域老君坡镇谢家岔村，受灾村民陆续从帐篷搬进更为温暖、坚固的安置板房。屋内炉火正旺，床铺上被褥齐整。</description>
+<pubDate>Thu, 17 Dec 2026 10:27:57 +0800</pubDate>
+</item>
+<item><title>问界以智慧科技点亮第三届华语音乐文学盛典</title><link>https://www.chinanews.com.cn/cul/2026/12-17/10750133.shtml</link><description>
+　　12月16日，第三届华语音乐文学盛典暨问界2026华语音乐文学之夜在重庆盛大启幕。继2025年首次合作后，问界再度成为本届盛典首席全程战略合作伙伴及唯一指定用车。从初次携手到再度同行，双方持续拓宽“科技+文艺”跨界融合的创新路径。</description>
+<pubDate>Thu, 17 Dec 2026 10:26:57 +0800</pubDate>
+</item>
+<item><title>好故事如何被出版、阅读和看见：番茄小说携手香港联合出版集团举办作家对谈</title><link>https://www.chinanews.com.cn/cul/2026/12-17/10750137.shtml</link><description>
+　　近日，番茄小说与香港联合出版集团在香港共同举办作家对谈，以“好故事如何被出版、阅读和看见”为主题，邀约作家蔡崇达，香港都会大学助理教授邵栋，番茄小说殿堂作家三九音域，番茄小说作家柠檬羽嫣、我爱吃猫片哇，以及番茄小说副总编辑九黎，围绕故事创作、出版到抵达读者的过程展开交流。</description>
+<pubDate>Thu, 17 Dec 2026 10:26:15 +0800</pubDate>
+</item>
+<item><title>青海省教育厅原党组成员宁栋被开除党籍</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750150.shtml</link><description>
+　　中新网12月17日电 据青海省纪委监委消息：经中共青海省委批准，青海省纪委监委对青海省教育厅原党组成员、省教育招生考试院原院长宁栋严重违纪违法问题进行了立案审查调查。</description>
+<pubDate>Thu, 17 Dec 2026 10:25:47 +0800</pubDate>
+</item>
+<item><title>提升治理效能 开创香港更美好明天——党的二十届五中全会精神宣讲活动在香港各界引发热烈反响</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750154.shtml</link><description>
+　　新华社香港12月16日电#8195;题：提升治理效能 开创香港更美好明天——党的二十届五中全会精神宣讲活动在香港各界引发热烈反响</description>
+<pubDate>Thu, 17 Dec 2026 10:25:31 +0800</pubDate>
+</item>
+<item><title>中国人寿获“金标杆·新金融竞争力”“21世纪金融竞争力优秀案例”等多项荣誉</title><link>https://www.chinanews.com.cn/cj/2026/12-17/10750146.shtml</link><description>
+　　近日，中国人寿保险股份有限公司(以下简称“中国人寿”，股票代码：601628.SH，2628.HK)斩获多项荣誉。在南方周末新金融大会发布的“金标杆·新金融竞争力测评”中，该公司位列“新金融力量寿险TOP5”，寿险数智理赔新范式荣获“年度新金融创新案例”；在《21世纪经济报道》发布的“21世纪金融竞争力优秀案例(2026年)”中，该公司荣获“年度卓越保险公司”称号，其《看见时代面孔》第二季中国人寿个险营销30周年纪录片入选“年度卓越品牌案例”。</description>
+<pubDate>Thu, 17 Dec 2026 10:25:01 +0800</pubDate>
+</item>
+<item><title>护航企业出海 联通内外市场：交通银行锻造跨境金融新优势</title><link>https://www.chinanews.com.cn/cj/2026/12-17/10750144.shtml</link><description>
+　　刚刚闭幕的中央经济工作会议明确提出，推进百年变局下高水平对外开放，深入实施贸易投资一体化战略，健全海外综合服务体系，稳步推进人民币国际化，高质量共建“一带一路”，为下一阶段对外开放工作划定了清晰方向。随着中国企业从“商品出口”向“全球产业链布局”升级，跨境经营早已不止于一笔订单的汇款结算，融资调度、汇率避险、跨区域资金管理等综合需求持续攀升。</description>
+<pubDate>Thu, 17 Dec 2026 10:24:55 +0800</pubDate>
+</item>
+<item><title>最新天文研究：天基观测地球建模或助探寻类地宜居行星</title><link>https://www.chinanews.com.cn/gj/2026/12-17/10750114.shtml</link><description>
+　　中新网北京12月17日电 (记者 孙自法)如何在太阳系外寻找类地的宜居行星，长期以来一直广受关注。</description>
+<pubDate>Thu, 17 Dec 2026 10:18:08 +0800</pubDate>
+</item>
+<item><title>最高人民法院发布7件依法惩处洗钱犯罪典型案例</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750142.shtml</link><description>
+　　中新网12月17日电 据最高人民法院微信公众号消息，近年来，随着我国犯罪形势的结构发生变化，洗钱犯罪与相关犯罪交织共生，手段不断翻新、升级，模式快速迭代，呈团伙化、专业化趋势，隐蔽性和复杂性明显增强，严重破坏金融管理秩序、危害国家金融安全，社会危害性大，应依法从严惩处。</description>
+<pubDate>Thu, 17 Dec 2026 10:18:04 +0800</pubDate>
+</item>
+<item><title>云南援建尼泊尔太阳能公共浴室交付使用</title><link>https://www.chinanews.com.cn/gj/2026/12-17/10750085.shtml</link><description>
+　　中新社加德满都12月16日电 (记者 崔楠)中国云南省援建的太阳能公共浴室16日在尼泊尔加德满都谷地勒利德布尔市库彭多尔(Kupondole)社区交付使用，预计惠及周边约4000名居民。</description>
+<pubDate>Thu, 17 Dec 2026 10:17:28 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
