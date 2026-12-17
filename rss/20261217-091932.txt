@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>中国矿井里的AI翻译官</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750457.shtml</link><description>
+　　中新网太原12月17日电 题：中国矿井里的AI翻译官</description>
+<pubDate>Thu, 17 Dec 2026 17:09:51 +0800</pubDate>
+</item>
+<item><title>冰雪微笑曲线｜倒计时牌下的长春期待</title><link>https://www.chinanews.com.cn/ty/2026/12-17/10750449.shtml</link><description>
+　　人民网长春12月16日电 (姜迪)15日，“开局之年看中国·冰雪微笑曲线——共赴大冬会青春之约”网络主题宣传活动走进长春，从博物馆里的城市记忆到粉雪乐园的欢腾夜色，触摸这座北国春城迎接2027长春大冬会的真实温度。</description>
+<pubDate>Thu, 17 Dec 2026 17:05:44 +0800</pubDate>
+</item>
+<item><title>广西纵深推进强边固防 建设更高水平平安广西</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750438.shtml</link><description>
+　　中新网南宁12月17日电 (林浩)12月17日，广西壮族自治区党委政法委分管日常工作的副书记李玉振介绍，2026年以来，广西政法部门聚焦平安广西建设重点任务，忠诚履职尽责，全力维护民族团结、社会稳定、边疆安宁，全区民众安全感保持在98%以上。</description>
+<pubDate>Thu, 17 Dec 2026 17:05:30 +0800</pubDate>
+</item>
+<item><title>甘肃陇南深山桶装天麻 林下生金</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750437.shtml</link><description>
+　　中新网兰州12月17日电 (高垚 石晨)寒意渐浓，甘肃陇南市武都区裕河镇的村民“猫”进了深山，林子底下，一桶桶天麻正赶着出土。</description>
+<pubDate>Thu, 17 Dec 2026 17:04:32 +0800</pubDate>
+</item>
+<item><title>为生育养育减负 多地打出政策“组合拳”</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750447.shtml</link><description>
+　　新华社杭州12月16日电#8195;题：为生育养育减负 多地打出政策“组合拳”</description>
+<pubDate>Thu, 17 Dec 2026 17:04:16 +0800</pubDate>
+</item>
+<item><title>广东多举措防御强冷空气</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750435.shtml</link><description>
+　　中新网广州12月17日电 (记者 王坚)广东省防总17日举行全省强冷空气防御工作会议，认真落实广东省委、省政府工作部署，分析研判强冷空气及低温冰冻、大风天气形势，动员部署防御工作，全力以赴确保人民群众生命财产安全。</description>
+<pubDate>Thu, 17 Dec 2026 17:03:48 +0800</pubDate>
+</item>
+<item><title>绵绵吉祥 喜气洋洋！2027年总台春晚主题、主标识发布</title><link>https://www.chinanews.com.cn/cul/2026/12-17/10750429.shtml</link><description>
+　　绵绵祥瑞至，户户喜洋洋。12月17日，中央广播电视总台《2027年春节联欢晚会》发布主题和主标识。总台羊年春晚以“绵绵吉祥 喜气洋洋”为主题，在绵绵岁月中传承中华文脉，在洋洋喜气中礼赞锦绣山河。</description>
+<pubDate>Thu, 17 Dec 2026 17:03:34 +0800</pubDate>
+</item>
+<item><title>福建莆田湄洲妈祖起驾赴泰国巡安</title><link>https://www.chinanews.com.cn/tp/2026/12-17/10750443.shtml</link><description>
+
+图为妈祖銮驾在海内外信众的簇拥护送下，从湄洲妈祖祖庙启程。中新社记者 吕明 摄
+
+图为妈祖銮驾在海内外信众的簇拥护送下，从湄洲妈祖祖庙启程。中新社记者 吕明 摄
+
+图为妈祖銮驾在海内外信众的簇拥护送下启程。中新社记者 吕明 摄
+
+图为妈祖銮驾抵达文甲码头。中新社记者 吕明 摄
+
+图为妈祖行三献礼仪式。中新社记者 吕明 摄</description>
+<pubDate>Thu, 17 Dec 2026 17:03:32 +0800</pubDate>
+</item>
+<item><title>海南自贸港发布封关一年“成绩单”</title><link>https://www.chinanews.com.cn/cj/2026/12-17/10750432.shtml</link><description>
+　　中新社海口12月17日电 (记者 张茜翼)海南省新闻办公室17日举办海南自由贸易港封关一年专场新闻发布会，发布封关一年“成绩单”。</description>
+<pubDate>Thu, 17 Dec 2026 17:02:54 +0800</pubDate>
+</item>
+<item><title>第三届“西部青训杯”圆满落幕 八地青少年齐聚赣州绿茵场追梦</title><link>https://www.chinanews.com.cn/ty/2026/12-17/10750444.shtml</link><description>
+　　中新网赣州12月17日电 (记者 刘力鑫)16日下午，随着决赛终场哨响，第三届“西部青训杯”青少年足球交流赛顺利落幕。经过多轮激烈角逐，男子组冠亚季军分别由赣州U14、伊犁U14、毕节U14获得；女子组冠亚季军分别由赣州U14、志丹U14、喀什U14获得。</description>
+<pubDate>Thu, 17 Dec 2026 17:01:50 +0800</pubDate>
+</item>
+<item><title>菲律宾副总统莎拉被弹劾</title><link>https://www.chinanews.com.cn/gj/2026/12-17/10750453.shtml</link><description>
+　　新华社马尼拉12月17日电(记者赵晨捷#8195;李萌)菲律宾参议院17日投票表决结果显示，副总统莎拉·杜特尔特被弹劾。(完）</description>
+<pubDate>Thu, 17 Dec 2026 17:01:20 +0800</pubDate>
+</item>
+<item><title>重庆江北国际机场货邮吞吐量首超70万吨创历史新高</title><link>https://www.chinanews.com.cn/cj/2026/12-17/10750431.shtml</link><description>
+　　中新社重庆12月17日电 (梁钦卿)重庆江北国际机场17日公布，该机场2026年度货邮吞吐量已成功突破70万吨大关，创历史新高。此外，该机场2026年前11个月的国际中转货量同比增幅达290%。</description>
+<pubDate>Thu, 17 Dec 2026 17:01:16 +0800</pubDate>
+</item>
+<item><title>青砖藏声，百年未央——天津大公报旧址修缮开放</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750445.shtml</link><description>
+　　中新网天津12月17日电 题：青砖藏声，百年未央——天津大公报旧址修缮开放</description>
+<pubDate>Thu, 17 Dec 2026 17:01:08 +0800</pubDate>
+</item>
+<item><title>新华时评｜宏观政策有为，治理效能向优</title><link>https://www.chinanews.com.cn/ll/2026/12-17/10750442.shtml</link><description>
+　　新华社北京12月15日电#8195;题：宏观政策有为，治理效能向优</description>
+<pubDate>Thu, 17 Dec 2026 17:00:36 +0800</pubDate>
+</item>
+<item><title>霍尔木兹海峡一油轮遭不明投射物击中</title><link>https://www.chinanews.com.cn/gj/2026/12-17/10750327.shtml</link><description>
+　　英国海上贸易行动办公室当地时间12月17日通报，霍尔木兹海峡发生一起海上安全事件，一艘油轮在驶出海峡时遭不明投射物击中。目前，所有船员均已确认安全，暂未发现环境污染情况。</description>
+<pubDate>Thu, 17 Dec 2026 16:59:56 +0800</pubDate>
+</item>
+<item><title>会宁5.8级地震后板房加紧建设 保障群众生活</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750433.shtml</link><description>
+　　视频丨会宁5.8级地震后板房加紧建设 保障群众生活</description>
+<pubDate>Thu, 17 Dec 2026 16:59:10 +0800</pubDate>
+</item>
+<item><title>江西庐山等高海拔山区将有大到暴雪或冻雨</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750440.shtml</link><description>
+　　中新网南昌12月17日电 (朱莹)江西省气象台17日发布消息称，12月17日至19日，江西阴雨湿冷天气仍将持续。庐山、幕阜山、九岭山、武功山、三清山等高海拔山区有大到暴雪，局地有冻雨，暴雪区积雪深度可达4厘米至8厘米；其间，江湖水面、平原河谷和高海拔山区阵风可达8级。</description>
+<pubDate>Thu, 17 Dec 2026 16:58:38 +0800</pubDate>
+</item>
+<item><title>技术有温度 善意能生长 盛趣游戏郭臻讲述AI普惠新答卷</title><link>https://www.chinanews.com.cn/cj/2026/12-17/10750415.shtml</link><description>
+　　岁末的上海，一场属于游戏公益人的温暖聚会如期而至。12月17日，在2026年游戏产业年会游戏责任论坛——2026游戏公益盛典上，盛趣游戏党委书记郭臻发表《从数字平权到AI普惠：技术有温度善意能生长》主题演讲，从坚持四年的绿色电脑教室，到走进课堂的游戏化课程，再到借助AI传播的古老东巴文，用一个个带着温度的一线故事，分享了人工智能时代游戏企业投身社会责任的新实践、新思考。</description>
+<pubDate>Thu, 17 Dec 2026 16:57:36 +0800</pubDate>
+</item>
+<item><title>从11月份经济数据看中国经济增长点</title><link>https://www.chinanews.com.cn/cj/2026/12-17/10750427.shtml</link><description>
+　　权威解读｜从11月份经济数据看中国经济增长点</description>
+<pubDate>Thu, 17 Dec 2026 16:57:26 +0800</pubDate>
+</item>
+<item><title>中国科研团队刷新超导转变温度纪录</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750405.shtml</link><description>
+　　中新网长春12月17日电 (记者 郭佳)向室温超导迈进，中国科研团队取得新突破。记者17日从吉林大学获悉，该校物理学院刘广韬、黄晓丽两个科研团队在氢基超导研究领域取得新进展，均在高压条件下观测到270K(约-3℃)及以上的超导转变，刷新了美德联合研究团队在250K(约-23℃)温度下实现的LaH#8321;#8320;超导纪录。</description>
+<pubDate>Thu, 17 Dec 2026 16:57:04 +0800</pubDate>
+</item>
+<item><title>甘肃会宁震区“一顶帐篷”连通万家邮路</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750411.shtml</link><description>
+　　中新网兰州12月17日电 (戴文昌)甘肃省白银市会宁县震中区域，一顶印有邮政标识的帐篷16日在安置点旁支起。当地邮政服务队连夜完成选址、搭设、设施配备和人员排班，设立党员先锋岗，搭建起抗震救灾临时邮局，把邮政服务延伸至救灾一线，连通震区民众的用邮路。</description>
+<pubDate>Thu, 17 Dec 2026 16:56:30 +0800</pubDate>
+</item>
+<item><title>探访河北滦州智慧共享中药房</title><link>https://www.chinanews.com.cn/tp/2026/12-17/10750436.shtml</link><description>
+
+12月17日，河北省滦州市中医医院智慧共享中药房内，中药从智药仓送出。李阳 摄
+
+12月17日，河北省滦州市中医医院智慧共享中药房内，医生打包中药准备寄出。李阳 摄
+
+12月17日，河北省滦州市中医医院智慧共享中药房内，医生二次复核药方。李阳 摄
+
+12月17日，河北省滦州市中医医院智慧共享中药房内，智能终审系统正审核药方。李阳 摄
+
+12月17日，河北省滦州市中医医院智慧共享中药房内，医生检查煎煮好的中药。李阳 摄
+
+12月17日，河北省滦州市九百户镇宜安村，村医正在上传病历和药方。赵宇涵 摄</description>
+<pubDate>Thu, 17 Dec 2026 16:56:14 +0800</pubDate>
+</item>
+<item><title>第十四届全国相声小品优秀节目展演在京开幕</title><link>https://www.chinanews.com.cn/cul/2026/12-17/10750410.shtml</link><description>
+　　中新网北京12月17日电 (记者 高凯)由中国文联、中国曲协主办的第十四届全国相声小品优秀节目展演日前在北京民族文化宫大剧院开幕。</description>
+<pubDate>Thu, 17 Dec 2026 16:55:28 +0800</pubDate>
+</item>
+<item><title>立足百年变局推进高水平对外开放——论学习贯彻中央经济工作会议精神</title><link>https://www.chinanews.com.cn/cj/2026/12-17/10750441.shtml</link><description>
+　　近期举行的中央经济工作会议提出，推进百年变局下高水平对外开放，努力塑造自主推动、安全韧性、合作共赢的对外开放新格局。在外部环境不确定性显著上升、国内经济转型任重道远的背景下，中央经济工作会议的部署对于我国扩大高水平自主开放具有重要意义。</description>
+<pubDate>Thu, 17 Dec 2026 16:55:18 +0800</pubDate>
+</item>
+<item><title>江苏泗洪：“检·爱”撑起残疾人司法保护伞</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750409.shtml</link><description>
+　　中新网宿迁12月17日电 题：江苏泗洪：“检·爱”撑起残疾人司法保护伞</description>
+<pubDate>Thu, 17 Dec 2026 16:54:52 +0800</pubDate>
+</item>
+<item><title>“侨兴南粤”风正劲  开启亚太经贸合作“下半场”</title><link>https://www.chinanews.com.cn/txy/2026/12-17/10750446.shtml</link><description>
+　　发布亚太地区产业合作及采购需求清单，推出33项合作需求、总额约14.3亿元；</description>
+<pubDate>Thu, 17 Dec 2026 16:54:44 +0800</pubDate>
+</item>
+<item><title>中国新增20国公民免签入境海南</title><link>https://www.chinanews.com.cn/gn/2026/12-17/10750406.shtml</link><description>
+　　中新社北京12月17日电 (记者 郭超凯)中国国家移民管理局17日发布公告，决定推出新增20国公民免签入境海南等6项政策措施，更好服务建设海南自由贸易港。</description>
+<pubDate>Thu, 17 Dec 2026 16:54:44 +0800</pubDate>
+</item>
+<item><title>一揽子调解，化解数十个潜在司法程序</title><link>https://www.chinanews.com.cn/fz/2026/12-17/10750439.shtml</link><description>
+　　昨天从当事人处得到消息：一起可能引发十多起案件、数十起法律程序的复杂争议，在通过一次和解全部解决后，法院解除了原来对客户股权、汽车等财产的查封，所有问题都得到了圆满解决。得到这个消息，我和当事人一样，非常高兴。</description>
+<pubDate>Thu, 17 Dec 2026 16:53:50 +0800</pubDate>
+</item>
+<item><title>记“四新”“三好”先进个人关慧明：戈壁上的“菜棚答卷”</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750408.shtml</link><description>
+　　中新网乌兰察布12月17日电 题：记“四新”“三好”先进个人关慧明：戈壁上的“菜棚答卷”</description>
+<pubDate>Thu, 17 Dec 2026 16:53:28 +0800</pubDate>
+</item>
+<item><title>高原冬市暖 增收促振兴——2026年日喀则市各县区冬季物交会一线见闻</title><link>https://www.chinanews.com.cn/sh/2026/12-17/10750407.shtml</link><description>
+　　寒风掠过雅鲁藏布江谷地，日喀则的冬天来得干脆。可就在这样的寒冬里，从谢通门县的年货集市到仁布县、拉孜县的县城广场，一顶顶白色帐篷支起来，一串串红灯笼挂起来，吆喝声、讨价声、藏戏唱腔、直播带货的提示音混在一起，把整条街烘得热气腾腾。</description>
+<pubDate>Thu, 17 Dec 2026 16:52:52 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
