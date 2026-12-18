@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>开放之门越开越大，海南如何让好生态变成发展新优势？</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751371.shtml</link><description>
+　　作者：中环报记者文雯</description>
+<pubDate>Fri, 18 Dec 2026 21:23:14 +0800</pubDate>
+</item>
+<item><title>第19届柬埔寨贸易博览会在金边举办</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-18/1214378.shtml</link><description></description>
+<pubDate>Fri, 18 Dec 2026 21:22:58 +0800</pubDate>
+</item>
+<item><title>“翰墨绘长征”展在杭开幕 国美师生以画笔重走长征路</title><link>https://www.chinanews.com.cn/cul/2026/12-18/10751362.shtml</link><description>
+　　中新网杭州12月18日电(曹丹)12月18日，“翰墨绘长征——纪念中国工农红军长征胜利90周年”师生作品展在浙江杭州开幕，展出20余位中国美术学院师生创作的版画、油画、综合绘画作品，展期至2027年1月18日。</description>
+<pubDate>Fri, 18 Dec 2026 21:14:49 +0800</pubDate>
+</item>
+<item><title>港企加码上海首发经济 沪港双城联动探索消费新场景</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751361.shtml</link><description>
+　　中新网上海12月18日电 (记者 李姝徵)从香港广东道到上海淮海中路，周大福将全球旗舰店布局延伸至沪上。记者18日从周大福获悉，周大福中国内地首间全球旗舰店已于今年12月在沪投入运营，一批融入上海特色建筑、白玉兰等元素的珠宝新品同步亮相，为沪港商贸交流与上海首发经济增添新内容。</description>
+<pubDate>Fri, 18 Dec 2026 21:14:47 +0800</pubDate>
+</item>
+<item><title>中国北方首次船对船LNG加注作业在天津港完成</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751325.shtml</link><description>
+　　中新社天津12月18日电 (记者 王君妍)液化天然气(LNG)加注船“海洋石油302”轮18日在天津港为双燃料汽车滚装船“桂江口”轮加注2550立方米LNG。</description>
+<pubDate>Fri, 18 Dec 2026 21:14:47 +0800</pubDate>
+</item>
+<item><title>上海启动2027届高校毕业生冬季招聘会</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10751308.shtml</link><description>
+　　中新网上海12月18日电 (记者 许婧)以“聚临港 筑未来”为主题的上海市2027届高校毕业生冬季招聘会17日在上海海事大学正式启动。招聘会现场汇聚200余家用人单位，提供7000余个用人需求，来自上海高校的5000余名在校大学生到场参会、现场面洽，为上海市高校冬季就业服务“暖心行动”拉开序幕。</description>
+<pubDate>Fri, 18 Dec 2026 21:14:45 +0800</pubDate>
+</item>
+<item><title>今年中国风光装机预计超21亿千瓦</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751332.shtml</link><description>
+　　中新社北京12月18日电 (记者 王梦瑶)2027年全国能源工作会议18日在北京召开。会议预计今年中国风电、光伏装机超21亿千瓦，光伏装机年底达13.8亿千瓦，风电装机达7.3亿千瓦。</description>
+<pubDate>Fri, 18 Dec 2026 21:14:13 +0800</pubDate>
+</item>
+<item><title>中方报告质疑比智两国联申《海洋生物多样性协定》秘书处方案</title><link>https://www.chinanews.com.cn/gn/2026/12-18/10751327.shtml</link><description>
+　　中新社北京12月18日电 (记者 阮煜琳)中国自然资源部海洋发展战略研究所专家牵头编制的《“十问”比利时和智利联合申办〈海洋生物多样性协定〉秘书处》18日在北京发布。报告从条约法解释规则、多边国际组织运行实践等方面，对比利时和智利提出的联合申办《海洋生物多样性协定》秘书处的方案进行评估。</description>
+<pubDate>Fri, 18 Dec 2026 21:14:13 +0800</pubDate>
+</item>
+<item><title>2026创交会暨海交会在穗开幕 赋能大湾区科创发展</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751342.shtml</link><description>
+　　中新网广州12月18日电 (记者 王坚)2026中国创新创业成果交易会暨中国海外人才交流大会18日在广州开幕。大会以“聚全球、创未来”为主题，立足粤港澳大湾区联动全球创新资源，推动两大国家级科创人才平台深度融合，着力构建“人才—技术—资本—市场—产业”创新生态闭环，推动创新链、产业链、资金链、人才链协同发展。</description>
+<pubDate>Fri, 18 Dec 2026 21:13:15 +0800</pubDate>
+</item>
+<item><title>广西推动AI赋能千行百业超级联赛“智慧城市”大赛成果落地</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751333.shtml</link><description>
+　　中新网南宁12月18日电(胡田田)当前，在南宁市江滨休闲公园的一处邕江排口，正有一台智能监测设备正对管口的水流、水质作全天候监测。它能识别水体浑浊、异色等情况，也能监测管网水位，研判江水倒灌风险。遇到险情，系统会马上发出预警，运维人员十几分钟即可到场处置。</description>
+<pubDate>Fri, 18 Dec 2026 21:13:15 +0800</pubDate>
+</item>
+<item><title>交通赋能“中国铅笔第一镇” 助浙江山区产业奔赴大市场</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751344.shtml</link><description>
+　　中新网丽水12月18日电(蓝伊旎 瞿鸿)在“中国铅笔第一镇”——浙江丽水庆元县竹口镇，每年有超50亿支铅笔沿着龙庆高速奔赴各地。</description>
+<pubDate>Fri, 18 Dec 2026 21:13:13 +0800</pubDate>
+</item>
+<item><title>四川出动5200余人次应对低温雨雪天气 保障冬季用电安全</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10751345.shtml</link><description>
+　　中新网成都12月18日电 (记者 刘忠俊)受持续低温影响，四川多地近日出现降温雨雪天气，部分山区输电线路覆冰，全省用电需求随之走高。记者18日从国网四川省电力公司获悉，该公司已发布雨雪冰冻黄色预警，预警范围覆盖雅安、凉山、甘孜、阿坝、乐山、广元、巴中、达州等地，并已出动5200余人次对易覆冰输电线路开展专项特巡。</description>
+<pubDate>Fri, 18 Dec 2026 21:13:11 +0800</pubDate>
+</item>
+<item><title>北京王府井持续擦亮“大国首都金名片” 五年引进首店旗舰店等266家</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751347.shtml</link><description>
+　　中新网北京12月18日电 (记者 陈杭)北京王府井将持续擦亮“大国首都金名片”，为东城区高质量发展注入金街动能。把科技互动、艺术美陈、国潮沉浸、潮流快闪、光影夜游等消费新场景嵌入街区，扩展“AI+”场景应用。发展体验式、沉浸式消费，提升消费的“情绪价值”，让商业空间处处各美其美、相映成趣。</description>
+<pubDate>Fri, 18 Dec 2026 21:13:09 +0800</pubDate>
+</item>
+<item><title>中企助克罗地亚首都扩大全无人驾驶Robotaxi载客测试范围</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751357.shtml</link><description>
+　　中新社广州12月18日电 (记者 王坚)广州科技公司小马智行与克罗地亚出行公司Verne18日联合在线上宣布，克罗地亚首都萨格勒布的全无人驾驶Robotaxi载客测试范围，从最初的机场路线扩展至超过100公里的城市路网，进一步覆盖中心城区主要道路。</description>
+<pubDate>Fri, 18 Dec 2026 21:13:07 +0800</pubDate>
+</item>
+<item><title>中国网文出海发力“全球本土化” 助力漫剧海外市场爆发</title><link>https://www.chinanews.com.cn/cul/2026/12-18/10751352.shtml</link><description>
+　　中新社上海12月18日电 (记者 王笈)《2026中国网络文学出海趋势报告》18日在第五届上海国际网络文学周开幕式上发布。报告指出，网文与漫剧的协同正深刻重塑海外市场的增长结构；中国网文出海显现出“全球本土化”趋势——不只把作品送出去，也在当地吸纳创作人才、孵化顶尖作品，再通过全链开发打造成全球性IP。</description>
+<pubDate>Fri, 18 Dec 2026 21:13:07 +0800</pubDate>
+</item>
+<item><title>日本北海道突发7.2级地震</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10751360.shtml</link><description>
+　　中新网12月18日电 据日本媒体18日报道，日本北海道发生7.2级地震。</description>
+<pubDate>Fri, 18 Dec 2026 21:12:47 +0800</pubDate>
+</item>
+<item><title>总台记者观察丨新版“安保三文件”暴露日本政府摆脱战后军事束缚企图</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10751358.shtml</link><description>
+　　当地时间18日，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。日本的“安保三文件”指的是《国家安全保障战略》《国家防卫战略》和《防卫力量整备计划》这三份文件。“安保三文件”在2022年审议通过时，就被认为是标志着二战结束以来日本安保政策“由守转攻”的重大转向。</description>
+<pubDate>Fri, 18 Dec 2026 21:12:21 +0800</pubDate>
+</item>
+<item><title>日本通过新版“安保三文件” 民众在首相官邸前集会抗议</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10751356.shtml</link><description>
+　　当地时间18日，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。</description>
+<pubDate>Fri, 18 Dec 2026 21:11:17 +0800</pubDate>
+</item>
+<item><title>广西北海攥牢不锈钢“铁饭碗” 20亿项目签约筑牢产业底盘</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-18/10751312.shtml</link><description>
+　　中新网北海12月18日电(翟李强 陈雨晴)12月18日，广西北海市铁山港(临海)工业区管委会分别与11家不锈钢产业链企业签订投资建设合同，同时与广西科技大学、南宁职业技术大学签署战略合作协议。签约项目总投资20亿元，全部达产后预计实现年产值110亿元。项目落地将补齐当地不锈钢深加工环节短板，为产业绿色低碳转型、关键技术攻关提供智力支撑，进一步加固不锈钢新材料产业发展底盘。</description>
+<pubDate>Fri, 18 Dec 2026 21:10:09 +0800</pubDate>
+</item>
+<item><title>张凌赫、田曦薇霸榜！台媒评2026十大热剧，大陆剧领先台剧、韩剧</title><link>https://www.chinanews.com.cn/gn/2026/12-18/10751351.shtml</link><description>
+　　台湾一知名门户网站近日公布“2026十大热门戏剧”排行榜。10部上榜剧集中，陆剧占4席。</description>
+<pubDate>Fri, 18 Dec 2026 21:07:55 +0800</pubDate>
+</item>
+<item><title>内蒙古锡林郭勒：气温跌破&#x2212;20℃ 冰上赛龙舟</title><link>https://www.chinanews.com.cn/tp/2026/12-18/10751348.shtml</link><description>
+
+12月18日，内蒙古锡林郭勒盟乌拉盖管理区最低气温跌破#8722;20℃，2026—2027冰上龙舟超级联赛首站揭幕赛在这里举办。赛事执行国际冰上龙舟联合会2025年版竞赛规则，设12人200米、12人400米漂移赛和5人制100米直道赛3个项目，吸引国内16支队伍参赛。赛场上鼓点激越、冰花飞溅、呐喊声阵阵。图为比赛现场。赵光耀 摄
+
+12月18日，内蒙古锡林郭勒盟乌拉盖管理区最低气温跌破#8722;20℃，2026—2027冰上龙舟超级联赛首站揭幕赛在这里举办。赛事执行国际冰上龙舟联合会2025年版竞赛规则，设12人200米、12人400米漂移赛和5人制100米直道赛3个项目，吸引国内16支队伍参赛。赛场上鼓点激越、冰花飞溅、呐喊声阵阵。图为比赛现场。赵光耀 摄
+
+12月18日，内蒙古锡林郭勒盟乌拉盖管理区最低气温跌破#8722;20℃，2026—2027冰上龙舟超级联赛首站揭幕赛在这里举办。赛事执行国际冰上龙舟联合会2025年版竞赛规则，设12人200米、12人400米漂移赛和5人制100米直道赛3个项目，吸引国内16支队伍参赛。赛场上鼓点激越、冰花飞溅、呐喊声阵阵。图为比赛现场。赵光耀 摄
+
+12月18日，内蒙古锡林郭勒盟乌拉盖管理区最低气温跌破#8722;20℃，2026—2027冰上龙舟超级联赛首站揭幕赛在这里举办。赛事执行国际冰上龙舟联合会2025年版竞赛规则，设12人200米、12人400米漂移赛和5人制100米直道赛3个项目，吸引国内16支队伍参赛。赛场上鼓点激越、冰花飞溅、呐喊声阵阵。图为比赛现场。白嘎拉 摄
+
+12月18日，内蒙古锡林郭勒盟乌拉盖管理区最低气温跌破#8722;20℃，2026—2027冰上龙舟超级联赛首站揭幕赛在这里举办。赛事执行国际冰上龙舟联合会2025年版竞赛规则，设12人200米、12人400米漂移赛和5人制100米直道赛3个项目，吸引国内16支队伍参赛。赛场上鼓点激越、冰花飞溅、呐喊声阵阵。图为比赛现场。白嘎拉 摄</description>
+<pubDate>Fri, 18 Dec 2026 21:06:59 +0800</pubDate>
+</item>
+<item><title>既要AI跑得快，又要饭碗端得稳，如何来平衡？</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751350.shtml</link><description>
+　　点“经”之笔丨既要AI跑得快，又要饭碗端得稳，如何来平衡？</description>
+<pubDate>Fri, 18 Dec 2026 21:05:07 +0800</pubDate>
+</item>
+<item><title>哈尔滨中华巴洛克冰雕加紧制作</title><link>https://www.chinanews.com.cn/tp/2026/12-18/10751321.shtml</link><description>
+
+12月18日，哈尔滨中华巴洛克历史文化街区内，十二生肖主题冰雕正加紧雕刻。冰雕师以江冰为料，精琢生肖造型，百年老街与冰雕相映，静待游客前来打卡，感受冰雪民俗气息。中新社记者 赵宇航 摄  
+
+12月18日，哈尔滨中华巴洛克历史文化街区内，十二生肖主题冰雕正加紧雕刻。冰雕师以江冰为料，精琢生肖造型，百年老街与冰雕相映，静待游客前来打卡，感受冰雪民俗气息。中新社记者 赵宇航 摄  
+
+12月18日，哈尔滨中华巴洛克历史文化街区内，十二生肖主题冰雕正加紧雕刻。冰雕师以江冰为料，精琢生肖造型，百年老街与冰雕相映，静待游客前来打卡，感受冰雪民俗气息。中新社记者 赵宇航 摄  
+
+12月18日，哈尔滨中华巴洛克历史文化街区内，十二生肖主题冰雕正加紧雕刻。冰雕师以江冰为料，精琢生肖造型，百年老街与冰雕相映，静待游客前来打卡，感受冰雪民俗气息。中新社记者 赵宇航 摄  
+
+12月18日，哈尔滨中华巴洛克历史文化街区内，十二生肖主题冰雕正加紧雕刻。冰雕师以江冰为料，精琢生肖造型，百年老街与冰雕相映，静待游客前来打卡，感受冰雪民俗气息。中新社记者 赵宇航 摄  
+
+12月18日，哈尔滨中华巴洛克历史文化街区内，十二生肖主题冰雕正加紧雕刻。冰雕师以江冰为料，精琢生肖造型，百年老街与冰雕相映，静待游客前来打卡，感受冰雪民俗气息。中新社记者 赵宇航 摄  </description>
+<pubDate>Fri, 18 Dec 2026 21:04:45 +0800</pubDate>
+</item>
+<item><title>日本北海道发生7.2级地震</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10751349.shtml</link><description>
+　　新华社快讯：日本北海道发生7.2级地震。</description>
+<pubDate>Fri, 18 Dec 2026 21:04:27 +0800</pubDate>
+</item>
+<item><title>广西南宁打造面向东盟生物医药创新高地</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-18/10751328.shtml</link><description>
+　　中新社南宁12月18日电 (黄艳梅 陈秋霞)“我们计划在南宁筹建中国—东盟国际再生医学创新示范区，以细胞治疗与再生医学全产业链为核心，打造面向东盟的生物医药制造基地。”广西睿健生物科技有限公司总经理林晓18日表示。</description>
+<pubDate>Fri, 18 Dec 2026 21:02:05 +0800</pubDate>
+</item>
+<item><title>今年1-11月中国财政收入同比增长4.5%</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751329.shtml</link><description>
+　　中新社北京12月18日电 (记者 赵建华)中国财政部18日公布的数据显示，全国一般公共预算收入保持平稳增长。今年1-11月，全国一般公共预算收入209592亿元(人民币，下同)，同比增长4.5%。其中，全国税收收入174121亿元，增长5.6%。</description>
+<pubDate>Fri, 18 Dec 2026 21:01:51 +0800</pubDate>
+</item>
+<item><title>12月18日新闻夜读</title><link>https://www.chinanews.com.cn/iframe/2026/12-18/10751340.shtml</link><description></description>
+<pubDate>Fri, 18 Dec 2026 21:01:11 +0800</pubDate>
+</item>
+<item><title>中国官方连打“虎”：张灼华被开除公职、梁潮平被开除党籍</title><link>https://www.chinanews.com.cn/gn/2026/12-18/10751324.shtml</link><description>
+　　中新社北京12月18日电 中央纪委国家监委18日通报连打“虎”。其中，湖南省政协原副主席张灼华严重职务违法被开除公职，中国民航局原党组成员、纪检组组长梁潮平严重违纪违法被开除党籍。</description>
+<pubDate>Fri, 18 Dec 2026 21:00:55 +0800</pubDate>
+</item>
+<item><title>残疾人蓝皮书：中国残疾人事业发展指数稳步上升</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10751338.shtml</link><description>
+　　中新网嘉兴12月18日电(傅飞扬)12月18日，《残疾人蓝皮书·中国残疾人事业发展报告(2025—2026)》发布会暨残疾人社会保障发展研讨会在浙江省嘉兴市嘉善县举办。</description>
+<pubDate>Fri, 18 Dec 2026 20:59:42 +0800</pubDate>
+</item>
+<item><title>广东部署防范工作 应对超强厄尔尼诺事件影响</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10751337.shtml</link><description>
+　　中新网广州12月18日电 (记者 王坚)据广东省应急管理厅18日消息，受超强厄尔尼诺事件影响，广东今年冬季偏暖、降水偏多、阶段性寒潮突出，明年旱涝急转与强台风风险增大。</description>
+<pubDate>Fri, 18 Dec 2026 20:59:32 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
