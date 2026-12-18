@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>我国成功发射遥感五十号05星</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml</link><description>
+　　新华社太原12月19日电(李国利、李宸)12月19日1时12分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。</description>
+<pubDate>Sat, 19 Dec 2026 02:07:04 +0800</pubDate>
+</item>
+<item><title>CBA常规赛：山西队主场大胜吉林队 暂列联赛第三名</title><link>https://www.chinanews.com.cn/ty/2026/12-19/10751443.shtml</link><description>
+　　中新社太原12月18日电 (记者 胡健)18日晚，2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第15轮在山西太原进行，山西汾酒队主场以106:81击败吉林长白山恩都里队，拿下本赛季的第11场胜利，暂列联赛第三名。</description>
+<pubDate>Sat, 19 Dec 2026 00:29:20 +0800</pubDate>
+</item>
+<item><title>韩国强烈抗议日本新版安保文件有关独岛主张</title><link>https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml</link><description>
+　　中新社首尔12月19日电 (记者 金旭)韩国外交部当地时间18日强烈抗议日本通过新版“安保三文件”有关独岛(日本称“竹岛”)主权的不当主张，强调日本的防卫与安保政策应坚持和平宪法精神，朝着有助于维护地区和平与稳定的方向推进。</description>
+<pubDate>Sat, 19 Dec 2026 00:03:34 +0800</pubDate>
+</item>
+<item><title>补脾胃、壮筋骨、益气血！冬天吃它正合适</title><link>https://www.chinanews.com.cn/life/2026/12-19/10751442.shtml</link><description>
+　　牛肉堪称“天然补气食材”，其优质蛋白质含量高，有助于提高免疫力，且铁、锌、硒、B族维生素含量丰富，能补脾胃、强壮筋骨、安中益气。牛肉不同部位脂肪含量差异大，怎么选、怎么吃才更适合自己？一文了解↓↓</description>
+<pubDate>Sat, 19 Dec 2026 00:00:56 +0800</pubDate>
+</item>
+<item><title>塞尔维亚军工厂爆炸事故遇难人数上升至16人</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml</link><description>
+　　当地时间12月18日，塞尔维亚看守政府内务部紧急情况管理部门负责人卢卡·乔希奇在紧急情况指挥部会议上通报称，塞尔维亚军工厂爆炸事故遇难人数上升至16人。</description>
+<pubDate>Fri, 18 Dec 2026 23:50:31 +0800</pubDate>
+</item>
+<item><title>中方回应日本通过新版“安保三文件”：坚决反对，已提出严正交涉</title><link>https://www.chinanews.com.cn/gn/2026/12-18/10751439.shtml</link><description>
+　　中新社北京12月18日电 针对日本政府通过新版“安保三文件”，中国外交部发言人18日答记者问时表示，中方对此强烈不满、坚决反对，已向日方提出严正交涉。</description>
+<pubDate>Fri, 18 Dec 2026 23:45:39 +0800</pubDate>
+</item>
+<item><title>哈萨克斯坦应对原核试验场遗留问题获联大决议支持</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10751438.shtml</link><description>
+　　中新社阿斯塔纳12月18日电 (记者 单璐)哈萨克斯坦外交部18日发布消息称，联合国大会于当地时间17日通过了关于该国塞米巴拉金斯克地区恢复与发展问题的决议。这是自1997年联大在哈方倡议下通过首项相关决议以来，第12次就该地区通过决议。</description>
+<pubDate>Fri, 18 Dec 2026 23:33:16 +0800</pubDate>
+</item>
+<item><title>多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作</title><link>https://www.chinanews.com.cn/gn/2026/12-18/10751435.shtml</link><description>
+　　12月18日，国家防灾减灾救灾委员会办公室、应急管理部针对新一轮雨雪冰冻天气影响，在前期调拨1.5万件中央救灾物资基础上，会同国家粮食和物资储备局向安徽、湖北、湖南增加调拨防寒服、棉被等5万件中央救灾物资，支持当地妥善做好低温雨雪冰冻灾害处置工作，确保灾区群众安全温暖过冬。</description>
+<pubDate>Fri, 18 Dec 2026 22:43:29 +0800</pubDate>
+</item>
+<item><title>外交部发言人就日本政府通过新版“安保三文件”答记者问</title><link>https://www.chinanews.com.cn/gn/2026/12-18/10751434.shtml</link><description>
+　　问：12月18日，日本政府通过新版“安保三文件”(《国家安全保障战略》《国家防卫战略》《防卫力整备计划》)，提出未来5年防卫预算增加54%，2031年防卫相关经费占GDP的3%，发展中远程进攻性武器、加强持续作战能力、寻求强化“延伸威慑”等。文件并继续将中国称作“最大战略挑战”。请问中方有何评论？</description>
+<pubDate>Fri, 18 Dec 2026 22:34:16 +0800</pubDate>
+</item>
+<item><title>新疆留学生规模较2023年增长3.5倍</title><link>https://www.chinanews.com.cn/ydyl/2026/12-18/10751430.shtml</link><description>
+　　【中亚专线】新疆留学生规模较2023年增长3.5倍</description>
+<pubDate>Fri, 18 Dec 2026 22:26:10 +0800</pubDate>
+</item>
+<item><title>中餐出海纪录片国际共创 把“由胃至心”的故事讲给世界</title><link>https://www.chinanews.com.cn/hr/2026/12-18/10751427.shtml</link><description>
+　　中新社北京12月18日电 (记者 门睿 韩辉)“中餐的食材选择、烹饪技法都蕴含着一种哲学，我想做的就是把中餐推向全世界，让大家都能了解到这些每一个中国人都知道的知识。”世界厨师联合会亚洲区主席梁世安接受中新社记者采访时说。</description>
+<pubDate>Fri, 18 Dec 2026 22:22:14 +0800</pubDate>
+</item>
+<item><title>小学生写个“估计”都被画红线？台湾这场“用语纠察”，查的根本不是语言</title><link>https://www.chinanews.com.cn/gn/2026/12-18/10751429.shtml</link><description>
+　　“振聋发聩”成了台湾网民2026年度“最不会念的词”？</description>
+<pubDate>Fri, 18 Dec 2026 22:20:08 +0800</pubDate>
+</item>
+<item><title>王毅同塔吉克斯坦外长穆赫里丁会谈</title><link>https://www.chinanews.com.cn/gn/2026/12-18/10751416.shtml</link><description>
+　　中新社北京12月18日电 12月18日，中共中央政治局委员、外交部长王毅在北京同塔吉克斯坦外长穆赫里丁举行会谈。</description>
+<pubDate>Fri, 18 Dec 2026 22:10:45 +0800</pubDate>
+</item>
+<item><title>敦煌限定版139.9万元，焕新极氪009光辉上市发布</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751422.shtml</link><description>
+　　12月17日，极氪新一代四座超豪华旗舰——焕新极氪009光辉正式上市，共推出极氪009光辉、极氪009光辉典藏版、极氪009光辉敦煌限定版，售价分别为79.9万元、89.9万元、139.9万元。极氪携手敦煌官方深度共创的极氪009光辉敦煌限定版，是极氪品牌首款突破百万元级的车型，全球限量99台，其中，中国内地市场限量发售66台。购车权益方面，极氪用户及极氪009光辉用户下定焕新极氪009光辉，可享受至高价值12万元购车尾款减免，还可以享受多项专属礼遇。新车将于2027年1月陆续开启交付。</description>
+<pubDate>Fri, 18 Dec 2026 22:05:05 +0800</pubDate>
+</item>
+<item><title>马来西亚最大电子钱包将向商家收取手续费</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10751407.shtml</link><description>
+　　中新社吉隆坡12月18日电 (记者 刘育英)尽管遭到部分商家反对，马来西亚用户规模最大的电子钱包运营商——一触即通数码有限公司(TNG Digital)18日重申，将于2027年1月1日起征收0.5%的商家交易手续费，不会推迟实施或调低费率。</description>
+<pubDate>Fri, 18 Dec 2026 22:02:34 +0800</pubDate>
+</item>
+<item><title>第22批中国援圭亚那医疗队赴莱瑟姆开展义诊活动</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10751334.shtml</link><description>
+　　中新网圭亚那莱瑟姆12月18日电(洪顾麒 周树林 徐斌)连日来，第22批中国援圭亚那医疗队赴圭亚那西南部莱瑟姆(Lethem)地区，开展“百队千村行”系列义诊活动。医疗队先后在莱瑟姆地区医院及周边村落开展医疗服务，为当地居民提供疾病诊疗、健康咨询和药品发放等服务。</description>
+<pubDate>Fri, 18 Dec 2026 22:02:32 +0800</pubDate>
+</item>
+<item><title>平陆运河经济带“施工图”出炉 布局面向东盟产业链</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-18/10751417.shtml</link><description>
+　　中新社南宁12月18日电  广西官方18日举行新闻发布会介绍，《平陆运河经济带建设“十五五”实施方案》已于11月30日印发实施。到2030年，平陆运河综合效益将充分释放，平陆运河经济带地区生产总值年均增速6.5%以上，进出口贸易总额年均增速8%左右。</description>
+<pubDate>Fri, 18 Dec 2026 22:02:18 +0800</pubDate>
+</item>
+<item><title>寒潮来袭 长江干线部分航段实施临时交通管制</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10751419.shtml</link><description>
+　　中新网武汉12月18日电 (武一力 汤倩玲 刘庆峰)记者从长江海事局获悉，受新一轮寒潮影响，截至18日19时，长江干线安庆、芜湖段因江面能见度不良实施临时交通管制，长江黄石、九江段协助实施临时交通组织。当前，客(汽)渡线停航共15条。</description>
+<pubDate>Fri, 18 Dec 2026 22:02:10 +0800</pubDate>
+</item>
+<item><title>碧海银滩焕新 外伶仃岛小石嘴沙滩修复工程通过验收</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10751418.shtml</link><description>
+　　中新网珠海12月18日电 (记者 蔡敏婕)广东珠海万山海洋开发试验区担杆镇外伶仃岛小石嘴沙滩修复工程近日通过验收并交付使用，退化岸线重新铺展为连片金色沙滩。</description>
+<pubDate>Fri, 18 Dec 2026 22:02:10 +0800</pubDate>
+</item>
+<item><title>沁州黄、潞党参带动 山西长治推动特优农业提质增效</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751415.shtml</link><description>
+　　中新网太原12月18日电 (记者 李庭耀)“‘十五五’时期，长治将持续做强潞党参、沁州黄小米两大特优产业，同步带动杂粮、中药材、果蔬等特色产业协同发展，推动特优农业提质增效、一二三产深度融合，加快实现农业农村现代化。”山西省长治市委常委、副市长庞明明18日表示。</description>
+<pubDate>Fri, 18 Dec 2026 22:01:20 +0800</pubDate>
+</item>
+<item><title>晋东南门户长治推进现代物流业发展 打造中部崛起重要通道中心城市</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751414.shtml</link><description>
+　　中新网太原12月18日电 (记者 李庭耀)记者18日从中共山西省委宣传部、山西省人民政府新闻办公室举办的开局起步“十五五”系列主题新闻发布会获悉，作为山西的东南门户，长治将立足承东启西、连南接北区位优势，逐步构建“7+2+10+N”物流体系，打造中部崛起重要通道中心城市，建设全国新发展格局重要节点城市，更好服务全国统一大市场建设。</description>
+<pubDate>Fri, 18 Dec 2026 22:00:20 +0800</pubDate>
+</item>
+<item><title>有青少年被不法分子利用参与违法活动，香港警方捣黑社会团伙拘捕20人</title><link>https://www.chinanews.com.cn/dwq/2026/12-18/10751420.shtml</link><description>
+　　有青少年被不法分子利用，参与泼红油、提供私人账户洗钱等违法活动，香港警方捣黑社会团伙，拘捕20人</description>
+<pubDate>Fri, 18 Dec 2026 21:59:54 +0800</pubDate>
+</item>
+<item><title>山西长治能源转型嵌入产业升级 瞄准传统、新兴和未来</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751408.shtml</link><description>
+　　中新网太原12月18日电 (记者 李庭耀)记者18日从中共山西省委宣传部、山西省人民政府新闻办公室举办的开局起步“十五五”系列主题新闻发布会获悉，作为全国首批老工业城市和资源型城市产业转型升级示范区，长治市将坚持智能化、绿色化、融合化发展方向，依托现有产业基础，因地制宜发展新质生产力，着力构建具有长治特色“46221”的现代化产业体系。</description>
+<pubDate>Fri, 18 Dec 2026 21:59:28 +0800</pubDate>
+</item>
+<item><title>美国一AI染上“大厂病”，一天请示61435次，还招了11个智能体当“文员”走流程，马斯克吐槽：纯属添乱</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10751421.shtml</link><description>
+　　中新网12月18日电(冯小妍)美国企业家马斯克近日在社交平台X上转发了一则有关美国人工智能公司Anthropic的帖子。这则帖子讲述了一个颇具黑色幽默的故事：Anthropic一组内部AI智能体在协作过程中，竟然形成了一套繁琐的工作规程，出现了类似人类官僚主义体系的工作模式。</description>
+<pubDate>Fri, 18 Dec 2026 21:58:56 +0800</pubDate>
+</item>
+<item><title>女子中巡锦标赛：陈恩慧夺首胜 任怡嘉获封年度积分王</title><link>https://www.chinanews.com.cn/ty/2026/12-18/10751409.shtml</link><description>
+　　中新网广东珠海12月18日电 2026女子中巡锦标赛18日在广东珠海落幕。马来西亚华裔球员陈恩慧决赛轮打出71杆，以三轮208杆、低于标准杆5杆，1杆优势夺得女子中巡首胜。大连17岁选手任怡嘉获季军，并以明显优势加冕赛季积分王。</description>
+<pubDate>Fri, 18 Dec 2026 21:57:14 +0800</pubDate>
+</item>
+<item><title>四川省磷产业高质量发展供需对接活动在犍为举行</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10751413.shtml</link><description>
+　　中新网乐山12月18日电 (记者 刘忠俊)四川省磷产业高质量发展供需对接活动18日在乐山市犍为县举行。四川省、市相关部门，化工园区、企业、高校科研院所和金融机构代表参加了活动。活动依次进行了产业推介、政策解读、技术成果发布、供需清单对接和集中签约。</description>
+<pubDate>Fri, 18 Dec 2026 21:56:06 +0800</pubDate>
+</item>
+<item><title>杭州临安警方打掉一非法持枪团伙 共起获气枪5支</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10751412.shtml</link><description>
+　　中新网杭州12月18日电 (钱晨菲)18日，杭州市公安局召开新闻发布会，该局临安区分局成功打掉一个涉案6人的非法持枪团伙，在现场及后续搜查中，共起获气枪5支、铅弹200余发。</description>
+<pubDate>Fri, 18 Dec 2026 21:56:04 +0800</pubDate>
+</item>
+<item><title>（粤港澳大湾区）港科大百万奖金创业大赛广州收官</title><link>https://www.chinanews.com.cn/dwq/2026/12-18/10751401.shtml</link><description>
+　　中新社广州12月18日电 (记者 方伟彬)“香港科大-越秀集团”百万奖金国际创业大赛(下称“港科百创”)2026年度总决赛18日在香港科技大学(广州)落幕。经过现场路演、专家评审及激烈角逐，“泽孚光年”项目从1414个参赛项目中脱颖而出，斩获“2026年度·百万总冠军”，获得100万元人民币奖金。</description>
+<pubDate>Fri, 18 Dec 2026 21:55:28 +0800</pubDate>
+</item>
+<item><title>海外华裔青少年艺术作品展分享会举行 覆盖21国</title><link>https://www.chinanews.com.cn/hr/2026/12-18/10751402.shtml</link><description>
+　　中新社长沙12月18日电 (记者 鲁毅)“今后，我也要把更多好听的中国音乐分享给我的美国朋友，让他们了解并喜欢上中华文化。”18日，“百家姓·你我他”长沙市第五届海外华裔青少年艺术作品展分享会在长沙举行，来自美国新泽西州的华裔青少年高一扬通过视频分享学习中华传统文化的体会。</description>
+<pubDate>Fri, 18 Dec 2026 21:54:22 +0800</pubDate>
+</item>
+<item><title>“冰雪绘丹青”哈尔滨优秀美术作品展开幕</title><link>https://www.chinanews.com.cn/cul/2026/12-18/10751403.shtml</link><description>
+　　中新网哈尔滨12月18日电 (记者 田德雨)12月18日，由哈尔滨市文学艺术界联合会主办的“美术里的新时代——‘冰雪绘丹青’哈尔滨优秀美术作品展”在哈尔滨美术馆开幕。</description>
+<pubDate>Fri, 18 Dec 2026 21:54:20 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
