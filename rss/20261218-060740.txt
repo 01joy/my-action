@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>东方雨虹重新定义石膏板：从一块板，到人居系统</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10750938.shtml</link><description>
+　　南方梅雨季，吊顶长出霉斑；北方供暖季，隔墙悄然开裂。这些困扰中国家庭多年的问题，源头往往指向同一个被忽视的基层材料——石膏板。</description>
+<pubDate>Fri, 18 Dec 2026 14:00:43 +0800</pubDate>
+</item>
+<item><title>各地开展创新国防教育 筑牢全民国防根基</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10750910.shtml</link><description>
+　　视频丨各地开展创新国防教育 筑牢全民国防根基</description>
+<pubDate>Fri, 18 Dec 2026 13:49:36 +0800</pubDate>
+</item>
+<item><title>一张图的“快”与“慢”</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10750909.shtml</link><description>
+　　12月28日，全国铁路又要换一张图了。对普通人来说，“调图”这个词不常挂在嘴边，却实实在在落在每一次购票、每一趟行程里。据国铁集团消息，此次新增219列图定旅客列车，多条高铁通道增开复兴号，雄商高铁、巢马高铁、淮蚌高铁等新线进一步释放运力。很多城市之间，原先要绕一笔的行程，如今可以拉直了走。</description>
+<pubDate>Fri, 18 Dec 2026 13:47:18 +0800</pubDate>
+</item>
+<item><title>湖南发布暴雪橙色预警 局地积雪深度可达20厘米以上</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10750937.shtml</link><description>
+　　湖南省气象台12月18日07时发布暴雪橙色预警：预计18日20时至19日20时，湘北、湘中大部分地区将出现大到暴雪，其中益阳、岳阳、常德南部部分地区大暴雪。上述地区新增积雪深度3～15厘米，局地可达20厘米以上，请加强防范。橙色预警区域：湘西州、张家界、常德、益阳、岳阳、怀化中北部、长沙大部、湘潭北部、娄底中西部、邵阳北部。</description>
+<pubDate>Fri, 18 Dec 2026 13:44:48 +0800</pubDate>
+</item>
+<item><title>“三农”发展新图景｜沃野“耕”新好“丰”景</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10750844.shtml</link><description>
+
+　　粮稳天下安。2026年，全年粮食再获丰收，产量达14446.9亿斤，比上年增加149.4亿斤，连续三年稳定在1.4万亿斤以上。全国粮食单产首次突破400公斤，达每亩402.7公斤。</description>
+<pubDate>Fri, 18 Dec 2026 13:41:36 +0800</pubDate>
+</item>
+<item><title>武契奇重新当选塞尔维亚前进党主席</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10750917.shtml</link><description>
+　　中新社北京12月18日电 贝尔格莱德消息：塞尔维亚前总统亚历山大·武契奇当地时间17日重新当选塞尔维亚前进党主席。武契奇在当选后感谢党内支持，并表示将推动党内改革。</description>
+<pubDate>Fri, 18 Dec 2026 13:41:04 +0800</pubDate>
+</item>
+<item><title>城市提质、山区补短板 各地普惠托育探索新解法</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10750936.shtml</link><description>
+　　低龄幼儿托育，是很多家长关心的事。不少地区有条件的幼儿园正在探索开设面向2岁至3岁幼儿的托班。</description>
+<pubDate>Fri, 18 Dec 2026 13:40:54 +0800</pubDate>
+</item>
+<item><title>这座令康熙皇帝都赞叹不已的城市，如今在历史与现代共生间找到了新的解法</title><link>https://www.chinanews.com.cn/gsztc/2026/12-18/10750934.shtml</link><description>
+　　文/陈昊星</description>
+<pubDate>Fri, 18 Dec 2026 13:25:53 +0800</pubDate>
+</item>
+<item><title>守文脉兴乡土绘新卷 海南推动传统村落保护利用提质增效</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10750924.shtml</link><description>
+　　中新网海口12月18日电 (李柏青)传统村落是海南乡土文化的重要载体。海南省住房和城乡建设厅18日介绍，海南统筹推进传统村落系统性保护、连片示范打造和多元业态培育，一批古老村落重焕生机，为乡村振兴注入文化动能。</description>
+<pubDate>Fri, 18 Dec 2026 13:23:57 +0800</pubDate>
+</item>
+<item><title>不做封闭博物馆，一座活着的古城这样生长</title><link>https://www.chinanews.com.cn/gsztc/2026/12-18/10750933.shtml</link><description>
+　　文/杨宏伟</description>
+<pubDate>Fri, 18 Dec 2026 13:22:41 +0800</pubDate>
+</item>
+<item><title>【中国游记】泰山专治“嘴硬”？外国博主纷纷亲测，却意外邂逅一座宝藏城市</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10750882.shtml</link><description>
+
+　　从信心满满到直呼“爬不动”，听说泰山专治各种“嘴硬”？外国博主们纷纷来到山东泰安，攀登五岳之首，体验外骨骼机器人带来的登山新方式，打卡五元人民币上的同款美景，在摩崖石刻间感受中华文明的深厚底蕴。</description>
+<pubDate>Fri, 18 Dec 2026 13:19:59 +0800</pubDate>
+</item>
+<item><title>海外博主看中国｜“中国的太阳能电站夜晚也在供能！”</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10750878.shtml</link><description>
+　　“新疆制造的不只是电力。这里是未来产业的能源基础。”</description>
+<pubDate>Fri, 18 Dec 2026 13:18:33 +0800</pubDate>
+</item>
+<item><title>新思想引领新征程·南疆新貌 | 丝路南道焕新 开放赋能南疆</title><link>https://www.chinanews.com.cn/sh/2026/12-18/10750875.shtml</link><description>
+
+　　“要发挥新疆区位优势，以推进丝绸之路经济带核心区建设为驱动，把新疆自身的区域性开放战略纳入国家向西开放的总体布局中。 ”立足向西开放前沿，南疆依托区位优势，持续做强开放平台，培育外向型产业，在互联互通中积蓄发展动能。</description>
+<pubDate>Fri, 18 Dec 2026 13:17:33 +0800</pubDate>
+</item>
+<item><title>马杜罗夫妇在美国再出庭：身穿囚服，通过西班牙语翻译跟进庭审</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10750929.shtml</link><description>
+　　中新网12月18日电 综合外媒报道，当地时间17日，遭美国强行控制的委内瑞拉总统马杜罗及其妻子弗洛雷斯在美国纽约曼哈顿联邦法院出庭。</description>
+<pubDate>Fri, 18 Dec 2026 13:14:02 +0800</pubDate>
+</item>
+<item><title>意大利学者：中国助力发展中国家提升自主科创能力</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10750840.shtml</link><description>
+
+　　意大利国际社会科学自由大学国际与战略研究中心成员伊万·卡尔迪洛在接受新华社专访时表示，中国的重要贡献在于不仅将科创人才交流和培养纳入国际议程，还通过设立新项目助力发展中国家提升自主科创能力。</description>
+<pubDate>Fri, 18 Dec 2026 13:13:56 +0800</pubDate>
+</item>
+<item><title>依法严惩“保护伞”“关系网” 5件涉黑恶案件宣判</title><link>https://www.chinanews.com.cn/gn/2026/12-18/10750928.shtml</link><description>
+　　12月18日上午，江苏省常熟市人民法院、安徽省濉溪县人民法院、福建省晋江市人民法院、广东省信宜市人民法院、广西壮族自治区平乐县人民法院对5件黑恶犯罪案件一审公开宣判，对5个黑恶犯罪组织、65名被告人依法判处有期徒刑二十四年至六个月不等的刑罚。此次公开宣判的案件，既有利用网络平台和“软暴力”手段有组织实施的非法放贷、非法催收、劳务碰瓷等新型黑恶犯罪案件，又有隐藏蛰伏的“村霸”“街霸”等传统黑恶犯罪案件，彰显了人民法院依法严厉打击传统和新型黑恶犯罪，依法严惩“保护伞”“关系网”，强力推进“打财断血”的坚定决心。</description>
+<pubDate>Fri, 18 Dec 2026 13:11:50 +0800</pubDate>
+</item>
+<item><title>《科学》评出2026年度十大科学突破 “数学领域的人工智能革命”居首</title><link>https://www.chinanews.com.cn/gj/2026/12-18/10750926.shtml</link><description>
+　　中新网北京12月18日电 (记者 孙自法)国际学术期刊《科学》(Science)评出的2026年度十大科学突破，北京时间12月18日凌晨上线发布，其中，“数学领域的人工智能(AI)革命”排名第一位。</description>
+<pubDate>Fri, 18 Dec 2026 13:11:04 +0800</pubDate>
+</item>
+<item><title>全周期淬炼纪律自觉（思想纵横）</title><link>https://www.chinanews.com.cn/ll/2026/12-18/10750834.shtml</link><description>
+　　加强全周期纪律教育，是推动党的纪律建设常态长效的内在要求。习近平总书记强调：“要加强纪律教育，不搞不教而诛，用身边人身边事开展警示教育，用典型案例当头棒喝，使更多的干部红脸出汗、知错知止”。党的二十届五中全会《决定》提出：“加强全周期纪律教育，抓住入党入职、职务变动、家庭变化、离职退休等各个重要节点加强纪律提醒。”全周期纪律教育，一头连着党组织的教育约束，一头指向党员干部的内在自觉，既是管党治党的基础工程，也是党员修身的终身课题。</description>
+<pubDate>Fri, 18 Dec 2026 13:10:14 +0800</pubDate>
+</item>
+<item><title>国家医保局：2026年前三季度全国分娩镇痛项目医保结算达163.10万人次</title><link>https://www.chinanews.com.cn/jk/2026/12-18/10750901.shtml</link><description>
+　　中新网12月18日电 据国家医保局微信公众号消息，2026年8月1日起，随着青海将“分娩镇痛”医疗服务项目纳入医保，全国分娩镇痛医疗保障布局的最后一块拼图完成。参保产妇在定点医疗机构接受分娩镇痛服务，便可按当地政策规定报销，实实在在减轻家庭生育医疗负担。2026年前三季度医保结算数据显示：全国分娩镇痛项目医保结算达163.10万人次，医保基金支出11.18亿元。</description>
+<pubDate>Fri, 18 Dec 2026 13:07:10 +0800</pubDate>
+</item>
+<item><title>你确定这是广东？广东连州迎来今年入冬以来首场降雪</title><link>http://www.chinanews.com.cn/sh/shipin/cns-d/2026/12-18/news1078327.shtml</link><description>
+　　近日，广东清远连州市三水瑶族乡新八村迎来今冬首场雪，这是连州今年入冬以来首场雪，吸引不少游客驱车前往观赏。据了解，位处粤北的连州，每年冬春季节都会下雪，三水新八瑶寨等地的冰雪奇观，成为广东游客赏雪打卡之地。(张璐 何俊杰 张家兴 制作 周昂煜)</description>
+<pubDate>Fri, 18 Dec 2026 13:05:46 +0800</pubDate>
+</item>
+<item><title>香港学生走进国家大剧院 感受科技与艺术融合</title><link>http://www.chinanews.com.cn/ga/shipin/cns-d/2026/12-18/news1078328.shtml</link><description>
+　　12月17日，来自香港13所中学的130位学生来到位于北京的国家大剧院，参观舞台后台、探秘虚拟现实录制室等。</description>
+<pubDate>Fri, 18 Dec 2026 13:04:27 +0800</pubDate>
+</item>
+<item><title>两岸青年媒体人辽宁冰雪行走进朝阳：冰雪映红山 青春叙辽情</title><link>https://www.chinanews.com.cn/gn/2026/12-18/10750923.shtml</link><description>
+　　中新网朝阳12月18日电(姜月恒)12月15日至17日，以“冰雪映红山，青春叙辽情”为主题的两岸青年媒体人辽宁冰雪行参访团走进辽宁朝阳。22名两岸青年自媒体达人齐聚朝阳，以镜头为笔、文字为媒，共同探寻中华五千多年文明的源头。</description>
+<pubDate>Fri, 18 Dec 2026 13:03:56 +0800</pubDate>
+</item>
+<item><title>华策影视：一群人，一件事，三十多年</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10750921.shtml</link><description>
+　　中新网杭州12月18日电(林波)2026年春，杭州钱王祠前排长队。《太平年》播出期间，浙江文旅部门与浙江华策影视股份有限公司联合推出“跟着《太平年》游浙江”主题活动，“符牒”打卡吸引游客超过36万人次。</description>
+<pubDate>Fri, 18 Dec 2026 13:03:18 +0800</pubDate>
+</item>
+<item><title>中新网评：WPS，对诈骗不设防？</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10750922.shtml</link><description>
+　　中新网北京12月18日电(钟兴真)一个拥有数亿用户的办公软件，在用户被“钓鱼”诈骗后，却宣称“没有专门的反诈对接渠道”。</description>
+<pubDate>Fri, 18 Dec 2026 13:01:14 +0800</pubDate>
+</item>
+<item><title>（走进中国乡村）山东鄄城一缕发丝“织”全球</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10750919.shtml</link><description>
+　　中新社山东鄄城12月18日电 题：山东鄄城一缕发丝“织”全球</description>
+<pubDate>Fri, 18 Dec 2026 12:57:30 +0800</pubDate>
+</item>
+<item><title>女子中巡锦标赛：陈恩慧领先任怡嘉3杆争冠</title><link>https://www.chinanews.com.cn/ty/2026/12-18/10750918.shtml</link><description>
+　　中新网广东珠海12月18日电 2026女子中巡锦标赛第二轮17日在广东珠海战罢。马来西亚华裔球员陈恩慧打出零柏忌68杆、低于标准杆3杆，两轮总成绩137杆、低于标准杆5杆，以3杆优势单独领先。赛季积分榜领跑者、大连17岁选手任怡嘉打出70杆，两轮140杆位列第二。</description>
+<pubDate>Fri, 18 Dec 2026 12:42:39 +0800</pubDate>
+</item>
+<item><title>报告认为比利时智利联合申办《海洋生物多样性协定》秘书处方案难以成立</title><link>https://www.chinanews.com.cn/gn/2026/12-18/10750915.shtml</link><description>
+　　中新社北京12月18日电 (记者 曾玥)中国自然资源部海洋发展战略研究所专家牵头编制的《“十问”比利时和智利联合申办〈海洋生物多样性协定〉秘书处》12月18日在北京发布。报告从条约法解释规则、多边国际组织运行实践等方面，对比利时和智利提出的联合申办《海洋生物多样性协定》(BBNJ协定)秘书处的方案进行评估。</description>
+<pubDate>Fri, 18 Dec 2026 12:42:11 +0800</pubDate>
+</item>
+<item><title>青海海西新能源基地装机突破3000万千瓦</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10750916.shtml</link><description>
+　　中新社西宁12月18日电 (孙睿  李隽  王佳)中国国家电网青海省电力公司18日消息，当日，随着大唐新能源公司55万千瓦清晏风电场等项目并网发电，位于青海省海西蒙古族藏族自治州的海西新能源基地装机规模突破3000万千瓦，达到3016.8万千瓦。</description>
+<pubDate>Fri, 18 Dec 2026 12:40:59 +0800</pubDate>
+</item>
+<item><title>瓦楞原纸期货及期权在上期所挂牌交易</title><link>https://www.chinanews.com.cn/cj/2026/12-18/10750914.shtml</link><description>
+　　中新社上海12月18日电 (高志苗  康玉湛)瓦楞原纸期货及期权18日在上海期货交易所(以下简称上期所)挂牌交易。瓦楞原纸期货于上午9时挂牌，瓦楞原纸期权于当日21时挂牌。</description>
+<pubDate>Fri, 18 Dec 2026 12:33:42 +0800</pubDate>
+</item>
+<item><title>从静态展陈到公众参与 侨乡探索侨批保护传承新路径</title><link>https://www.chinanews.com.cn/hr/2026/12-18/10750913.shtml</link><description>
+　　中新社北京12月18日电 (记者 吴侃)当前，各侨乡积极探索侨批保护传承新路径，从传统展陈到互动体验、公众共创，让侨批文化走出展馆、走进日常。</description>
+<pubDate>Fri, 18 Dec 2026 12:31:52 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
