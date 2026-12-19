@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>戒酒屡戒屡败，真的是“没毅力”吗？</title><link>https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml</link><description>
+　　2026年接近尾声，公司年会、亲友聚餐接踵而至。</description>
+<pubDate>Sat, 19 Dec 2026 23:48:03 +0800</pubDate>
+</item>
+<item><title>“2027立春除夕春节连一块了”上热搜 专家称不罕见</title><link>https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml</link><description>
+　　中新网北京12月19日电(记者 上官云)转眼之间，新的一年似乎已近在眼前。近日，“2027立春除夕春节连一块了”登上热搜，有人感叹时光匆匆，也有人期待不久之后的春节。</description>
+<pubDate>Sat, 19 Dec 2026 23:27:24 +0800</pubDate>
+</item>
+<item><title>澳门特区政府公布2026年度授勋名单</title><link>https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml</link><description>
+　　中新社澳门12月19日电 澳门特区政府19日根据勋章、奖章和奖状提名委员会的建议，公布2026年度授勋名单，表彰相关人士及实体在个人成就、社会贡献或服务澳门特区方面的杰出表现。</description>
+<pubDate>Sat, 19 Dec 2026 22:56:58 +0800</pubDate>
+</item>
+<item><title>今天，我们为什么需要社区景点？</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml</link><description>
+　　今天，我们为什么需要社区景点？|文旅观察</description>
+<pubDate>Sat, 19 Dec 2026 22:54:22 +0800</pubDate>
+</item>
+<item><title>2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml</link><description>
+　　12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。</description>
+<pubDate>Sat, 19 Dec 2026 22:48:04 +0800</pubDate>
+</item>
+<item><title>借力冰雪盛会 走好赛旅融合绿色发展之路</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751819.shtml</link><description>
+　　冰雪微笑曲线 | 借力冰雪盛会 走好赛旅融合绿色发展之路</description>
+<pubDate>Sat, 19 Dec 2026 22:47:26 +0800</pubDate>
+</item>
+<item><title>7名军人在俄军方医院火灾中死亡</title><link>https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml</link><description>
+　　俄罗斯南部军区19日通报称，伏尔加格勒一处军方医院当天发生火灾，造成7名军人死亡。</description>
+<pubDate>Sat, 19 Dec 2026 22:35:13 +0800</pubDate>
+</item>
+<item><title>解读中央经济工作会议：进出口增长如何延续？</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml</link><description>
+　　中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？</description>
+<pubDate>Sat, 19 Dec 2026 22:33:47 +0800</pubDate>
+</item>
+<item><title>第七届庐山国际爱情电影周开幕 近50部中外影片集中展映</title><link>https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml</link><description>
+　　中新社江西庐山12月19日电 (记者 李韵涵)第七届庐山国际爱情电影周19日晚在江西庐山开幕。即日起至25日，近50部中外影片将在此集中展映。</description>
+<pubDate>Sat, 19 Dec 2026 22:26:44 +0800</pubDate>
+</item>
+<item><title>怒江大峡谷多民族共庆千年“阔时”节</title><link>https://www.chinanews.com.cn/txy/2026/12-19/10751809.shtml</link><description>
+　　中新社云南怒江12月19日电 (记者 陈静)19日晚，万人齐聚云南省怒江州泸水市怒江民族体育馆，傈僳族、怒族、普米族、独龙族等民族在“阔时”节主题文艺晚会上同台歌舞，共同迎接傈僳族新年的到来。</description>
+<pubDate>Sat, 19 Dec 2026 22:26:30 +0800</pubDate>
+</item>
+<item><title>中外专家共议具身智能落地“最后一公里”</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml</link><description>
+　　中新社北京12月19日电 (记者 陈杭)“2026北京人形全球生态伙伴大会暨品牌焕新发布”19日在北京举行，中外专家与产业人士围绕具身智能从实验室、赛场走向真实场景的“最后一公里”展开对话。与会专家判断，具身智能模型泛化能力有望在2027年大幅提升，真实场景中的可靠性是落地关键。</description>
+<pubDate>Sat, 19 Dec 2026 22:21:06 +0800</pubDate>
+</item>
+<item><title>中国建成世界最大规模强流质子超导直线加速器</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml</link><description>
+　　中新社北京12月19日电 (记者 孙自法)记者19日从中国科学院近代物理研究所获悉，由该所承担建设的国家重大科技基础设施——加速器驱动嬗变研究装置(CiADS)近日迎来里程碑节点，其超导直线加速器顺利实现4K液氦低温下真空全线贯通，标志着世界上最大规模的强流质子超导直线加速器建成。</description>
+<pubDate>Sat, 19 Dec 2026 22:21:02 +0800</pubDate>
+</item>
+<item><title>大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml</link><description>
+
+　　习近平总书记在国家科学技术奖励大会、两院院士大会、中国科协十一大上强调，一体部署重大工程和重大项目，统筹推进原始创新和关键核心技术攻关。</description>
+<pubDate>Sat, 19 Dec 2026 22:12:29 +0800</pubDate>
+</item>
+<item><title>持续筑牢农业农村发展基础</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml</link><description>
+　　刚刚闭幕的中央农村工作会议，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。</description>
+<pubDate>Sat, 19 Dec 2026 22:12:11 +0800</pubDate>
+</item>
+<item><title>风雪山路间，救灾物资接力向前</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751803.shtml</link><description>
+　　新华社兰州12月18日电(记者文静、郎兵兵、刘克英)“慢一点，再往左边挪挪！”一辆大货车刚停稳，吊车缓缓伸出长臂，一套活动板房随即腾空而起。几名工作人员赶忙上前，扶稳、调整、固定，再将板房装上等候的小货车。</description>
+<pubDate>Sat, 19 Dec 2026 21:49:56 +0800</pubDate>
+</item>
+<item><title>我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml</link><description>
+　　央视网消息：12月18日，国家邮政局举行新闻发布会，发布前11个月邮政行业主要指标数据。今年以来，我国邮政行业继续保持稳定增长。</description>
+<pubDate>Sat, 19 Dec 2026 21:47:38 +0800</pubDate>
+</item>
+<item><title>战略引领，2026年中美元首互动的重要时刻</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml</link><description>
+　　新华社北京12月17日电(记者乔继红 孙浩)当地时间12月15日晚，迈阿密多拉尔庄园，在此间出席二十国集团领导人峰会的习近平主席应邀出席美国总统特朗普举行的晚宴，双方实现年内4次会晤。</description>
+<pubDate>Sat, 19 Dec 2026 21:34:11 +0800</pubDate>
+</item>
+<item><title>王毅发布中方支持世界人工智能合作组织发展务实举措</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml</link><description>
+　　2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。</description>
+<pubDate>Sat, 19 Dec 2026 21:34:01 +0800</pubDate>
+</item>
+<item><title>【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml</link><description>
+　　【本期导读】</description>
+<pubDate>Sat, 19 Dec 2026 21:33:39 +0800</pubDate>
+</item>
+<item><title>探访智慧煤矿-陕西陕煤曹家滩矿</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214430.shtml</link><description></description>
+<pubDate>Sat, 19 Dec 2026 21:33:31 +0800</pubDate>
+</item>
+<item><title>王毅宣布世界人工智能合作组织正式投入实体化运行</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml</link><description>
+　　2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，世界人工智能合作组织今天正式投入实体化运行。各成员国要同心聚力、接续耕耘，为了我们共同的事业而不懈努力。中方提出以下几点建议：</description>
+<pubDate>Sat, 19 Dec 2026 21:33:03 +0800</pubDate>
+</item>
+<item><title>时政纪录片丨运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751767.shtml</link><description>
+
+12月13日至16日</description>
+<pubDate>Sat, 19 Dec 2026 21:32:47 +0800</pubDate>
+</item>
+<item><title>专家：破解耕地资源“紧平衡”格局，需科技支撑和协同创新</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751777.shtml</link><description>
+　　中新网北京12月19日电 (钟余)耕地是粮食生产的根基。中华全国供销合作总社农业生产资料与棉麻局副局长、中国农业生产资料流通协会秘书长程晓霖日前在会上表示，近年来，我国耕地质量保护取得明显成效，但也要清醒看到，耕地资源“紧平衡”格局没有根本改变。要破局，需要科技支撑和协同创新。</description>
+<pubDate>Sat, 19 Dec 2026 21:28:11 +0800</pubDate>
+</item>
+<item><title>北京东城将探索“物业+养老” 把助餐助浴等服务嵌入街巷邻里</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751749.shtml</link><description>
+　　中新网北京12月19日电(记者 陈杭)未来五年，北京市东城区将健全“区级统揽调度、片区街道联动协同、社区多点触达”的三级网络。深化全市首个居家养老服务标准化项目建设，统一关键环节服务规范。巩固社区养老服务驿站10分钟步行可达全覆盖成效，探索“物业+养老”“家政+养老”，把助餐、助浴等服务嵌入街巷邻里。前瞻布局旅居康养，推动东城优质养老资源向环京延伸。</description>
+<pubDate>Sat, 19 Dec 2026 21:27:09 +0800</pubDate>
+</item>
+<item><title>天津发布2026冬季文旅活动 四大系列500余项点亮冬日</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751771.shtml</link><description>
+　　中新网天津12月19日电 (记者 周亚强)2026天津市冬季文旅活动发布会19日在天津举行。活动以“冬日暖阳 津味绵长”为主题，推出“冬之韵、冬之趣、冬之雪、冬之味”四大系列500余项重点活动，并发布“津夜有约”跨年系列活动。</description>
+<pubDate>Sat, 19 Dec 2026 21:24:26 +0800</pubDate>
+</item>
+<item><title>广西人大网络宣传 “破圈” 立法监督更接地气</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751774.shtml</link><description>
+　　中新网南宁12月19日电(陈秋霞 肖晴 韦丽莉)从基层卫生立法到生态环保监督，今年以来，广西人大通过网络话题宣传，把履职现场变为传播现场，让人大立法、监督工作与公众的距离更近。两项活动累计推出报道397篇(条)，全网阅读量超3.3亿次。</description>
+<pubDate>Sat, 19 Dec 2026 21:24:14 +0800</pubDate>
+</item>
+<item><title>直播海报：2026广州马拉松赛</title><link>https://www.chinanews.com.cn/ty/2026/12-19/10751797.shtml</link><description>
+</description>
+<pubDate>Sat, 19 Dec 2026 21:23:46 +0800</pubDate>
+</item>
+<item><title>广西柳州打工业旅游“特色牌”赋能文旅融合发展</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751780.shtml</link><description>
+　　中新网柳州12月19日电(林馨)12月18日至19日，广西柳州市第九届文化旅游产业发展大会举行。本届大会以“工业智造让旅游体验更美好”为主题，开展文化旅游项目观摩、集中会议及文化旅游招商推介会等系列活动，展示柳州“工业+文旅”融合发展的新成果、新场景、新玩法，打造“潮玩柳州”城市品牌。</description>
+<pubDate>Sat, 19 Dec 2026 21:23:28 +0800</pubDate>
+</item>
+<item><title>广西侨联涉侨纠纷多元化解工作经验交流活动在南宁举行</title><link>https://www.chinanews.com.cn/hr/2026/12-19/10751784.shtml</link><description>
+　　中新网南宁12月19日电(王以照)广西侨联12月19日介绍，17日至18日，广西2026年全区侨联系统“九五”普法启动仪式暨涉侨纠纷多元化解工作经验交流活动在南宁举办。</description>
+<pubDate>Sat, 19 Dec 2026 21:23:22 +0800</pubDate>
+</item>
+<item><title>AI赋能文创 穗台港澳青年共续中山精神</title><link>https://www.chinanews.com.cn/dwq/2026/12-19/10751783.shtml</link><description>
+　　中新网广州12月19日电 (记者 蔡敏婕)用像素动画和音频讲述历史的《翠亨觉醒》、把生平事迹转化为桌游的《孙中山生平作品文化棋》、可拆卸公仔和音频增强互动的《孙中山·时光转迹》音乐盒......</description>
+<pubDate>Sat, 19 Dec 2026 21:22:32 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
