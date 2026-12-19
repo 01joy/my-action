@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>战略引领，2026年中美元首互动的重要时刻</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml</link><description>
+　　新华社北京12月17日电(记者乔继红 孙浩)当地时间12月15日晚，迈阿密多拉尔庄园，在此间出席二十国集团领导人峰会的习近平主席应邀出席美国总统特朗普举行的晚宴，双方实现年内4次会晤。</description>
+<pubDate>Sat, 19 Dec 2026 21:34:11 +0800</pubDate>
+</item>
+<item><title>王毅发布中方支持世界人工智能合作组织发展务实举措</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml</link><description>
+　　2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。</description>
+<pubDate>Sat, 19 Dec 2026 21:34:01 +0800</pubDate>
+</item>
+<item><title>【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml</link><description>
+　　【本期导读】</description>
+<pubDate>Sat, 19 Dec 2026 21:33:39 +0800</pubDate>
+</item>
+<item><title>探访智慧煤矿-陕西陕煤曹家滩矿</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214430.shtml</link><description></description>
+<pubDate>Sat, 19 Dec 2026 21:33:31 +0800</pubDate>
+</item>
+<item><title>王毅宣布世界人工智能合作组织正式投入实体化运行</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml</link><description>
+　　2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，世界人工智能合作组织今天正式投入实体化运行。各成员国要同心聚力、接续耕耘，为了我们共同的事业而不懈努力。中方提出以下几点建议：</description>
+<pubDate>Sat, 19 Dec 2026 21:33:03 +0800</pubDate>
+</item>
+<item><title>时政纪录片丨运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751767.shtml</link><description>
+
+12月13日至16日</description>
+<pubDate>Sat, 19 Dec 2026 21:32:47 +0800</pubDate>
+</item>
+<item><title>专家：破解耕地资源“紧平衡”格局，需科技支撑和协同创新</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751777.shtml</link><description>
+　　中新网北京12月19日电 (钟余)耕地是粮食生产的根基。中华全国供销合作总社农业生产资料与棉麻局副局长、中国农业生产资料流通协会秘书长程晓霖日前在会上表示，近年来，我国耕地质量保护取得明显成效，但也要清醒看到，耕地资源“紧平衡”格局没有根本改变。要破局，需要科技支撑和协同创新。</description>
+<pubDate>Sat, 19 Dec 2026 21:28:11 +0800</pubDate>
+</item>
+<item><title>北京东城将探索“物业+养老” 把助餐助浴等服务嵌入街巷邻里</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751749.shtml</link><description>
+　　中新网北京12月19日电(记者 陈杭)未来五年，北京市东城区将健全“区级统揽调度、片区街道联动协同、社区多点触达”的三级网络。深化全市首个居家养老服务标准化项目建设，统一关键环节服务规范。巩固社区养老服务驿站10分钟步行可达全覆盖成效，探索“物业+养老”“家政+养老”，把助餐、助浴等服务嵌入街巷邻里。前瞻布局旅居康养，推动东城优质养老资源向环京延伸。</description>
+<pubDate>Sat, 19 Dec 2026 21:27:09 +0800</pubDate>
+</item>
+<item><title>天津发布2026冬季文旅活动 四大系列500余项点亮冬日</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751771.shtml</link><description>
+　　中新网天津12月19日电 (记者 周亚强)2026天津市冬季文旅活动发布会19日在天津举行。活动以“冬日暖阳 津味绵长”为主题，推出“冬之韵、冬之趣、冬之雪、冬之味”四大系列500余项重点活动，并发布“津夜有约”跨年系列活动。</description>
+<pubDate>Sat, 19 Dec 2026 21:24:26 +0800</pubDate>
+</item>
+<item><title>广西人大网络宣传 “破圈” 立法监督更接地气</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751774.shtml</link><description>
+　　中新网南宁12月19日电(陈秋霞 肖晴 韦丽莉)从基层卫生立法到生态环保监督，今年以来，广西人大通过网络话题宣传，把履职现场变为传播现场，让人大立法、监督工作与公众的距离更近。两项活动累计推出报道397篇(条)，全网阅读量超3.3亿次。</description>
+<pubDate>Sat, 19 Dec 2026 21:24:14 +0800</pubDate>
+</item>
+<item><title>直播海报：2026广州马拉松赛</title><link>https://www.chinanews.com.cn/ty/2026/12-19/10751797.shtml</link><description>
+</description>
+<pubDate>Sat, 19 Dec 2026 21:23:46 +0800</pubDate>
+</item>
+<item><title>广西柳州打工业旅游“特色牌”赋能文旅融合发展</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751780.shtml</link><description>
+　　中新网柳州12月19日电(林馨)12月18日至19日，广西柳州市第九届文化旅游产业发展大会举行。本届大会以“工业智造让旅游体验更美好”为主题，开展文化旅游项目观摩、集中会议及文化旅游招商推介会等系列活动，展示柳州“工业+文旅”融合发展的新成果、新场景、新玩法，打造“潮玩柳州”城市品牌。</description>
+<pubDate>Sat, 19 Dec 2026 21:23:28 +0800</pubDate>
+</item>
+<item><title>广西侨联涉侨纠纷多元化解工作经验交流活动在南宁举行</title><link>https://www.chinanews.com.cn/hr/2026/12-19/10751784.shtml</link><description>
+　　中新网南宁12月19日电(王以照)广西侨联12月19日介绍，17日至18日，广西2026年全区侨联系统“九五”普法启动仪式暨涉侨纠纷多元化解工作经验交流活动在南宁举办。</description>
+<pubDate>Sat, 19 Dec 2026 21:23:22 +0800</pubDate>
+</item>
+<item><title>AI赋能文创 穗台港澳青年共续中山精神</title><link>https://www.chinanews.com.cn/dwq/2026/12-19/10751783.shtml</link><description>
+　　中新网广州12月19日电 (记者 蔡敏婕)用像素动画和音频讲述历史的《翠亨觉醒》、把生平事迹转化为桌游的《孙中山生平作品文化棋》、可拆卸公仔和音频增强互动的《孙中山·时光转迹》音乐盒......</description>
+<pubDate>Sat, 19 Dec 2026 21:22:32 +0800</pubDate>
+</item>
+<item><title>“画与时变——任伯年绘画艺术展”在辽宁大连开展</title><link>https://www.chinanews.com.cn/cul/2026/12-19/10751788.shtml</link><description>
+　　中新网大连12月19日电 (记者 杨毅)由旅顺博物馆主办，辽宁省博物馆、沈阳故宫博物院和青岛市博物馆协办的“画与时变——任伯年绘画艺术展”19日在旅顺博物馆分馆正式开展。此次展览共展出四馆收藏珍贵书画文物56件，介绍海派巨擘任伯年传奇的人生经历和杰出的艺术成就。</description>
+<pubDate>Sat, 19 Dec 2026 21:21:54 +0800</pubDate>
+</item>
+<item><title>中国田径协会10公里精英赛将在东极抚远迎新首跑</title><link>https://www.chinanews.com.cn/ty/2026/12-19/10751772.shtml</link><description>
+　　中新网哈尔滨12月19日电(王妮娜 胡耘翰)12月19日，2027中国田径协会10公里精英赛(佳木斯·抚远)暨第八届东极迎新跑新闻发布会在哈尔滨召开。赛事将于2027年1月1日8时30分在佳木斯抚远鸣枪，面向全国招募2000名选手。</description>
+<pubDate>Sat, 19 Dec 2026 21:21:28 +0800</pubDate>
+</item>
+<item><title>“天桥一号·星空间”揭幕 写字楼里将“长”出18座剧场</title><link>https://www.chinanews.com.cn/cul/2026/12-19/10751786.shtml</link><description>
+　　中新网北京12月19日电 (记者 应妮)当原创环境式音乐剧《西风》在甲戌庚剧场长风过境，位于北京市西城区天桥南大街1号的“天桥一号·星空间”17日晚正式开业。在揭幕现场，“中央戏剧学院校外实践教学基地”“北京舞蹈学院艺术实践基地”也同时揭牌。</description>
+<pubDate>Sat, 19 Dec 2026 21:21:20 +0800</pubDate>
+</item>
+<item><title>中国香港奥林匹克学院哈尔滨冰雪研学营开营</title><link>https://www.chinanews.com.cn/dwq/2026/12-19/10751778.shtml</link><description>
+　　中新网哈尔滨12月19日电 (张显峰)12月19日，哈尔滨体育学院(国家冰雪运动学院)(以下简称“哈体院”)举行中国香港奥林匹克学院哈尔滨冰雪研学营开营仪式，30名香港学子开启沉浸式冰雪研学之旅，深化龙港青年体育文化交流。</description>
+<pubDate>Sat, 19 Dec 2026 21:20:58 +0800</pubDate>
+</item>
+<item><title>粤港澳科普机构携手推进湾区科普研学服务规范</title><link>https://www.chinanews.com.cn/dwq/2026/12-19/10751781.shtml</link><description>
+　　中新网珠海12月19日电 (记者 王坚)来自粤港澳大湾区32家科普单位代表17日至18日齐聚广东珠海，在2026年粤港澳大湾区科普研修交流活动(珠海站)上，聚焦湾区科普工作谋思路、明方向。活动期间，粤港澳大湾区科技馆联盟秘书处就最新发布实施的团体标准《湾区科普研学服务规范》进行了宣贯。</description>
+<pubDate>Sat, 19 Dec 2026 21:17:48 +0800</pubDate>
+</item>
+<item><title>西北唯一闽南风情灯会亮灯宁夏闽宁镇 冬日文旅持续升温</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751793.shtml</link><description>
+　　中新网银川12月19日电 (记者 李佩珊)12月19日晚，“中国减贫地标”宁夏银川市永宁县闽宁镇内的“看见闽宁·戏剧村落”闽宁灯会正式亮灯。作为西北地区唯一闽南风情主题灯会，本次活动以“灯火映闽宁·入戏山海情”为主题，打造出“白天看戏、夜晚观灯”的宁夏冬季特色文旅新场景。</description>
+<pubDate>Sat, 19 Dec 2026 21:17:38 +0800</pubDate>
+</item>
+<item><title>学术著作《两岸冠籍同宗同名聚落》在福州发布</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751792.shtml</link><description>
+　　中新网福州12月19日电 (叶秋云)《两岸冠籍同宗同名聚落》书籍揭幕发布仪式19日在福建福州举行。作为大陆首部全面系统研究两岸冠籍同宗同名聚落地名历史渊源的学术著作，该书为闽台历史渊源、家族迁徙和地名文化研究提供资料基础。</description>
+<pubDate>Sat, 19 Dec 2026 21:17:20 +0800</pubDate>
+</item>
+<item><title>破解县域资源短板 广东肇庆铺开中小学AI教育</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751791.shtml</link><description>
+　　中新网肇庆12月19日电 (记者 蔡敏婕)广东省肇庆市启动中小学人工智能教育全覆盖项目，计划2027年起，该市中小学全面开设人工智能通识课，构建“小学感知体验、初中理解应用、高中设计创造”的梯度培养体系，用两到三年时间推进中小学人工智能教育全覆盖。</description>
+<pubDate>Sat, 19 Dec 2026 21:17:12 +0800</pubDate>
+</item>
+<item><title>中尼友谊龙舟赛和博克拉国际山地越野赛在尼泊尔举行</title><link>https://www.chinanews.com.cn/ty/2026/12-19/10751769.shtml</link><description>
+　　中新网尼泊尔博克拉12月19日电 (记者 崔楠)第三届中尼友谊龙舟赛和2026年尼泊尔博克拉国际山地越野赛暨第三届博克拉-昆明友城联赛19日在尼泊尔博克拉开赛，分别吸引中尼两国16支龙舟队和数百名跑者参赛。</description>
+<pubDate>Sat, 19 Dec 2026 21:16:34 +0800</pubDate>
+</item>
+<item><title>宠物也能一起飞！外国网红博主在北京解锁出行新体验</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751790.shtml</link><description>
+　　【全球南方Z世代看北京】宠物也能一起飞！外国网红博主在北京解锁出行新体验</description>
+<pubDate>Sat, 19 Dec 2026 21:16:10 +0800</pubDate>
+</item>
+<item><title>西藏那曲农畜产品展销会开幕 极地好品助力牧民增收</title><link>https://www.chinanews.com.cn/tp/2026/12-19/10751764.shtml</link><description>
+
+图为展销会现场。那曲市融媒体中心 供图
+
+图为展销会现场。那曲市融媒体中心 供图
+
+图为展销会现场。那曲市融媒体中心 供图
+
+图为展销会现场。那曲市融媒体中心 供图
+
+图为展销会现场。那曲市融媒体中心 供图
+
+图为展销会现场。那曲市融媒体中心 供图
+
+图为展销会现场。那曲市融媒体中心 供图
+
+图为展销会现场。那曲市融媒体中心 供图
+
+图为展销会现场。那曲市融媒体中心 供图
+
+图为展销会现场。那曲市融媒体中心 供图</description>
+<pubDate>Sat, 19 Dec 2026 21:09:05 +0800</pubDate>
+</item>
+<item><title>青海西宁：百余名选手角逐花样滑冰赛场</title><link>https://www.chinanews.com.cn/tp/2026/12-19/10751754.shtml</link><description>
+
+图为选手嘉央卓玛在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄  
+
+图为选手张庭语在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄  
+
+图为选手刘沛祺在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄  
+
+图为选手夏婉舒在精英组青少年乙组比赛中。中新社记者 张忠苹 摄  
+
+图为选手嘉央卓玛在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄  
+
+图为选手李婧戎在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄  
+
+图为选手董梁乐瑶在精英组青少年乙组比赛中。中新社记者 张忠苹 摄</description>
+<pubDate>Sat, 19 Dec 2026 21:02:41 +0800</pubDate>
+</item>
+<item><title>乌鲁木齐天山国际机场年旅客吞吐量突破3000万人次</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751789.shtml</link><description>
+　　石榴云/新疆日报讯(记者 马伊宁报道)12月18日，乌鲁木齐天山国际机场年旅客吞吐量成功突破3000万人次。至此，乌鲁木齐天山国际机场正式跻身全国3000万级大型枢纽机场行列，成为继西安咸阳国际机场之后，西北区域又一座3000万级国际航空枢纽，标志着新疆亚欧门户复合型国际航空枢纽建设取得关键性突破。</description>
+<pubDate>Sat, 19 Dec 2026 21:02:19 +0800</pubDate>
+</item>
+<item><title>一纸法案焊死了美国汽车产业创新的门</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml</link><description>
+
+　　给中国汽车加了高额关税，也缓解不了美国的焦虑。</description>
+<pubDate>Sat, 19 Dec 2026 21:01:07 +0800</pubDate>
+</item>
+<item><title>一边喊缺钱 一边扩舰队：日本打的什么算盘？</title><link>https://www.chinanews.com.cn/gj/2026/12-19/10751787.shtml</link><description>
+　　东观军情 | 一边喊缺钱 一边扩舰队：日本打的什么算盘？</description>
+<pubDate>Sat, 19 Dec 2026 20:59:15 +0800</pubDate>
+</item>
+<item><title>大量日本民众举行集会反对通过新版“安保三文件”</title><link>https://www.chinanews.com.cn/gj/2026/12-19/10751785.shtml</link><description>
+　　当地时间12月18日下午，日本政府通过内阁决议确定新版“安保三文件”，日本民众自发在首相官邸前举行多场集会。</description>
+<pubDate>Sat, 19 Dec 2026 20:56:49 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
