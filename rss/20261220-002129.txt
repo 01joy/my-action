@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>大风、低温双预警齐发！这些地方请注意</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10751833.shtml</link><description>
+　　12月20日6时，中央气象台发布大风蓝色预警、低温黄色预警。</description>
+<pubDate>Sun, 20 Dec 2026 08:11:59 +0800</pubDate>
+</item>
+<item><title>12月20日新闻早报</title><link>https://www.chinanews.com.cn/iframe/2026/12-20/10751832.shtml</link><description></description>
+<pubDate>Sun, 20 Dec 2026 07:13:38 +0800</pubDate>
+</item>
+<item><title>正牌官网也会藏“毒”？国家安全部提示</title><link>https://www.chinanews.com.cn/gn/2026/12-20/10751831.shtml</link><description>
+　　正牌官网也会藏“毒”？</description>
+<pubDate>Sun, 20 Dec 2026 07:10:15 +0800</pubDate>
+</item>
+<item><title>直播：2026广州马拉松赛</title><link>https://www.chinanews.com.cn/iframe/2026/12-20/10751830.shtml</link><description></description>
+<pubDate>Sun, 20 Dec 2026 06:59:33 +0800</pubDate>
+</item>
+<item><title>2026，中国人能飞</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10751829.shtml</link><description>
+2026</description>
+<pubDate>Sun, 20 Dec 2026 06:47:42 +0800</pubDate>
+</item>
+<item><title>土耳其发生5.5级地震 震源深度10千米</title><link>https://www.chinanews.com.cn/gj/2026/12-20/10751828.shtml</link><description>
+　　中新网12月20日电 据中国地震台网微博消息，中国地震台网正式测定：12月20日5时36分在土耳其(北纬38.95度，东经43.75度)发生5.5级地震，震源深度10千米。</description>
+<pubDate>Sun, 20 Dec 2026 06:38:45 +0800</pubDate>
+</item>
+<item><title>美国空军学院附近发生枪击案 致一名警察重伤</title><link>https://www.chinanews.com.cn/gj/2026/12-20/10751827.shtml</link><description>
+　　当地时间12月19日，位于科罗拉多州的美国空军学院附近发生一起枪击事件，造成一名警察受伤，另有一名嫌疑人死亡。</description>
+<pubDate>Sun, 20 Dec 2026 06:32:13 +0800</pubDate>
+</item>
+<item><title>美军在东太平洋打击一艘所谓“贩毒船”</title><link>https://www.chinanews.com.cn/gj/2026/12-20/10751826.shtml</link><description>
+　　总台记者获悉，美军当地时间18日晚在东太平洋打击一艘所谓“贩毒船”，船上三名幸存者被附近一艘商船救起。</description>
+<pubDate>Sun, 20 Dec 2026 06:28:25 +0800</pubDate>
+</item>
+<item><title>中国男子冰球职业联赛（沈阳站）开幕</title><link>https://www.chinanews.com.cn/ty/2026/12-20/10751825.shtml</link><description>
+　　中新社沈阳12月20日电 (记者 李晛)19日晚，2026—2027赛季中国男子冰球职业联赛(沈阳站)在和平冰上运动中心开幕。</description>
+<pubDate>Sun, 20 Dec 2026 06:24:37 +0800</pubDate>
+</item>
+<item><title>戒酒屡戒屡败，真的是“没毅力”吗？</title><link>https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml</link><description>
+　　2026年接近尾声，公司年会、亲友聚餐接踵而至。</description>
+<pubDate>Sat, 19 Dec 2026 23:48:03 +0800</pubDate>
+</item>
+<item><title>“2027立春除夕春节连一块了”上热搜 专家称不罕见</title><link>https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml</link><description>
+　　中新网北京12月19日电(记者 上官云)转眼之间，新的一年似乎已近在眼前。近日，“2027立春除夕春节连一块了”登上热搜，有人感叹时光匆匆，也有人期待不久之后的春节。</description>
+<pubDate>Sat, 19 Dec 2026 23:27:24 +0800</pubDate>
+</item>
+<item><title>澳门特区政府公布2026年度授勋名单</title><link>https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml</link><description>
+　　中新社澳门12月19日电 澳门特区政府19日根据勋章、奖章和奖状提名委员会的建议，公布2026年度授勋名单，表彰相关人士及实体在个人成就、社会贡献或服务澳门特区方面的杰出表现。</description>
+<pubDate>Sat, 19 Dec 2026 22:56:58 +0800</pubDate>
+</item>
+<item><title>今天，我们为什么需要社区景点？</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml</link><description>
+　　今天，我们为什么需要社区景点？|文旅观察</description>
+<pubDate>Sat, 19 Dec 2026 22:54:22 +0800</pubDate>
+</item>
+<item><title>2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml</link><description>
+　　12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。</description>
+<pubDate>Sat, 19 Dec 2026 22:48:04 +0800</pubDate>
+</item>
+<item><title>借力冰雪盛会 走好赛旅融合绿色发展之路</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751819.shtml</link><description>
+　　冰雪微笑曲线 | 借力冰雪盛会 走好赛旅融合绿色发展之路</description>
+<pubDate>Sat, 19 Dec 2026 22:47:26 +0800</pubDate>
+</item>
+<item><title>7名军人在俄军方医院火灾中死亡</title><link>https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml</link><description>
+　　俄罗斯南部军区19日通报称，伏尔加格勒一处军方医院当天发生火灾，造成7名军人死亡。</description>
+<pubDate>Sat, 19 Dec 2026 22:35:13 +0800</pubDate>
+</item>
+<item><title>解读中央经济工作会议：进出口增长如何延续？</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml</link><description>
+　　中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？</description>
+<pubDate>Sat, 19 Dec 2026 22:33:47 +0800</pubDate>
+</item>
+<item><title>第七届庐山国际爱情电影周开幕 近50部中外影片集中展映</title><link>https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml</link><description>
+　　中新社江西庐山12月19日电 (记者 李韵涵)第七届庐山国际爱情电影周19日晚在江西庐山开幕。即日起至25日，近50部中外影片将在此集中展映。</description>
+<pubDate>Sat, 19 Dec 2026 22:26:44 +0800</pubDate>
+</item>
+<item><title>怒江大峡谷多民族共庆千年“阔时”节</title><link>https://www.chinanews.com.cn/txy/2026/12-19/10751809.shtml</link><description>
+　　中新社云南怒江12月19日电 (记者 陈静)19日晚，万人齐聚云南省怒江州泸水市怒江民族体育馆，傈僳族、怒族、普米族、独龙族等民族在“阔时”节主题文艺晚会上同台歌舞，共同迎接傈僳族新年的到来。</description>
+<pubDate>Sat, 19 Dec 2026 22:26:30 +0800</pubDate>
+</item>
+<item><title>中外专家共议具身智能落地“最后一公里”</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml</link><description>
+　　中新社北京12月19日电 (记者 陈杭)“2026北京人形全球生态伙伴大会暨品牌焕新发布”19日在北京举行，中外专家与产业人士围绕具身智能从实验室、赛场走向真实场景的“最后一公里”展开对话。与会专家判断，具身智能模型泛化能力有望在2027年大幅提升，真实场景中的可靠性是落地关键。</description>
+<pubDate>Sat, 19 Dec 2026 22:21:06 +0800</pubDate>
+</item>
+<item><title>中国建成世界最大规模强流质子超导直线加速器</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml</link><description>
+　　中新社北京12月19日电 (记者 孙自法)记者19日从中国科学院近代物理研究所获悉，由该所承担建设的国家重大科技基础设施——加速器驱动嬗变研究装置(CiADS)近日迎来里程碑节点，其超导直线加速器顺利实现4K液氦低温下真空全线贯通，标志着世界上最大规模的强流质子超导直线加速器建成。</description>
+<pubDate>Sat, 19 Dec 2026 22:21:02 +0800</pubDate>
+</item>
+<item><title>大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml</link><description>
+
+　　习近平总书记在国家科学技术奖励大会、两院院士大会、中国科协十一大上强调，一体部署重大工程和重大项目，统筹推进原始创新和关键核心技术攻关。</description>
+<pubDate>Sat, 19 Dec 2026 22:12:29 +0800</pubDate>
+</item>
+<item><title>持续筑牢农业农村发展基础</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml</link><description>
+　　刚刚闭幕的中央农村工作会议，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。</description>
+<pubDate>Sat, 19 Dec 2026 22:12:11 +0800</pubDate>
+</item>
+<item><title>风雪山路间，救灾物资接力向前</title><link>https://www.chinanews.com.cn/sh/2026/12-19/10751803.shtml</link><description>
+　　新华社兰州12月18日电(记者文静、郎兵兵、刘克英)“慢一点，再往左边挪挪！”一辆大货车刚停稳，吊车缓缓伸出长臂，一套活动板房随即腾空而起。几名工作人员赶忙上前，扶稳、调整、固定，再将板房装上等候的小货车。</description>
+<pubDate>Sat, 19 Dec 2026 21:49:56 +0800</pubDate>
+</item>
+<item><title>我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”</title><link>https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml</link><description>
+　　央视网消息：12月18日，国家邮政局举行新闻发布会，发布前11个月邮政行业主要指标数据。今年以来，我国邮政行业继续保持稳定增长。</description>
+<pubDate>Sat, 19 Dec 2026 21:47:38 +0800</pubDate>
+</item>
+<item><title>战略引领，2026年中美元首互动的重要时刻</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml</link><description>
+　　新华社北京12月17日电(记者乔继红 孙浩)当地时间12月15日晚，迈阿密多拉尔庄园，在此间出席二十国集团领导人峰会的习近平主席应邀出席美国总统特朗普举行的晚宴，双方实现年内4次会晤。</description>
+<pubDate>Sat, 19 Dec 2026 21:34:11 +0800</pubDate>
+</item>
+<item><title>王毅发布中方支持世界人工智能合作组织发展务实举措</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml</link><description>
+　　2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。</description>
+<pubDate>Sat, 19 Dec 2026 21:34:01 +0800</pubDate>
+</item>
+<item><title>【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml</link><description>
+　　【本期导读】</description>
+<pubDate>Sat, 19 Dec 2026 21:33:39 +0800</pubDate>
+</item>
+<item><title>探访智慧煤矿-陕西陕煤曹家滩矿</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214430.shtml</link><description></description>
+<pubDate>Sat, 19 Dec 2026 21:33:31 +0800</pubDate>
+</item>
+<item><title>王毅宣布世界人工智能合作组织正式投入实体化运行</title><link>https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml</link><description>
+　　2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，世界人工智能合作组织今天正式投入实体化运行。各成员国要同心聚力、接续耕耘，为了我们共同的事业而不懈努力。中方提出以下几点建议：</description>
+<pubDate>Sat, 19 Dec 2026 21:33:03 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
