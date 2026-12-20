@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>甘肃会宁震区搭建完成2200套板房</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml</link><description>
+　　记者从会宁“12·14”地震抗震救灾前方指挥部了解到，截至20日18时，会宁5.8级地震震区已设置79个集中安置点，搭建完成2200套板房，入住群众2608人。所建板房可以满足紧急转移人员入住。所有安置点水电暖厕到位，管理到位，物资分发到位，干部包点到位。</description>
+<pubDate>Sun, 20 Dec 2026 23:23:59 +0800</pubDate>
+</item>
+<item><title>王毅会见吉尔吉斯斯坦外长库鲁巴耶夫</title><link>https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml</link><description>
+　　中新社泉州12月20日电  　12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。</description>
+<pubDate>Sun, 20 Dec 2026 22:59:15 +0800</pubDate>
+</item>
+<item><title>王毅会见乌兹别克斯坦外长赛义多夫</title><link>https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml</link><description>
+　　中新社泉州12月20日电  12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的乌兹别克斯坦外长赛义多夫。</description>
+<pubDate>Sun, 20 Dec 2026 22:58:57 +0800</pubDate>
+</item>
+<item><title>王毅会见哈萨克斯坦外长特列乌别尔季</title><link>https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml</link><description>
+　　中新社泉州12月20日电  　12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的哈萨克斯坦外长特列乌别尔季。</description>
+<pubDate>Sun, 20 Dec 2026 22:58:33 +0800</pubDate>
+</item>
+<item><title>内地对澳门送电量突破870亿千瓦时</title><link>https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml</link><description>
+　　中新社广州12月20日电 (王华 沈甸)中国南方电网广东电网公司20日消息，截至目前，内地对澳门供电量累计超870亿千瓦时，今年送电量较1999年增长约29倍。</description>
+<pubDate>Sun, 20 Dec 2026 22:55:07 +0800</pubDate>
+</item>
+<item><title>澳门青年范定的甬城“球事”</title><link>https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml</link><description>
+　　中新社浙江宁波12月20日电 题：澳门青年范定的甬城“球事”</description>
+<pubDate>Sun, 20 Dec 2026 22:54:19 +0800</pubDate>
+</item>
+<item><title>全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮</title><link>https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml</link><description>
+　　中新社合肥12月20日电 (记者 赵强)全球首条搭载无FMM(ViP)技术第8.6代AMOLED生产线20日在安徽省合肥市点亮。</description>
+<pubDate>Sun, 20 Dec 2026 21:37:54 +0800</pubDate>
+</item>
+<item><title>“霾”字当选2026年马来西亚年度汉字</title><link>https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml</link><description>
+　　中新网吉隆坡12月20日电 (记者 刘育英)2026年马来西亚年度汉字20日正式揭晓，“霾”字以24%的得票率从十大候选字中脱颖而出，成为最能代表马来西亚民众过去一年共同记忆与社会关切的年度汉字。</description>
+<pubDate>Sun, 20 Dec 2026 21:35:50 +0800</pubDate>
+</item>
+<item><title>语言资源保护项目“響應”计划丛书湖南湘潭首发</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml</link><description>
+　　中新网湘潭12月20日电 (徐志雄 向润源)由联合国教科文组织“语言文化形象大使”汪涵出资，湘潭大学教授陈山青、陈立中共同主持的“響應”计划丛书，20日在湘潭大学文学与新闻学院办学50周年高质量发展大会上首发。</description>
+<pubDate>Sun, 20 Dec 2026 21:35:34 +0800</pubDate>
+</item>
+<item><title>从“工业牙齿”到“工业味精”   湖南“硬核之链”迈向价值链上游</title><link>https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml</link><description>
+　　中新网长沙12月20日电 (冯军)在长沙，厚0.089毫米的钛箔被广泛应用于折叠屏和精密电子器件；在株洲，直径仅0.15毫米的微钻用棒材是制作PCB电路板的核心材料；在怀化，高纯三氧化二锑成为光伏与半导体中不可或缺的关键材料。</description>
+<pubDate>Sun, 20 Dec 2026 21:23:39 +0800</pubDate>
+</item>
+<item><title>浙江56条水上客运航线因大风停航 141个涉水工程停工</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml</link><description>
+　　中新网杭州12月20日电(王逸飞 丁鹏 郏丽霞)20日，雨雪和大风降温天气继续影响浙江。据浙江海事部门消息，截至当日18时，浙江有56条水上客运航线因大风停航，141个涉水工程停工。</description>
+<pubDate>Sun, 20 Dec 2026 21:18:29 +0800</pubDate>
+</item>
+<item><title>中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局</title><link>https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml</link><description>
+
+大会开幕式现场。大会主办方供图
+
+　　中新网绍兴12月20日电(记者 王逸飞)20日，聚焦集成电路产业创新发展的第二届长三角产业创新发展大会在绍兴开幕。中国科学院院士、浙江大学温州研究院院长叶志镇作主旨演讲时表示，依托上游校企集聚、下游制造密集、校企同域协同迭代等优势，当前长三角半导体产业集群已经形成“一超多强”格局。</description>
+<pubDate>Sun, 20 Dec 2026 21:17:57 +0800</pubDate>
+</item>
+<item><title>中国红外望远镜半分钟内响应伽马暴 填补北天近红外快速观测空白</title><link>https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml</link><description>
+　　中新社西宁12月20日电 (记者 孙睿)中山大学80厘米红外望远镜科研团队20日向中新社记者表示，位于青海冷湖赛什腾山的中山大学80厘米红外望远镜，12月18日收到中法天文卫星发来的伽马暴GRB261218D警报后，15秒内开始获取近红外数据；12月16日，它收到中国天关卫星EP261216a警报后约20秒开始观测。团队分别在近红外J、K波段捕捉到两次伽马暴余辉，验证了望远镜常态化快速响应能力。</description>
+<pubDate>Sun, 20 Dec 2026 21:14:21 +0800</pubDate>
+</item>
+<item><title>第八届Dream The World国际儿童艺术展在巴黎举行</title><link>https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml</link><description>
+　　中新网巴黎12月20日电 由欧洲艺术家协会主办的第八届Dream The World国际儿童艺术展18日至19日在法国巴黎卢浮宫卡鲁塞尔厅举行。据主办方介绍，本届展览展出400余幅艺术作品，80余组家庭参与现场演出及艺术共创环节。</description>
+<pubDate>Sun, 20 Dec 2026 21:12:33 +0800</pubDate>
+</item>
+<item><title>为生命继航，北京铁路民警成功捐献造血干细胞</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10752110.shtml</link><description>
+　　中新网北京12月20日电 (艾诺一  刘凯)12月18日，北京铁路公安处北京西站派出所民警刘宇隆收到了一封特殊的感谢信：“是您的善良和伟大再次给予我儿子新的生命，让我们一家人有了希望。”</description>
+<pubDate>Sun, 20 Dec 2026 21:12:01 +0800</pubDate>
+</item>
+<item><title>《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌</title><link>https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml</link><description>
+　　中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出。</description>
+<pubDate>Sun, 20 Dec 2026 21:10:18 +0800</pubDate>
+</item>
+<item><title>广西三江：雪后初霁风光美</title><link>https://www.chinanews.com.cn/tp/2026/12-20/10752111.shtml</link><description>
+
+图为当地雾凇景观。龚普康 摄
+
+图为当地雾凇景观。龚普康 摄
+
+图为当地雾凇景观。龚普康 摄
+
+图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄
+
+图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄
+
+图为当地雪景。龚普康 摄
+
+图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄
+
+图为当地雾凇景观。龚普康 摄
+
+图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄
+
+图为当地雪景。龚普康 摄
+
+图为当地雪景。龚普康 摄
+
+图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄
+
+图为当地雪景。龚普康 摄
+
+图为当地雾凇景观。龚普康 摄</description>
+<pubDate>Sun, 20 Dec 2026 21:10:08 +0800</pubDate>
+</item>
+<item><title>飞虎队昆明空战大捷85周年 中美民间人士共话友谊赓续</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10752113.shtml</link><description>
+　　中新网昆明12月20日电 (罗婕)20日，云南省飞虎队研究会在昆明市举办纪念飞虎队昆明空战大捷85周年活动，中美民间友好人士、云南省文史专家、抗战老兵及后人等共聚一堂，重温飞虎队浴血援华的历史，共话历史记忆的传承与民间友谊的赓续。</description>
+<pubDate>Sun, 20 Dec 2026 21:07:56 +0800</pubDate>
+</item>
+<item><title>聚焦保护、传承与创新 “文化遗产数智创新研讨会”举办</title><link>https://www.chinanews.com.cn/cul/2026/12-20/10752112.shtml</link><description>
+　　中新网北京12月20日电 (记者 高凯)由清华大学美术学院、清华大学艺术博物馆、文物出版社主办的“文化遗产数智创新研讨会”日前在清华大学艺术博物馆举办。</description>
+<pubDate>Sun, 20 Dec 2026 21:04:54 +0800</pubDate>
+</item>
+<item><title>南海救助局救起8名遇险渔民</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml</link><description>
+　　中新网广州12月20日电(郭军 康乐)12月20日凌晨，交通运输部南海救助局空中救助力量紧急出动，在珠海市高栏港以南约20海里的海域执行夜间救助任务，救助进水失电渔船上的8名遇险渔民。</description>
+<pubDate>Sun, 20 Dec 2026 21:00:34 +0800</pubDate>
+</item>
+<item><title>韩文秀：地方政府隐性债务于2028年底之前清零</title><link>https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml</link><description>
+　　中新社北京12月20日电 (记者 陈溯)中央财办分管日常工作的副主任、中央农办主任韩文秀表示，扎实有序化解地方政府债务风险，严防新增隐性债务、虚假化债、变相举债。地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出。</description>
+<pubDate>Sun, 20 Dec 2026 21:00:30 +0800</pubDate>
+</item>
+<item><title>浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元</title><link>https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml</link><description>
+　　中新社浙江绍兴12月20日电 (郭其钰)浙江省创新投资集团投资总监王拯20日在浙江绍兴说，目前浙江省级基金体系规模超3500亿元(人民币，下同)，其中创投基金存续期最长达20年，引导长期资本投早、投小、投硬科技。</description>
+<pubDate>Sun, 20 Dec 2026 20:58:44 +0800</pubDate>
+</item>
+<item><title>30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml</link><description>
+　　总台《财经调查》栏目接到群众反映，在个别地区的二手农机市场，一些不法商家通过借户申领、虚购报补、违规倒卖等行为，套取国家的惠农补贴资金。</description>
+<pubDate>Sun, 20 Dec 2026 20:45:37 +0800</pubDate>
+</item>
+<item><title>“95后”扎堆奔赴深圳背后：年轻人算清了三笔账</title><link>https://www.chinanews.com.cn/cj/2026/12-20/10752104.shtml</link><description>
+　　年轻人正在扎堆涌向深圳。</description>
+<pubDate>Sun, 20 Dec 2026 20:42:07 +0800</pubDate>
+</item>
+<item><title>“与人民同行”2026年文艺志愿服务成果展演在西安举行</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml</link><description>
+　　中新网西安12月20日电 (记者 阿琳娜)由陕西实验话剧院、陕西省图书馆、西安市群众艺术馆、渭南市文化艺术中心联合主办的“与人民同行”2026年文艺志愿服务成果展演20日在西安举行。</description>
+<pubDate>Sun, 20 Dec 2026 20:39:52 +0800</pubDate>
+</item>
+<item><title>第三届京津冀东盟学生“我与中国”中文故事短视频总展演在天津举行</title><link>https://www.chinanews.com.cn/cul/2026/12-20/10752102.shtml</link><description>
+　　中新网天津12月20日电 (记者 江莹)第三届京津冀东盟学生“我与中国”中文故事短视频总展演19日在天津师范大学举行。活动以“情系山海 共向未来”为主题，以短视频为载体，推动中国与东盟青年互学互鉴、友好交往。</description>
+<pubDate>Sun, 20 Dec 2026 20:38:40 +0800</pubDate>
+</item>
+<item><title>2026年第三届江布拉克冰原雪地徒步大赛举办</title><link>https://www.chinanews.com.cn/ty/2026/12-20/10752100.shtml</link><description>
+　　中新网新疆奇台12月20日电 (记者 孙亭文)12月20日，2026年第三届江布拉克冰原雪地徒步大赛在国家5A级旅游景区江布拉克举行，约800名全国各地徒步运动爱好者在新疆奇台县体验冰雪运动魅力。</description>
+<pubDate>Sun, 20 Dec 2026 20:38:14 +0800</pubDate>
+</item>
+<item><title>香港师生走读西安 沉浸式感受秦文明魅力</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10752089.shtml</link><description>
+　　中新网西安12月20日电 题：香港师生走读西安 沉浸式感受秦文明魅力</description>
+<pubDate>Sun, 20 Dec 2026 20:38:14 +0800</pubDate>
+</item>
+<item><title>聚焦生命健康前沿领域 良渚生命科技会议推动创新转化</title><link>https://www.chinanews.com.cn/sh/2026/12-20/10752097.shtml</link><description>
+　　中新网杭州12月20日电(张煜欢)2026良渚生命科技会议暨第四届博士生amp;博士后创新创业大赛决赛19日至20日在杭州未来科技城举行。大会由良渚实验室主办，以“联动世界，成就青年，创造未来”为主题，首次将学术会议与双创大赛合在一起举办，两天累计参与超千人次。</description>
+<pubDate>Sun, 20 Dec 2026 20:35:04 +0800</pubDate>
+</item>
+<item><title>【讲习所·中国与世界】习近平：推动经济持续向新向优向好发展</title><link>https://www.chinanews.com.cn/gn/2026/12-20/10752099.shtml</link><description>
+　　【本期导读】</description>
+<pubDate>Sun, 20 Dec 2026 20:34:36 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
