@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>以“导师带赚”等为幌子诱导下载 一批高风险App被曝光</title><link>https://www.chinanews.com.cn/sh/2026/12-21/10752346.shtml</link><description>
+　　中新网12月21日电 据信息通信行业反诈中心微信公众号消息，近期，以“导师带赚”“高赔率投注”“彩票跟单”为幌子诱导用户下载网络博彩类高风险App的案件频发，相关高风险App清单如下：</description>
+<pubDate>Mon, 21 Dec 2026 14:33:28 +0800</pubDate>
+</item>
+<item><title>雨林入镜山海越疆 云南两部纪录短片摘亚洲国际电影节金鹮奖</title><link>https://www.chinanews.com.cn/cul/2026/12-21/10752342.shtml</link><description>
+　　中新网昆明12月21日电 (时文枝)云南省文联21日消息，2026第三届亚洲国际电影节金鹮奖颁奖典礼20日在珠海横琴举行。云南纪录片《遇见版纳生物多样性》《向西！一镜跨中尼》分别荣获金鹮奖“最佳科普纪录短片奖”及“最佳地理纪录短片奖”。</description>
+<pubDate>Mon, 21 Dec 2026 14:31:08 +0800</pubDate>
+</item>
+<item><title>银川启动重污染天气黄色Ⅲ级预警 多举措应对污染过程</title><link>https://www.chinanews.com.cn/sh/2026/12-21/10752343.shtml</link><description>
+　　中新网银川12月21日电 (记者 李佩珊)记者21日从银川市委生态文明建设领导小组办公室获悉，受不利气象条件影响，银川市于2026年12月21日10时正式启动重污染天气黄色预警(Ⅲ级)响应。</description>
+<pubDate>Mon, 21 Dec 2026 14:30:20 +0800</pubDate>
+</item>
+<item><title>东海之滨七十载，垦荒精神如何滋养一座城？</title><link>https://www.chinanews.com.cn/sh/2026/12-21/10752335.shtml</link><description>
+　　中新网台州12月21日电(周健)冬日东海，寒风凛冽。浙江台州近海之上，“垦荒一号”养殖平台人影忙碌。曾经，这片海域野生大黄鱼近乎绝迹；而今，管护人员耕海牧渔，一尾尾金黄的大黄鱼，游出一条蓬勃的金色产业链。</description>
+<pubDate>Mon, 21 Dec 2026 14:30:08 +0800</pubDate>
+</item>
+<item><title>从扎根乡土到走出国门，河南这个“城”如何成就甜蜜事业？</title><link>https://www.chinanews.com.cn/cj/2026/12-21/10752334.shtml</link><description>
+　　中新网郑州12月21日电 (杨大勇 )每年深秋时节，重庆潼南区柏梓镇哑河村的柠檬园里一片忙碌。枝头上挂满套着“雪王柠檬”纸袋的果实，陈德强和同乡的姐妹们挎着筐穿行其间。不久后，这些柠檬将销往海内外，进入各地蜜雪冰城门店。</description>
+<pubDate>Mon, 21 Dec 2026 14:28:34 +0800</pubDate>
+</item>
+<item><title>沈阳博物馆新展“三阳开泰”串联辽海三城千年史</title><link>https://www.chinanews.com.cn/cul/2026/12-21/10752333.shtml</link><description>
+　　中新网沈阳12月21日电 (王艺霖 宋佳芮)“三阳开泰——从襄平到盛京”展览21日在沈阳博物馆启幕，恰逢沈阳博物馆开馆五周年，170余件战国至清代珍贵历史文物一一亮相。通过金步摇、辽三彩等代表性文物，系统呈现了辽阳、朝阳、沈阳三座城市的历史文化脉络。</description>
+<pubDate>Mon, 21 Dec 2026 14:27:14 +0800</pubDate>
+</item>
+<item><title>“世界铜都”江西鹰潭推介铜基新材料产业 共谋行业发展</title><link>https://www.chinanews.com.cn/cj/2026/12-21/10752332.shtml</link><description>
+　　中新网南昌12月21日电 (记者 吴鹏泉)作为第五届赣商大会专题活动之一，江西(鹰潭)铜基新材料产业招商对接会20日下午在南昌举行。鹰潭市政府副市长胡春平在会上发出合作邀请：当前鹰潭正聚力做强铜基新材料主导产业，真诚期待与各位企业家深化多维度合作。</description>
+<pubDate>Mon, 21 Dec 2026 14:25:56 +0800</pubDate>
+</item>
+<item><title>“有服务”还得“优服务” 江苏建强残疾人之家丰富综合服务供给</title><link>https://www.chinanews.com.cn/sh/2026/12-21/10752331.shtml</link><description>
+　　中新网南通12月21日电 题：“有服务”还得“优服务” 江苏建强残疾人之家丰富综合服务供给</description>
+<pubDate>Mon, 21 Dec 2026 14:25:20 +0800</pubDate>
+</item>
+<item><title>中国成功发射卫星互联网低轨32组卫星</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214542.shtml</link><description></description>
+<pubDate>Mon, 21 Dec 2026 14:12:56 +0800</pubDate>
+</item>
+<item><title>记者暗访揭开免费AI训练营套路：“一边上课，一边是缴不完的费用”</title><link>https://www.chinanews.com.cn/sh/2026/12-21/10752336.shtml</link><description>
+　　记者暗访揭开免费AI训练营营销套路</description>
+<pubDate>Mon, 21 Dec 2026 14:10:05 +0800</pubDate>
+</item>
+<item><title>贵州：雾凇裹群山 景美如画卷</title><link>https://www.chinanews.com.cn/tp/2026/12-21/10752313.shtml</link><description>
+
+图为贵州省从江县加榜乡达棒山风电场，风力发电机组矗立在山巅（无人机照片）。吴德军 摄  
+
+图为贵州省从江县加榜乡达棒山风电场，挂满雾凇的枝条与远处的风力发电机组相映成景。吴德军 摄  
+
+图为贵州省从江县加榜乡达棒山风电场，风力发电机组矗立在山巅（无人机照片）。吴德军 摄      
+
+图为贵州省从江县加榜乡达棒山的雾凇景观。罗京来 摄      
+
+图为贵州省从江县加榜乡达棒山的雾凇景观。罗京来 摄      
+
+图为贵州省从江县加榜乡达棒山的雾凇景观。罗京来 摄      
+
+图为贵州省从江县加榜乡达棒山的雾凇景观。罗京来 摄      </description>
+<pubDate>Mon, 21 Dec 2026 14:03:44 +0800</pubDate>
+</item>
+<item><title>街巷变“画册”，村庄成“会客厅” 一个多民族村庄如何被旅游改写</title><link>https://www.chinanews.com.cn/txy/2026/12-21/10752330.shtml</link><description>
+　　编者按：深调研、挖亮点、促交流。为进一步挖掘推广基层统战工作中的好做法好经验，推动交流互鉴，“丝路同心圆·基层行”第十四站走进博州，深入基层一线，进行深度采访报道。采访成果将以“图文+短视频”形式，在自治区党委统战部“一刊一网一号”宣传平台刊发。敬请关注！</description>
+<pubDate>Mon, 21 Dec 2026 13:51:57 +0800</pubDate>
+</item>
+<item><title>《江西红色基因传承先行区建设发展报告（2026）》发布 系统总结成效</title><link>https://www.chinanews.com.cn/gn/2026/12-21/10752325.shtml</link><description>
+　　中新网南昌12月21日电 (记者 吴鹏泉)“以坚强党性扎实推进全面从严治党”学术研讨会暨《江西红色基因传承先行区建设发展报告(2026)》(简称“蓝皮书”)发布会20日在南昌举行。该书系统总结红色基因传承先行区建设的阶段性成效，并提出对策建议。</description>
+<pubDate>Mon, 21 Dec 2026 13:50:23 +0800</pubDate>
+</item>
+<item><title>广州北部滨水夜游新篇启幕 大湾区增一处滨水夜游新地标</title><link>https://www.chinanews.com.cn/dwq/2026/12-21/10752323.shtml</link><description>
+　　中新网广州12月21日电 (记者 王坚)粤港澳大湾区全新行进式水上夜游演艺《粤上白云间》20日晚在广州白云石井河正式启幕，标志着广州北部滨水夜游全新篇章就此开启，为大湾区再添一处滨水夜游新地标。</description>
+<pubDate>Mon, 21 Dec 2026 13:49:43 +0800</pubDate>
+</item>
+<item><title>逾百名篮球健儿齐聚肇庆“以球会友”</title><link>https://www.chinanews.com.cn/ty/2026/12-21/10752322.shtml</link><description>
+　　中新网肇庆12月21日电 (记者 张璐)中国体育彩票·2026年第九届广东省三人篮球联赛(以下简称“联赛”)19日至20日在肇庆市端州区体育馆举行。本次赛事共有12支男子队伍、10支女子队伍、132名运动员同台竞技。</description>
+<pubDate>Mon, 21 Dec 2026 13:49:33 +0800</pubDate>
+</item>
+<item><title>《现代化产业体系与新质生产力》新书发布</title><link>https://www.chinanews.com.cn/gn/2026/12-21/10752321.shtml</link><description>
+　　中新网北京12月21日电 (记者  李京泽)12月20日，学习贯彻中央经济工作会议精神学术研讨会及《现代化产业体系与新质生产力》新书发布会在北京举办。</description>
+<pubDate>Mon, 21 Dec 2026 13:48:29 +0800</pubDate>
+</item>
+<item><title>长江干线进入枯水期 41处通航分道外侧水域禁航</title><link>https://www.chinanews.com.cn/sh/2026/12-21/10752320.shtml</link><description>
+　　中新网武汉12月21日电 (王沁沁 张鑫 武一力)记者21日从长江海事局获悉，当前长江干线已进入枯水期，长江海事局公布41处枯水期通航分道外侧禁止航行水域，以保障船舶航行安全。</description>
+<pubDate>Mon, 21 Dec 2026 13:48:19 +0800</pubDate>
+</item>
+<item><title>冬季皮肤越洗越痒？专家建议洗澡后3分钟内涂抹润肤剂</title><link>https://www.chinanews.com.cn/jk/2026/12-21/10752324.shtml</link><description>
+　　中新网天津12月21日电 (记者 王君妍)进入采暖季，不少人出现皮肤干痒、脱屑等问题，有人习惯用热水烫洗来缓解瘙痒。天津市中医药研究院附属医院中西医结合皮肤科主任王红梅21日提醒，热水烫洗虽能暂时缓解瘙痒，却会进一步损伤皮肤屏障，加重瘙痒症状。</description>
+<pubDate>Mon, 21 Dec 2026 13:47:41 +0800</pubDate>
+</item>
+<item><title>山西闻喜羊年布艺“缝”出新年味 老手艺巧织富民路</title><link>https://www.chinanews.com.cn/sh/2026/12-21/10752319.shtml</link><description>
+　　中新网运城12月21日电(李庭耀 杨秀文)羊年春节临近，山西省运城市闻喜县一家老手艺工坊里，技师们正赶制新一批羊年布艺产品。裁剪、拼接、填充、缝制，一块块布料在手中慢慢成形。这批新品包括生肖挂件、主题摆件，以及布艺胸针、冰箱贴等日用小件。</description>
+<pubDate>Mon, 21 Dec 2026 13:46:53 +0800</pubDate>
+</item>
+<item><title>拼多多客服热线即将升级：60岁以上老人来电，优先转人工</title><link>https://www.chinanews.com.cn/cj/2026/12-21/10752317.shtml</link><description>
+　　近日获悉，拼多多客服热线即将推出一项面向老年用户的服务升级：年满60周岁、在拼多多App完成实名认证且账号信用正常的老年用户，拨打平台客服电话后，系统将自动识别身份，简化语音导航，优先转接人工。这一举动，把“适老化”从App界面推进到了网购服务链路的最前端。</description>
+<pubDate>Mon, 21 Dec 2026 13:46:41 +0800</pubDate>
+</item>
+<item><title>北京首个人工智能安全产业园开园 360向入园企业开放多项技术能力</title><link>https://www.chinanews.com.cn/cj/2026/12-21/10752316.shtml</link><description>
+　　12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。</description>
+<pubDate>Mon, 21 Dec 2026 13:44:55 +0800</pubDate>
+</item>
+<item><title>黄河岸畔团结花 三治融合绘新景——同德县班多村民族团结进步创建见闻</title><link>https://www.chinanews.com.cn/txy/2026/12-21/10752327.shtml</link><description>
+　　【民族团结创建】黄河岸畔团结花 三治融合绘新景——同德县班多村民族团结进步创建见闻</description>
+<pubDate>Mon, 21 Dec 2026 13:43:17 +0800</pubDate>
+</item>
+<item><title>同心共筑团结情 携手奋进新海西</title><link>https://www.chinanews.com.cn/txy/2026/12-21/10752326.shtml</link><description>
+　　【民族团结创建】同心共筑团结情 携手奋进新海西</description>
+<pubDate>Mon, 21 Dec 2026 13:36:52 +0800</pubDate>
+</item>
+<item><title>菲律宾总统马科斯提名参议员索托担任副总统</title><link>https://www.chinanews.com.cn/gj/2026/12-21/10752305.shtml</link><description>
+　　中新社马尼拉12月21日电 (记者 周璟)据菲律宾媒体报道，菲总统马科斯21日提名参议员维森特·索托担任副总统，以填补该职位空缺。</description>
+<pubDate>Mon, 21 Dec 2026 13:33:14 +0800</pubDate>
+</item>
+<item><title>佘诗曼发长文悼念母亲去世</title><link>https://www.chinanews.com.cn/cul/2026/12-21/10752318.shtml</link><description>
+　　香港演员佘诗曼12月20日深夜在个人社交平台发布长文，并晒出一张母女紧握双手的黑白照片，证实母亲Lily于12月20日离世，享年76岁。</description>
+<pubDate>Mon, 21 Dec 2026 13:25:08 +0800</pubDate>
+</item>
+<item><title>广西南宁紫花风铃木连片盛放 民众漫步赏花尽享冬日美好</title><link>https://www.chinanews.com.cn/tp/2026/12-21/10752314.shtml</link><description>
+
+图为航拍南宁园博园盛开的紫花风铃木。滕忠 摄
+
+图为航拍南宁园博园盛开的紫花风铃木。滕忠 摄
+
+图为航拍南宁园博园盛开的紫花风铃木。滕忠 摄
+
+图为航拍南宁园博园盛开的紫花风铃木。滕忠 摄
+
+图为航拍南宁园博园盛开的紫花风铃木。滕忠 摄
+
+图为航拍南宁园博园盛开的紫花风铃木。滕忠 摄
+
+图为民众在盛开的紫花风铃木下打卡拍照。滕忠 摄
+
+图为民众在盛开的紫花风铃木下漫步。滕忠 摄
+
+图为盛开的紫花风铃木。滕忠 摄
+
+图为盛开的紫花风铃木。滕忠 摄</description>
+<pubDate>Mon, 21 Dec 2026 13:17:37 +0800</pubDate>
+</item>
+<item><title>市场监管总局修订发布两项电子商务信用国家标准</title><link>https://www.chinanews.com.cn/cj/2026/12-21/10752311.shtml</link><description>
+　　中新网12月21日电 据市场监管总局网站消息，近日，《电子商务企业信用信息数据分类分级通则》(GB/T 36314—2026)和《电子商务信用 卖方交易信用信息披露要求》(GB/T 29622—2026)两项国家标准完成修订，为强化电子商务信用数据安全管理、规范卖方交易信用信息披露提供指导。</description>
+<pubDate>Mon, 21 Dec 2026 13:13:17 +0800</pubDate>
+</item>
+<item><title>国家标准《安全与韧性 业务连续性管理体系 业务影响分析指南》发布</title><link>https://www.chinanews.com.cn/cj/2026/12-21/10752315.shtml</link><description>
+　　中新网12月21日电 据市场监管总局网站消息，近日，市场监管总局(国家标准委)批准发布推荐性国家标准《安全与韧性 业务连续性管理体系 业务影响分析指南》(GB/T 35625—2026)。该标准等同采用国际标准ISO/TS 22317:2021，为各类组织规范开展业务影响分析、提升业务连续性管理水平提供指导。</description>
+<pubDate>Mon, 21 Dec 2026 13:13:15 +0800</pubDate>
+</item>
+<item><title>银川海关前11月签发原产地证书超2700份 自贸协定红利惠及宁夏外贸企业</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-21/10752312.shtml</link><description>
+　　中新网银川12月21日电 (记者 李佩珊)原产地证书是外贸企业享受自贸协定关税减免的重要凭证，被称为外贸领域的“纸黄金”。银川海关21日披露，今年前11个月，海关面向G20其他成员累计签发中韩自贸协定、《区域全面经济伙伴关系协定》(RCEP)、中国-东盟原产地证书2712份，对应出口货值19.24亿元，规模已超2025年全年，同比分别增长16.39%、50.31%。</description>
+<pubDate>Mon, 21 Dec 2026 13:12:57 +0800</pubDate>
+</item>
+<item><title>2026年宁夏东西部科技成果转移转化与人才对接活动在银川启幕</title><link>https://www.chinanews.com.cn/cj/2026/12-21/10752309.shtml</link><description>
+　　中新网银川12月21日电 (记者 李佩珊)12月21日，2026年宁夏东西部科技成果转移转化与人才对接活动在银川举办。来自科技部相关司局、东西部合作省市、西北及沿黄省份、高校院所、技术转移机构的专家和代表，以及宁夏科技型企业、高校科研院所等创新主体齐聚现场，共促跨区域科创资源对接。</description>
+<pubDate>Mon, 21 Dec 2026 13:06:59 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
