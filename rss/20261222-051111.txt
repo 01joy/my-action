@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>“万里同归——新时代文物追索返还成果展”在中国国家博物馆开幕</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214608.shtml</link><description></description>
+<pubDate>Tue, 22 Dec 2026 13:03:48 +0800</pubDate>
+</item>
+<item><title>雪茄味还在，文件全没了！以媒曝内塔尼亚胡卸任后办公室被清空</title><link>https://www.chinanews.com.cn/gj/2026/12-22/10752715.shtml</link><description>
+　　中新网12月22日电 据《以色列时报》《耶路撒冷邮报》等以色列媒体报道，以色列前总理内塔尼亚胡卸任后，新任总理艾森科特及其团队入驻总理办公室时，发现办公室几乎被清空，电脑数据遭清除，涉及外交、安全等领域的文件和报告也不见踪影。</description>
+<pubDate>Tue, 22 Dec 2026 13:01:17 +0800</pubDate>
+</item>
+<item><title>（年终特稿）一纸邀约，敞开全球人才赴港新大门</title><link>https://www.chinanews.com.cn/dwq/2026/12-22/10752831.shtml</link><description>
+　　中新社香港12月22日电 题：一纸邀约，敞开全球人才赴港新大门</description>
+<pubDate>Tue, 22 Dec 2026 12:52:24 +0800</pubDate>
+</item>
+<item><title>纪录片｜柯柯牙账本</title><link>https://www.chinanews.com.cn/txy/2026/12-22/10752828.shtml</link><description>
+
+　　“草都不长的地方，种树能种活吗？”</description>
+<pubDate>Tue, 22 Dec 2026 12:26:13 +0800</pubDate>
+</item>
+<item><title>国家医保局优化创新药价格形成机制 好药更快惠及患者</title><link>https://www.chinanews.com.cn/gn/2026/12-22/10752830.shtml</link><description>
+　　国家医保局21日发布《关于建立创新药等新上市药品首发价格形成机制 分类优化平台挂网服务的通知》，将实行新上市药品企业自评制度，高价值创新药将享受价格稳定期。</description>
+<pubDate>Tue, 22 Dec 2026 12:10:34 +0800</pubDate>
+</item>
+<item><title>我国加快完善生育支持政策体系 全面保障群众生育需求</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10752758.shtml</link><description>
+
+　　央视新闻客户端消息(新闻联播)：记者今天(12月21日)从国家卫生健康委了解到，各地各部门持续健全生育支持政策体系，围绕生育、养育各环节推出系列配套举措，着力回应群众在照护抚养等方面的现实关切，持续完善生育友好环境。</description>
+<pubDate>Tue, 22 Dec 2026 12:07:13 +0800</pubDate>
+</item>
+<item><title>新疆生产建设兵团原副司令员李旭被公诉</title><link>https://www.chinanews.com.cn/gn/2026/12-22/10752827.shtml</link><description>
+　　中新社北京12月22日电 (记者 张素)中国官方22日通报新疆生产建设兵团原党委常委、副司令员李旭涉嫌受贿一案进展。经最高人民检察院指定管辖，陕西省人民检察院依法以涉嫌受贿罪对李旭作出逮捕决定。</description>
+<pubDate>Tue, 22 Dec 2026 12:00:23 +0800</pubDate>
+</item>
+<item><title>西安：千年传承文脉绵长，古今交融活力澎湃</title><link>https://www.chinanews.com.cn/gn/2026/12-22/10752787.shtml</link><description>
+
+　　编者按：</description>
+<pubDate>Tue, 22 Dec 2026 11:47:20 +0800</pubDate>
+</item>
+<item><title>南疆新貌|沙止步绿延伸 南疆书写绿富同兴答卷</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10752784.shtml</link><description>
+
+　　新疆全力打好塔克拉玛干沙漠边缘阻击战，持续把生态治理重心向南疆沙区倾斜。今日南疆，早已告别风沙压境、沙进人退的旧模样，一场守护绿洲家园、推进绿富同兴的生态变革，正在大漠南缘书写新时代绿色答卷。</description>
+<pubDate>Tue, 22 Dec 2026 11:45:40 +0800</pubDate>
+</item>
+<item><title>主播说联播丨日本“再军事化”狂飙突进，必须遏止！</title><link>https://www.chinanews.com.cn/gj/2026/12-22/10752779.shtml</link><description>
+　　日本防卫省2027年度预算案近日曝光，预算规模预计超过13万亿日元，创历史新高，较2026年的9万多亿日元大幅增加。</description>
+<pubDate>Tue, 22 Dec 2026 11:44:52 +0800</pubDate>
+</item>
+<item><title>A股午评：超4200只个股下跌，三大指数集体收跌</title><link>https://www.chinanews.com.cn/cj/2026/12-22/10752825.shtml</link><description>
+　　A股午评：小过山车日，超4200只个股下跌，三大指数集体收跌；通信设备、半导体大跌，网络安全、光通信、CPO重挫；银行、酒类上涨</description>
+<pubDate>Tue, 22 Dec 2026 11:43:08 +0800</pubDate>
+</item>
+<item><title>云岭动态第六十七期</title><link>https://www.chinanews.com.cn/txy/2026/12-22/10752817.shtml</link><description>
+　　1.12月20日，为期5天的怒江州兰坪县阔时节系列活动开幕，促进各民族交往交流交融，丰富群众文化生活，激活县域文旅消费活力。</description>
+<pubDate>Tue, 22 Dec 2026 11:41:36 +0800</pubDate>
+</item>
+<item><title>截至11月底我国电动汽车充电基础设施（枪）总数达2606.6万个</title><link>https://www.chinanews.com.cn/cj/2026/12-22/10752799.shtml</link><description>
+　　中新网12月22日电 据国家能源局微信公众号消息，12月22日，国家能源局发布2026年11月全国电动汽车充电设施数据。</description>
+<pubDate>Tue, 22 Dec 2026 11:41:28 +0800</pubDate>
+</item>
+<item><title>把交融做进日常 让团结落在身边——延边州推动各民族交往交流交融融入群众身边</title><link>https://www.chinanews.com.cn/txy/2026/12-22/10752818.shtml</link><description>
+　　延边州坚持有形有感有效，把各民族广泛交往、全面交流、深度交融嵌入群众日常生活、边境村寨和公共空间，依托便于参与的小载体，建设中华民族共有精神家园。</description>
+<pubDate>Tue, 22 Dec 2026 11:40:52 +0800</pubDate>
+</item>
+<item><title>今年一九冷空气活跃 明起寒潮来袭29日前后还有冷空气影响</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10752823.shtml</link><description>
+　　中国天气网讯 今天(12月22日)进入冬至节气，也是“数九”的开始，我国大部天气往往会越来越冷。预计今年一九期间，影响我国的冷空气活跃，23日至26日有寒潮来袭，29日前后还会有补充冷空气影响华北、东北等地。不过，在寒潮到来之前，今明天我国大部地区仍以升温为主，公众请根据天气变化适时调整着装。</description>
+<pubDate>Tue, 22 Dec 2026 11:39:04 +0800</pubDate>
+</item>
+<item><title>（乡村行·看振兴）广东车前村：油茶果结出“黄金果”</title><link>https://www.chinanews.com.cn/cj/2026/12-22/10752821.shtml</link><description>
+　　中新网河源12月22日电 (张璐 甘建楼)近日，记者走进河源市紫金县黄塘镇车前村油茶基地，只见油茶果与茶花挂满山间枝头，村民穿梭林间采摘，将油茶果装进竹篓。山下加工厂内，烘干设备轰鸣运转，新鲜采摘的油茶果经过烘干处理，等待压榨成茶油。</description>
+<pubDate>Tue, 22 Dec 2026 11:38:38 +0800</pubDate>
+</item>
+<item><title>北京高质量发展蓝皮书发布 提出六条路径推进北京高质量发展</title><link>https://www.chinanews.com.cn/cj/2026/12-22/10752816.shtml</link><description>
+　　中新网北京12月22日电 (记者 李京泽)12月22日，北京市科学技术研究院与社会科学文献出版社共同举办第八届首都高质量发展研讨会，会上发布了《北京高质量发展蓝皮书：北京高质量发展报告(2026)》。</description>
+<pubDate>Tue, 22 Dec 2026 11:37:20 +0800</pubDate>
+</item>
+<item><title>严在作风 实在发展 暖在民心（干部状态新观察·年终特别报道）</title><link>https://www.chinanews.com.cn/gn/2026/12-22/10752800.shtml</link><description>
+　　一个内陆湖治理一茬接着一茬干</description>
+<pubDate>Tue, 22 Dec 2026 11:37:06 +0800</pubDate>
+</item>
+<item><title>云南：“新阶层·建设力” 何以在边疆基层回响（五）</title><link>https://www.chinanews.com.cn/txy/2026/12-22/10752819.shtml</link><description>
+　　刊首语：独炬燃光，可照山河一隅；众炬成芒，能耀云岭边疆。全省广大新的社会阶层人士立足专业优势、扎根新业态新赛道，持续为云岭大地高质量发展注入澎湃“建设力”。“云岭新阶”微信公众号推出专栏【云南：“新阶层·建设力”何以在边疆基层回响】。专栏走进基层一线，依托新的社会阶层人士统战工作实践创新基地建设成果，聚焦个体出彩与集群共生，以真实案例、鲜活故事，立体展现新的社会阶层人士扎根边疆沃土，把个人理想追求融入云南发展大局、与党同心同向的时代风采。</description>
+<pubDate>Tue, 22 Dec 2026 11:37:04 +0800</pubDate>
+</item>
+<item><title>2027年科技产业进入验证期 专家称业绩兑现将呈结构性特征</title><link>https://www.chinanews.com.cn/cj/2026/12-22/10752815.shtml</link><description>
+　　中新网上海12月22日电 (高志苗)AI产业正从概念关注进入产业验证阶段。业界相关专家表示，2027年科技产业业绩兑现更可能呈现结构性特征。估值能否获得支撑，关键在于企业能否持续交付阶段性或里程碑式成果。</description>
+<pubDate>Tue, 22 Dec 2026 11:34:57 +0800</pubDate>
+</item>
+<item><title>北京韩美林艺术馆新馆开馆 韩美林再捐千件艺术精品</title><link>https://www.chinanews.com.cn/cul/2026/12-22/10752814.shtml</link><description>
+　　中新网北京12月22日电 (记者 应妮)“M#179;·九十韩美林再出发——北京韩美林艺术馆新馆开馆季”21日在京举行。</description>
+<pubDate>Tue, 22 Dec 2026 11:33:27 +0800</pubDate>
+</item>
+<item><title>世界看雄安·看见未来</title><link>https://www.chinanews.com.cn/gn/2026/12-22/10752768.shtml</link><description>
+
+　　用AI作弊被当场抓包是什么体验？澳大利亚纪录片导演在雄安替你试了。和数据大模型比做题、走进会“预判”的智慧楼宇、打卡智慧密集型科创园区，跟随他的脚步，一起看见未来之城的模样！</description>
+<pubDate>Tue, 22 Dec 2026 11:32:57 +0800</pubDate>
+</item>
+<item><title>筑牢基本盘！中央农村工作会议释放多重信号</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10752808.shtml</link><description>
+　　晶采观察丨筑牢基本盘！中央农村工作会议释放多重信号</description>
+<pubDate>Tue, 22 Dec 2026 11:31:29 +0800</pubDate>
+</item>
+<item><title>三大机遇，是中国赋予世界的确定性</title><link>https://www.chinanews.com.cn/gn/2026/12-22/10752765.shtml</link><description>
+　　“当前，中国经济向新向优向好发展，‘十五五’实现良好开局，正在为世界提供越来越多投资机遇、市场机遇、合作机遇。”这是习近平主席在二十国集团领导人第二十一次峰会上，向世界作出的郑重宣示。</description>
+<pubDate>Tue, 22 Dec 2026 11:31:27 +0800</pubDate>
+</item>
+<item><title>【学习贯彻党的二十届五中全会精神】面向基层宣讲 推动全会精神见行见效</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10752791.shtml</link><description>
+
+　　央视网消息(新闻联播)：连日来，天津、山西、海南、中央金融企业，结合各自实际，面向基层开展了形式多样的宣讲活动，推动党的二十届五中全会精神深入人心。</description>
+<pubDate>Tue, 22 Dec 2026 11:29:51 +0800</pubDate>
+</item>
+<item><title>闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈</title><link>https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml</link><description>
+　　日本多项最新民调显示，高市内阁的不支持率屡创新高，而支持率已降至组阁以来最低水平。</description>
+<pubDate>Tue, 22 Dec 2026 11:28:49 +0800</pubDate>
+</item>
+<item><title>绥芬河发布全新跨境冰雪游线路 经典“哈亚雪”链条向东延伸至俄罗斯</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10752804.shtml</link><description>
+　　中新网绥芬河12月22日电 (田晓慧)近日，“冬季到绥芬河去看海——百年口岸·跨境冰雪旅游线路推介会”在黑龙江省绥芬河市举行，会上推出“哈进绥出/绥进哈出”全新跨境冰雪旅游线路。</description>
+<pubDate>Tue, 22 Dec 2026 11:26:17 +0800</pubDate>
+</item>
+<item><title>“热雪新疆e起来·冰雪丝路向未来”网络主题活动在阿勒泰市启动</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10752789.shtml</link><description>
+　　石榴云/新疆日报讯(记者 甘兴华报道)冬日的阿勒泰银装素裹，阳光洒在连绵雪山上，折射出耀眼的光芒。12月21日下午，“热雪新疆e起来·冰雪丝路向未来”网络主题活动在阿勒泰人类滑雪起源地博物馆启动。</description>
+<pubDate>Tue, 22 Dec 2026 11:25:31 +0800</pubDate>
+</item>
+<item><title>联影：把高端医疗装备的“命门”握在自己手中</title><link>https://www.chinanews.com.cn/gn/2026/12-22/10752803.shtml</link><description>
+　　中新网上海12月22日电 题：联影：把高端医疗装备的“命门”握在自己手中</description>
+<pubDate>Tue, 22 Dec 2026 11:25:13 +0800</pubDate>
+</item>
+<item><title>今年以来逾3650万人次从上海浦东国际机场口岸出入境</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10752798.shtml</link><description>
+　　中新网上海12月22日电 (陈静 李宇航)上海机场边检站方面22日披露，今年至12月21日，上海浦东国际机场口岸出入境人员总量突破3650万人次，超过2025年全年总量。其中，出入境外籍人数达1280万人次，占出入境人员总量的35%，同比增长21%，成为最大增长极。</description>
+<pubDate>Tue, 22 Dec 2026 11:24:05 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
