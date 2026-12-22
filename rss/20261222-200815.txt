@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>韩国忠清南道发生3.6级地震</title><link>https://www.chinanews.com.cn/gj/2026/12-23/10753220.shtml</link><description>
+　　中新社首尔12月23日电 (记者 金旭)当地时间22日23时58分左右，韩国忠清南道舒川郡以东9公里处发生3.6级地震。</description>
+<pubDate>Wed, 23 Dec 2026 00:54:48 +0800</pubDate>
+</item>
+<item><title>治沟兴城补短板 强县富民增后劲——延安市城乡建设展现新面貌</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753219.shtml</link><description>
+　　冬日的延安，延河上浮着一层薄雾。12月7日中午，宝塔区南市街道高家原则村，村民曹芝清把晒了一上午的被褥抱回屋。院门外，新硬化的水泥路顺着沟道往上走，快递车停在巷口，喇叭响了两声。曹芝清说：“过去我们挑水上山、出门爬坡、雨天蹚泥。现在门前的路好了，快递送到家门口，日子踏实多了。”</description>
+<pubDate>Wed, 23 Dec 2026 00:06:35 +0800</pubDate>
+</item>
+<item><title>我是家乡代言人丨李秋玩：花甲“拍客”日更古城故事</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10753218.shtml</link><description>
+　　清晨的正定南城门下，67岁的李秋玩架起手机。镜头里，古城墙、广惠寺华塔和来往行人一同入画。“每天早晨我都要到南门这儿来拍一段。” 他说。李秋玩是土生土长的正定南楼村人，当过8年记者。如今，他用短视频讲家乡。记者随他走访，从南城门到隆兴寺，从古塔到街角的口袋公园，一路记录这座古城的前世与日常。</description>
+<pubDate>Tue, 22 Dec 2026 23:58:32 +0800</pubDate>
+</item>
+<item><title>一颗苹果的4600公里</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10753217.shtml</link><description>
+　　“准备把两箱苹果分给一年级的小朋友们！”12月16日，在杭州绿城育华学校的操场上，面对眼前一箱箱摞得高高的苹果，陈曼婷已经想好了要和谁分享这份丰收的喜悦。</description>
+<pubDate>Tue, 22 Dec 2026 23:51:28 +0800</pubDate>
+</item>
+<item><title>雪线南压 12月中旬两轮雨雪冰冻天气有何特点</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10753216.shtml</link><description>
+　　12月中旬，我国经历了两轮雨雪冰冻天气。这两轮天气过程有哪些特点？影响有多大？下面来看气象分析。</description>
+<pubDate>Tue, 22 Dec 2026 23:48:25 +0800</pubDate>
+</item>
+<item><title>各地“特色活动+多彩民俗”喜迎冬至 古老节气更有“烟火气”</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10753215.shtml</link><description>
+　　央视网消息：12月22日是二十四节气中的第二十二个节气——冬至。这一天，太阳直射南回归线，北半球白昼最短、日影最长。《月令七十二候集解》中记载：“冬至，十一月中。终藏之气至此而极也。”古人认为，冬至阴极阳生，所谓冬至“一阳生”。</description>
+<pubDate>Tue, 22 Dec 2026 23:39:27 +0800</pubDate>
+</item>
+<item><title>我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”</title><link>https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml</link><description>
+　　央视网消息：记者12月22日从国家邮政局了解到，截至21日，今年我国快递业务量已突破2000亿件，超过2025年全年的业务量1989.5亿件，创历史新高。</description>
+<pubDate>Tue, 22 Dec 2026 23:36:33 +0800</pubDate>
+</item>
+<item><title>英教授：“封杀”中国汽车只能拖慢美国产业升级</title><link>https://www.chinanews.com.cn/gj/2026/12-22/10753213.shtml</link><description>
+　　英国伯明翰大学商学院教授大卫·贝利12月22日在《中国日报》撰文称，美国禁止中国汽车进入本土市场可能带来短期保护作用，但从长远来看，封杀竞争不是推动产业发展的最好办法，应该通过提升电池技术、生产力与电动车行业创新能力来增强竞争力，以应对全球化挑战并推动工业强国建设。</description>
+<pubDate>Tue, 22 Dec 2026 23:32:40 +0800</pubDate>
+</item>
+<item><title>东观军情 | 先装“垂发”再“谋核” 日本潜艇扩军野心浮现</title><link>https://www.chinanews.com.cn/gj/2026/12-22/10753212.shtml</link><description>
+　　日本图谋发展核潜艇打算分两步走。第一步，把核潜艇造得更大，装更多导弹。第二步，实现潜艇核动力化。</description>
+<pubDate>Tue, 22 Dec 2026 23:30:12 +0800</pubDate>
+</item>
+<item><title>【好评中国】2026“数”说奋进：“好日子”里大国发展底气和信心扑面而来</title><link>https://www.chinanews.com.cn/ll/2026/12-22/10753211.shtml</link><description>
+　　2026年粮食产量达到14446.9亿斤，粮食单产首次突破400公斤；前三季度，中国国内生产总值增长4.6%；11月份，全国规模以上工业增加值同比增长4.6%，其中高技术制造业、装备制造业增加值分别增长18.3%和10.2%；前11月，中国货物贸易进出口总值49.8万亿元，同比增长20.8%，超大规模市场的活力持续迸发……“十五五”开局之年岁末，亮眼成绩竞相铺展，标注着奋进2026的坚实足迹，也牵动着千家万户的灶台与行囊。</description>
+<pubDate>Tue, 22 Dec 2026 23:25:44 +0800</pubDate>
+</item>
+<item><title>新版“安保三文件”遭日本国内各界强烈批评与反对</title><link>https://www.chinanews.com.cn/gj/2026/12-22/10753210.shtml</link><description>
+　　日本政府12月18日召开内阁会议，正式通过新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》(统称“安保三文件”)。新文件提出将防卫开支大幅提升至66.3万亿日元(约合2.75万亿元人民币)，并明确表示将研究是否引进核动力潜艇。日本政府加速推进“再军事化”的举动，在日本国内引发了各界人士的强烈批评与抗议。</description>
+<pubDate>Tue, 22 Dec 2026 23:21:18 +0800</pubDate>
+</item>
+<item><title>【国际3分钟】入境游为什么这么火？政策降门槛、产业强供给、文化留人心</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10753209.shtml</link><description>
+　　簪花汉服、茶馆闲坐，老外如今来中国玩的是“地道”。今年上半年入境外国人2291.4万人次，同比增长20.4%。入境游为何如此火爆？一起破译政策、产业、文化背后的密码。</description>
+<pubDate>Tue, 22 Dec 2026 23:17:49 +0800</pubDate>
+</item>
+<item><title>日本民众集会 反对政府加速推进军事扩张</title><link>https://www.chinanews.com.cn/gj/2026/12-22/10753208.shtml</link><description>
+　　据日本方面12月20日消息，日本防卫省预计将于明年在冲绳县北大东岛启动航空自卫队机动式警戒管制雷达基地的主体建设工程。此前，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。</description>
+<pubDate>Tue, 22 Dec 2026 23:15:15 +0800</pubDate>
+</item>
+<item><title>美国“数字游民”为何把中国排第一？</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10753207.shtml</link><description>
+　　想给产品做个样机，去深圳；想见供应商，周末坐高铁去宁波。</description>
+<pubDate>Tue, 22 Dec 2026 23:12:23 +0800</pubDate>
+</item>
+<item><title>全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶</title><link>https://www.chinanews.com.cn/gj/2026/12-22/10753204.shtml</link><description>
+　　中国—中亚外长第七次会晤12月21日在福建泉州举行。本次会晤为将于2027年举行的第三届中国—中亚峰会作了全面政治准备，并就全方位推进中国—中亚合作进行深入沟通，形成广泛共识。会晤成果及中国与中亚国家合作前景引发国际媒体高度关注和积极评价。</description>
+<pubDate>Tue, 22 Dec 2026 23:06:37 +0800</pubDate>
+</item>
+<item><title>【理响中国】党性修养贵在“常省”</title><link>https://www.chinanews.com.cn/ll/2026/12-22/10753203.shtml</link><description>
+　　《论语·学而》中，曾参以“吾日三省吾身”自勉，将自我检视融入日常修养。这句流传至今的古训，内蕴着正视不足、修正言行的自省智慧。党的二十届五中全会审议通过的《决定》指出，挖掘用好中华优秀传统文化中讲忠信、尚气节、知廉耻、存戒惧、重自省等道德观念，强调把加强党性修养作为终身课题。党性修养重在自觉，贵在“常省”。今天我们重温“三省”，就是要从中华优秀传统文化中汲取自省智慧，“常省”初心以检视思想，“常省”用权以守住底线，“常省”言行以改进作风，在日常省察中不断校正思想和行动的坐标。</description>
+<pubDate>Tue, 22 Dec 2026 22:55:50 +0800</pubDate>
+</item>
+<item><title>大战略牵引新开局丨从单点突破到全域联动 文商旅“融”出城市新活力</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10753202.shtml</link><description>
+　　央广网天津12月22日消息 步入庄王府“叙宴”，仿佛一秒“穿越”古代。工作人员身着古装各司其职，游戏点位间不时有NPC上前互动；转进化妆间，各式汉服琳琅满目，化妆镜前，游客正在体验不一样的装扮。换上古装，一场沉浸式“叙宴”就此上演。“忙碌工作之余，这样的体验让人心情特别愉悦。”游客刘芳说。</description>
+<pubDate>Tue, 22 Dec 2026 22:49:14 +0800</pubDate>
+</item>
+<item><title>留学生雪天网购青菜，花了15.6元！</title><link>https://www.chinanews.com.cn/ll/2026/12-22/10753201.shtml</link><description>
+　　留学生雪天网购青菜，花了15.6元！从一把青菜看“三本账”——微观“经济如何向新向优向好”①</description>
+<pubDate>Tue, 22 Dec 2026 22:41:03 +0800</pubDate>
+</item>
+<item><title>“立春除夕春节三连下次在2084年”冲上热搜 专家回应</title><link>https://www.chinanews.com.cn/cul/2026/12-22/10753199.shtml</link><description>
+　　中新网北京12月22日电(记者 上官云)21日，“立春除夕春节三连下次在2084年”等话题登上热搜。有网友提到，2046年也是立春、除夕、春节连在一起。</description>
+<pubDate>Tue, 22 Dec 2026 22:34:43 +0800</pubDate>
+</item>
+<item><title>只把童星当摇钱树，还会长出更多“荣某某”</title><link>https://www.chinanews.com.cn/cul/2026/12-22/10753198.shtml</link><description>
+　　中新网北京12月22日电(记者 刘越)童星荣梓杉的“翻车”持续引发热议。日前，北京昌平警方发布警情通报：近期，一女子报警称被强奸；经公安机关侦查，已将犯罪嫌疑人荣某某(男，20岁)、周某某(男，20岁)抓获，并依法予以刑事拘留。目前，案件正在进一步侦办中。</description>
+<pubDate>Tue, 22 Dec 2026 22:33:39 +0800</pubDate>
+</item>
+<item><title>流感高发期 同时检出多种病原体怎么办</title><link>https://www.chinanews.com.cn/jk/2026/12-22/10753200.shtml</link><description>
+　　当前正值冬季呼吸道传染病流行期，多种呼吸道病原体同步活跃。不少人就遇到了这样的困扰：在检测出流感病毒的同时，还检测出了革兰氏阳性菌等细菌。这是意味着出现了混合感染吗？如何看待这种检测结果并正确用药？</description>
+<pubDate>Tue, 22 Dec 2026 22:33:21 +0800</pubDate>
+</item>
+<item><title>中新网评：脆皮捏捏变解压神器，情绪消费还需理性“捏一捏”</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10753197.shtml</link><description>
+　　中新网北京12月22日电(王诗尧)要说今年有什么爆火的新鲜玩意儿，脆皮捏捏绝对算一个。“一捏即碎、咔嚓脆响”，看似简单的彩泥玩具，已经让义乌工厂的海外订单排到一个月后。</description>
+<pubDate>Tue, 22 Dec 2026 22:32:49 +0800</pubDate>
+</item>
+<item><title>经济日报评论员：下好融合转型这盘棋</title><link>https://www.chinanews.com.cn/ll/2026/12-22/10753196.shtml</link><description>
+　　因油而生、因油而兴，山东东营是典型的资源型城市。</description>
+<pubDate>Tue, 22 Dec 2026 22:27:16 +0800</pubDate>
+</item>
+<item><title>直击震后一线 | 风雪之中上千警力日夜坚守 为抗震救灾保驾护航</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10753195.shtml</link><description>
+　　央视网消息：甘肃会宁地震发生后，当地迅速组织人员设置安置点，搭建活动板房。截至20日下午6时，甘肃会宁地震灾区已设置79个集中安置点，搭建完成2200套活动板房，基本可以满足灾区紧急转移人员的入住需求。在这次地震中，老君坡镇、平头川镇等受灾较重的乡镇大多数都分布在县道333线沿线。因此，这条路也是各类救灾物资运输的关键所在。为了保障这条道路畅通，甘肃省公安部门调集了上千警力，日夜坚守一线。</description>
+<pubDate>Tue, 22 Dec 2026 22:25:04 +0800</pubDate>
+</item>
+<item><title>广西爱店边检站智能查验畅通生鲜通道 助力进出口货值破2000亿元</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-22/10753141.shtml</link><description>
+　　中新网南宁12月22日电(石佰华 苏畅)广西爱店出入境边防检查站22日提供的信息显示，截至12月21日，今年爱店口岸出入境车辆达17.2万辆次、同比增长3.3%，出入境人员49.5万人次；同期口岸进出口货值突破2000亿元(人民币，下同)，同比增长40%以上，已超过去年全年总量。</description>
+<pubDate>Tue, 22 Dec 2026 22:23:14 +0800</pubDate>
+</item>
+<item><title>宁夏公布城市全域数字化转型标杆培育清单 15个场景入选</title><link>https://www.chinanews.com.cn/cj/2026/12-22/10753188.shtml</link><description>
+　　中新网银川12月22日电 (记者 于晶)12月22日，记者从宁夏回族自治区数据局获悉，宁夏2026年城市全域数字化转型标杆场景培育清单正式出炉，经专家评审，15个示范场景从46个申报项目中选出，纳入重点培育推广范围。</description>
+<pubDate>Tue, 22 Dec 2026 22:22:28 +0800</pubDate>
+</item>
+<item><title>王毅同欧盟外交与安全政策高级代表卡拉斯通电话</title><link>https://www.chinanews.com.cn/gn/2026/12-22/10753194.shtml</link><description>
+　　中新社北京12月22日电 中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。</description>
+<pubDate>Tue, 22 Dec 2026 22:21:52 +0800</pubDate>
+</item>
+<item><title>港交所推出先进制造指数　追踪40家内地先进制造企业</title><link>https://www.chinanews.com.cn/dwq/2026/12-22/10753157.shtml</link><description>
+　　中新网香港12月22日电 香港交易及结算所有限公司(简称“港交所”)22日宣布推出先进制造指数，进一步丰富港交所的主题指数系列。</description>
+<pubDate>Tue, 22 Dec 2026 22:21:42 +0800</pubDate>
+</item>
+<item><title>标准共建破除壁垒 长三角标准化协同赋能一体化与对外开放</title><link>https://www.chinanews.com.cn/cj/2026/12-22/10753137.shtml</link><description>
+　　中新网上海12月22日电 (记者 许婧)记者从22日在上海召开的长三角一体化标准化工作会议获悉，长三角标准化协同体系建设稳步推进，多项成果落地见效。</description>
+<pubDate>Tue, 22 Dec 2026 22:20:08 +0800</pubDate>
+</item>
+<item><title>山西一民企“冬助日”资助1962.57万元 惠及孤儿、残疾人等困难群体</title><link>https://www.chinanews.com.cn/sh/2026/12-22/10753147.shtml</link><description>
+　　中新网长治12月22日电 (记者 李庭耀)15次化疗、25次放疗……22日冬至，14岁的琪琪(化名)站在台上讲述曾经难熬的日子，山西民营企业振东集团向她伸出援手。当日，该集团第26届“冬助日”资助大会在山西长治上党区举行，本届共资助孤儿552人、残疾人516人、孤寡老人4168人、大病特困家庭837户，资助总额1962.57万元。</description>
+<pubDate>Tue, 22 Dec 2026 22:18:48 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
