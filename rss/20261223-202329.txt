@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>山西新绛化工厂爆炸 目前已救出9人</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml</link><description>
+　　记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。救援正在紧张进行。</description>
+<pubDate>Thu, 24 Dec 2026 02:00:01 +0800</pubDate>
+</item>
+<item><title>CBA常规赛第17轮：浙江队客场险胜广州队 豪取五连胜</title><link>https://www.chinanews.com.cn/ty/2026/12-24/10753848.shtml</link><description>
+　　中新社广州12月23日电 (记者 张璐)2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第17轮23日晚在广州进行。浙江浙商证券队(简称“浙江队”)客场以105:101战胜广州智都集团队(简称“广州队”)，豪取五连胜。</description>
+<pubDate>Thu, 24 Dec 2026 01:07:24 +0800</pubDate>
+</item>
+<item><title>最新调查显示：柬埔寨全国人口约1780万</title><link>https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml</link><description>
+　　中新社金边12月23日电 (张堰林 杨强)柬埔寨当地时间23日发布的《2025—2026年柬埔寨社会经济调查报告》显示，该国人口目前约为1780万。</description>
+<pubDate>Thu, 24 Dec 2026 01:04:26 +0800</pubDate>
+</item>
+<item><title>山西运城新绛县一厂区发生爆炸 已致2人死亡</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml</link><description>
+　　12月23日22时10分左右山西运城新绛经济技术开发区新绛德鑫化工有限公司发生爆炸，目前至少造成2人死亡。</description>
+<pubDate>Thu, 24 Dec 2026 00:40:48 +0800</pubDate>
+</item>
+<item><title>山西新绛一化工企业发生爆炸  处置正在进行</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml</link><description>
+　　中新网运城12月24日电 (陆祁国)12月23日22时10分左右，山西新绛县经济技术开发区德鑫化工有限公司发生爆炸。</description>
+<pubDate>Thu, 24 Dec 2026 00:27:29 +0800</pubDate>
+</item>
+<item><title>山西新绛一化工厂发生爆炸 救援正在进行中</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753842.shtml</link><description>
+　　记者从山西省运城市新绛县宣传部了解到，今晚(23日)22时06分许，新绛县德鑫化工有限公司发生爆炸。</description>
+<pubDate>Wed, 23 Dec 2026 23:58:15 +0800</pubDate>
+</item>
+<item><title>李家超为“香港女儿”黎家盈自豪　盼其经历鼓舞青年追梦</title><link>https://www.chinanews.com.cn/dwq/2026/12-23/10753835.shtml</link><description>
+　　中新社香港12月23日电 (记者 邱兆翔)国务院新闻办公室23日在北京举行中外记者见面会，包括黎家盈在内的多位航天员和有关航天领域专家代表围绕“同圆飞天梦、携手叩苍穹”与中外记者见面交流。香港各界人士表示，黎家盈身上展现了坚韧不拔的毅力，正是香港人自强不息的拼搏精神的生动写照。</description>
+<pubDate>Wed, 23 Dec 2026 23:48:17 +0800</pubDate>
+</item>
+<item><title>马上评｜让世界看见“我们的节日”</title><link>https://www.chinanews.com.cn/ll/2026/12-23/10753839.shtml</link><description>
+　　12月22日，上海正式发布“我们的节日·这里是上海”城市级IP，同步启动2027“在上海定制你的新年”文商旅体展融合项目与跨年迎新季。这座城市把沉淀深厚的传统节俗底蕴，同千万量级的对外开放流量相融，化作千家万户触手可及的民生暖意与人间烟火。</description>
+<pubDate>Wed, 23 Dec 2026 23:42:08 +0800</pubDate>
+</item>
+<item><title>接得住、管得细、随访实 让优质医疗资源在基层扎下根</title><link>https://www.chinanews.com.cn/jk/2026/12-23/10753838.shtml</link><description>
+　　光明网讯(记者 丁玉冰)12月23日，国家卫生健康委召开新闻发布会，介绍基层卫生健康综合试验区改革创新经验。这是今年该系列第六场发布会，聚焦河南省郏县、新疆维吾尔自治区新源县的改革创新做法。</description>
+<pubDate>Wed, 23 Dec 2026 23:39:04 +0800</pubDate>
+</item>
+<item><title>一“码”一“单”见证金融高水平开放步伐加快</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml</link><description>
+　　央视网消息：中央经济工作会议提出，推进百年变局下高水平对外开放，稳步推进人民币国际化。外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。</description>
+<pubDate>Wed, 23 Dec 2026 23:32:58 +0800</pubDate>
+</item>
+<item><title>山海为证 遗珍归来——“万里同归——新时代文物追索返还成果展”印象</title><link>https://www.chinanews.com.cn/cul/2026/12-23/10753834.shtml</link><description>
+　　【带你一起看大展】</description>
+<pubDate>Wed, 23 Dec 2026 23:25:01 +0800</pubDate>
+</item>
+<item><title>活力、转型、共赢！“数”看前11个月电子商务稳定创新发展</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml</link><description>
+　　央视网消息：记者从商务部了解到，1—11月，我国电子商务稳定创新发展，线上线下消费融合互促，推动各产业数智化转型升级，助力经济动能向新、结构向优。其中，旅游网上零售额增长24%。</description>
+<pubDate>Wed, 23 Dec 2026 23:20:57 +0800</pubDate>
+</item>
+<item><title>唱了18年才找到曲作者 律师解读李健翻唱《再别康桥》是否合法</title><link>https://www.chinanews.com.cn/cul/2026/12-23/10753830.shtml</link><description>
+　　中新网北京12月23日电(王诗尧)近日，歌手李健在宁波演唱会上翻唱歌曲《再别康桥》，并公开表示，自己早在2008年便曾翻唱这首作品，但多年来一直未能联系上曲作者黄山，希望通过此次演出让对方看到，并主动提出支付相应版权费用。这番关于音乐版权的公开表态引发社会关注。</description>
+<pubDate>Wed, 23 Dec 2026 23:18:57 +0800</pubDate>
+</item>
+<item><title>山西运城新绛县一厂区发生爆炸 救援力量赴现场处置</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753832.shtml</link><description>
+　　记者从山西省运城市相关部门获悉，12月23日22时许，运城市新绛县一厂区发生爆炸，现场伴随较大火势与浓烟，周围多个建筑窗户被震碎，当地消防应急部门调集周边救援力量赶赴现场增援。 #8203;#8203;#8203;</description>
+<pubDate>Wed, 23 Dec 2026 23:17:09 +0800</pubDate>
+</item>
+<item><title>赏花、选橘、喝茶 双节临近花市“热”气腾腾</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753831.shtml</link><description>
+　　元旦假期临近，节日消费品持续走俏。</description>
+<pubDate>Wed, 23 Dec 2026 23:14:37 +0800</pubDate>
+</item>
+<item><title>二点六亿里，藏着超大规模市场潜力（经济时评）</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753829.shtml</link><description>
+　　消费不只是“一买一卖”，提振消费不能简单看供给和需求两侧，要有全链条思维</description>
+<pubDate>Wed, 23 Dec 2026 23:04:26 +0800</pubDate>
+</item>
+<item><title>热雪新疆e起来·冰雪丝路向未来｜从万年岩画到宝石入画 探访团踏雪探寻“中国雪都”的文脉底蕴</title><link>https://www.chinanews.com.cn/cul/2026/12-23/10753828.shtml</link><description>
+　　石榴云/新疆日报记者 甘兴华</description>
+<pubDate>Wed, 23 Dec 2026 23:00:52 +0800</pubDate>
+</item>
+<item><title>认知工作室 | 筑墙设垒阻挡不了中国创新的脚步</title><link>https://www.chinanews.com.cn/ll/2026/12-23/10753827.shtml</link><description>
+　　美东时间12月21日，美国国会审议通过《2026年出口管制现代化法案》，旨在限制中国和其他“受关切国家”获取技术。12月22日，商务部新闻发言人就此答记者问指出，美方滥施单边霸权，严重阻碍科技普惠发展与良性竞争。全球产业与科技合作是大势所趋、不可阻挡。美方对人工智能等科技产业合作疯狂设限立卡，妄图靠打压遏制构筑恶性竞争，阻遏全球人工智能向善普惠发展，谋求短暂的技术垄断优势。美方做法无视发展大势、不得人心。</description>
+<pubDate>Wed, 23 Dec 2026 22:57:56 +0800</pubDate>
+</item>
+<item><title>“义乌”不扫，何以扫天下？</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753826.shtml</link><description>
+　　最近，有一个市场热闹得停不下来。</description>
+<pubDate>Wed, 23 Dec 2026 22:50:07 +0800</pubDate>
+</item>
+<item><title>记者世界·2026丨危险的油门</title><link>https://www.chinanews.com.cn/gj/2026/12-23/10753825.shtml</link><description>
+　　编者按：</description>
+<pubDate>Wed, 23 Dec 2026 22:40:40 +0800</pubDate>
+</item>
+<item><title>2025年香港本地创新活动总开支达540.57亿港元　同比上升5%</title><link>https://www.chinanews.com.cn/dwq/2026/12-23/10753787.shtml</link><description>
+　　中新社香港12月23日电 香港特区政府统计处23日发布《2025年香港创新活动统计》。报告显示，2025年香港的本地创新活动总开支达540.57亿港元，相对本地生产总值的比率为1.62%，较2024年的517.14亿港元增长约5%。</description>
+<pubDate>Wed, 23 Dec 2026 22:23:01 +0800</pubDate>
+</item>
+<item><title>黑龙江省光彩事业促进会第五次会员代表大会在哈尔滨召开</title><link>https://www.chinanews.com.cn/txy/2026/12-23/10753794.shtml</link><description>
+　　中新网哈尔滨12月23日电 (韩雪)黑龙江省光彩事业促进会第五次会员代表大会于23日在哈尔滨召开。中央统战部光彩事业指导中心副主任、中国光彩事业基金会秘书长冯克非，黑龙江省委统战部副部长、省工商联党组书记夏天出席会议。黑龙江省工商联党组成员、副主席何天新代表第四届理事会作工作报告，黑龙江省工商联党组成员、副主席乔惠东主持本次大会。</description>
+<pubDate>Wed, 23 Dec 2026 22:21:47 +0800</pubDate>
+</item>
+<item><title>侨心聚力兴酒旅 宁夏举杯邀世界</title><link>https://www.chinanews.com.cn/hr/2026/12-23/10753795.shtml</link><description>
+　　中新网银川12月23日电 题：侨心聚力兴酒旅 宁夏举杯邀世界</description>
+<pubDate>Wed, 23 Dec 2026 22:21:35 +0800</pubDate>
+</item>
+<item><title>中国发起并举办首次余震预测技术国际大赛</title><link>https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml</link><description>
+　　中新网北京12月23日电 (记者 孙自法)余震预测是地震科学领域长期以来亟待攻克的科学难题，也是各国震后应急决策高度关注的现实问题。</description>
+<pubDate>Wed, 23 Dec 2026 22:20:15 +0800</pubDate>
+</item>
+<item><title>中国高等教育学会设计教育专业委员会2026学术年会举办</title><link>https://www.chinanews.com.cn/edu/2026/12-23/10753799.shtml</link><description>
+　　中新网桂林12月23日电 中国高等教育学会设计教育专业委员会2026学术年会暨委员会会议日前在广西师范大学召开。</description>
+<pubDate>Wed, 23 Dec 2026 22:19:57 +0800</pubDate>
+</item>
+<item><title>包银高铁全线贯通一周年：“草原钢城”与“塞上明珠”牵手成环</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753773.shtml</link><description>
+　　中新网银川12月23日电 题：包银高铁全线贯通一周年：“草原钢城”与“塞上明珠”牵手成环</description>
+<pubDate>Wed, 23 Dec 2026 22:19:35 +0800</pubDate>
+</item>
+<item><title>甘肃自然保护地管理全链条闭环</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753798.shtml</link><description>
+　　中新网兰州12月23日电 (刘薛梅 缪宇翔)新修订的《甘肃省自然保护区条例》《甘肃祁连山国家级自然保护区管理条例》将于2027年1月1日起正式施行，构建起规划编制、设立审批、分区管控、执法监督全链条闭环管理体系，为自然保护地体系建设筑牢法治根基。</description>
+<pubDate>Wed, 23 Dec 2026 22:18:55 +0800</pubDate>
+</item>
+<item><title>沪皖智力联动助力科创和产业创新深度融合</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753782.shtml</link><description>
+　　中新网合肥12月23日电 (刘鸿鹤)来自上海市及安徽省内的党外专家一行30余人，22日走进合肥科创企业生产车间和研发一线，开展“美好安徽智汇行”调研活动。</description>
+<pubDate>Wed, 23 Dec 2026 22:18:47 +0800</pubDate>
+</item>
+<item><title>云南古宁高速公路先行建设段举行通车仪式 丽江城区外环快速闭环</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753781.shtml</link><description>
+　　中新网丽江12月23日电 (朱金磊)由云南省建设投资控股集团有限公司投资建设的云南丽江古城至宁蒗高速公路(下称“古宁高速”)先行建设段23日举行通车仪式。该路段将于24日24时起正式通车，标志着丽江城区外环快速通道顺利闭环成型。</description>
+<pubDate>Wed, 23 Dec 2026 22:18:45 +0800</pubDate>
+</item>
+<item><title>黑龙江省光彩事业图片展开展 定格光彩事业实践成果</title><link>https://www.chinanews.com.cn/txy/2026/12-23/10753800.shtml</link><description>
+　　中新网哈尔滨12月23日电 (韩雪)23日，“光彩映龙江”黑龙江省光彩事业图片展展出，以影像梳理黑龙江光彩事业发展历程，集中呈现黑龙江省光彩事业促进会第四届理事会实践成果。</description>
+<pubDate>Wed, 23 Dec 2026 22:18:43 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
