@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>菲律宾坎拉翁火山喷发风险上升 警戒级别升至3级</title><link>https://www.chinanews.com.cn/gj/2026/12-23/10753475.shtml</link><description>
+　　中新网马尼拉12月23日电 菲律宾火山地震研究所22日晚将该国中部坎拉翁火山警戒级别由2级上调至3级，警告火山岩浆活动加剧，岩浆喷发风险上升，可能对火山周边社区构成生命威胁。</description>
+<pubDate>Wed, 23 Dec 2026 14:51:11 +0800</pubDate>
+</item>
+<item><title>世界气象组织：厄尔尼诺现象预计明年1月达峰</title><link>https://www.chinanews.com.cn/gj/2026/12-23/10753435.shtml</link><description>
+　　中新社北京12月23日电  　 综合消息：世界气象组织22日说，当前厄尔尼诺现象预计将于2027年1月左右达到峰值，随后逐渐减弱，但其对全球气候的影响将持续至2027年。</description>
+<pubDate>Wed, 23 Dec 2026 14:49:03 +0800</pubDate>
+</item>
+<item><title>王沪宁对柬埔寨进行正式友好访问</title><link>https://www.chinanews.com.cn/gn/2026/12-23/10753453.shtml</link><description>
+　　中新社北京12月23日电 应柬埔寨人民党邀请，中共中央政治局常委、全国政协主席王沪宁于12月22日至23日率中共代表团对柬埔寨进行正式友好访问，在金边分别同柬国王西哈莫尼、国会主席昆索达莉、首相洪玛奈会见，同柬人民党主席、参议院主席洪森举行会谈。</description>
+<pubDate>Wed, 23 Dec 2026 14:47:16 +0800</pubDate>
+</item>
+<item><title>国家发展改革委原地区经济司巡视员陈宣庆受贿案一审公开宣判</title><link>https://www.chinanews.com.cn/gn/2026/12-23/10753467.shtml</link><description>
+　　中新网12月23日电 据北京市第三中级人民法院微信公众号消息，2026年12月23日，北京市第三中级人民法院公开宣判国家发展改革委原地区经济司巡视员陈宣庆受贿一案，对被告人陈宣庆以受贿罪判处有期徒刑三年六个月，并处罚金人民币三十万元。对被告人陈宣庆退缴的违法所得依法予以没收，上缴国库。</description>
+<pubDate>Wed, 23 Dec 2026 14:47:06 +0800</pubDate>
+</item>
+<item><title>泽连斯基公布乌克兰驻美英法三国大使拟任人选</title><link>https://www.chinanews.com.cn/gj/2026/12-23/10753473.shtml</link><description>
+　　中新网12月23日电 据路透社报道，乌克兰总统泽连斯基22日表示，在大范围外交人事调整框架下，他拟提名驻挪威大使阿列克西#12539;哈夫里什出任乌克兰驻美大使，此次调整已任命十余名驻外新大使。</description>
+<pubDate>Wed, 23 Dec 2026 14:45:36 +0800</pubDate>
+</item>
+<item><title>大理州剑川县：以体育为媒 促进各民族交往交流交融</title><link>https://www.chinanews.com.cn/txy/2026/12-23/10753469.shtml</link><description>
+　　近年来，大理白族自治州剑川县立足多民族互嵌融居实际，坚持“体育搭台、文化赋能、交融唱戏”，盘活传统民族体育资源，办好群众身边体育活动，推动各民族在赛场上同场竞技、在休闲中涵养身心、在文化上互学互鉴，有形有感有效促进各民族广泛交往、全面交流、深度交融。</description>
+<pubDate>Wed, 23 Dec 2026 14:43:56 +0800</pubDate>
+</item>
+<item><title>同心助盛会 民企显担当 ——长春市工商联领域助力大冬会</title><link>https://www.chinanews.com.cn/txy/2026/12-23/10753446.shtml</link><description>
+　　长春2027第33届世界大学生冬季运动会是展示中国形象、吉林特色、长春风采的重要窗口，也是推动长春民营经济提质增效的重大机遇。长春市工商联内引外联、双向发力，通过倡议民营企业参与赞助支持、开展专项志愿服务、对外宣传推介等方式，推动企业资源优势与大冬会办赛需求精准对接，引导广大民营企业在服务盛会中找准定位、实现共同发展，为赛事筹办注入强劲“民企动能”。</description>
+<pubDate>Wed, 23 Dec 2026 14:42:44 +0800</pubDate>
+</item>
+<item><title>中国安全生产治本攻坚三年行动发现重大事故隐患302万项</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753451.shtml</link><description>
+　　中新社北京12月23日电 (记者 陈溯)中国应急管理部安全协调司司长汪崇鲜23日在北京表示，安全生产治本攻坚三年行动以来，累计排查发现各类重大事故隐患302万项，整改率98.6%。</description>
+<pubDate>Wed, 23 Dec 2026 14:41:54 +0800</pubDate>
+</item>
+<item><title>中国气象局启动重大气象灾害寒潮四级应急响应</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753466.shtml</link><description>
+　　受强冷空气影响，预计12月23日至27日，新疆和中东部大部地区气温将普遍下降，局地降温可达14℃以上。中央气象台12月23日发布寒潮蓝色预警。经综合研判和应急会商，中国气象局于12月23日10时30分进入重大气象灾害(寒潮)四级应急响应状态。</description>
+<pubDate>Wed, 23 Dec 2026 14:40:32 +0800</pubDate>
+</item>
+<item><title>直播：国新办请航天员和有关航天领域专家代表与中外记者见面交流</title><link>https://www.chinanews.com.cn/iframe/2026/12-23/10753465.shtml</link><description></description>
+<pubDate>Wed, 23 Dec 2026 14:40:12 +0800</pubDate>
+</item>
+<item><title>国台办：两岸服务业优势互补理应合作共赢</title><link>https://www.chinanews.com.cn/gn/2026/12-23/10753439.shtml</link><description>
+　　中新社北京12月23日电 (徐雪莹 王朝东)台湾商业总会理事长许舒博近日表示，台湾服务业不必跟着科技业抢攻美国，两岸也是布局重心。国务院台办发言人张晗23日在北京应询指出，两岸服务业优势互补，理应合作共赢。</description>
+<pubDate>Wed, 23 Dec 2026 14:37:06 +0800</pubDate>
+</item>
+<item><title>people mountain people sea（人山人海）入牛津词典 “中式英语”转正就可以随便用吗</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753464.shtml</link><description>
+　　“people mountain people sea”(人山人海)被《牛津英语词典》收录引发热议</description>
+<pubDate>Wed, 23 Dec 2026 14:34:06 +0800</pubDate>
+</item>
+<item><title>中国高能同步辐射光源通过国家验收面向全球开放运行</title><link>https://www.chinanews.com.cn/gn/2026/12-23/10753463.shtml</link><description>
+　　中新网北京12月23日电 (记者 孙自法)中国国家重大科技基础设施——亮度超太阳万亿倍的高能同步辐射光源(HEPS)，12月23日在北京怀柔科学城顺利通过国家验收正式运行，并面向全球科研和产业用户全面开放课题申请。</description>
+<pubDate>Wed, 23 Dec 2026 14:32:40 +0800</pubDate>
+</item>
+<item><title>厄尔尼诺致秘鲁渔业预计萎缩40.5% 创54年来最大跌幅</title><link>https://www.chinanews.com.cn/gj/2026/12-23/10753430.shtml</link><description>
+　　中新网北京12月23日电 利马消息：秘鲁经济和财政部长埃尔默·库巴当地时间22日表示，受厄尔尼诺现象影响，秘鲁今年渔业预计萎缩40.5%，创1972年以来最大跌幅。</description>
+<pubDate>Wed, 23 Dec 2026 14:31:31 +0800</pubDate>
+</item>
+<item><title>上海票根联动平台“随申GO”正式上线 打造城市级智能化消费新基建</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753447.shtml</link><description>
+　　中新网上海12月23日电 (记者 李佳佳)上海文商旅体展融合票根联动官方服务平台“随申GO”22日在2027“在上海定制你的新年”文商旅体展融合启动仪式上正式上线。该平台以票根为流量入口，连接文博、赛事、演艺、大型节展等场景与城市商圈。</description>
+<pubDate>Wed, 23 Dec 2026 14:30:33 +0800</pubDate>
+</item>
+<item><title>兼顾公益保护与企业生存 西安法院探索分期履行新模式</title><link>https://www.chinanews.com.cn/gn/2026/12-23/10753443.shtml</link><description>
+　　中新网西安12月23日电 (记者 张一辰)西安市中级人民法院23日对外披露，在一起涉案惩罚性赔偿金449万余元的消费者权益保护民事公益诉讼执行案中，因企业无力一次性缴清，该院创新适用执行和解、第三人房产担保模式，在守护公共利益的同时兼顾企业经营与职工社保权益。</description>
+<pubDate>Wed, 23 Dec 2026 14:29:43 +0800</pubDate>
+</item>
+<item><title>以军宣布：打死一名哈马斯军事指挥人员</title><link>https://www.chinanews.com.cn/gj/2026/12-23/10753462.shtml</link><description>
+　　中新网12月23日电 据以色列媒体报道，以色列国防军22日宣布，打死巴勒斯坦伊斯兰抵抗运动(哈马斯)军事分支的指挥官穆罕默德·萨拉赫·阿里·艾迪。</description>
+<pubDate>Wed, 23 Dec 2026 14:27:49 +0800</pubDate>
+</item>
+<item><title>新一股冷空气将袭粤 将现大范围5℃以下低温</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753437.shtml</link><description>
+　　中新网广州12月23日电 (记者 王坚)广东大部23日早晨气温较22日明显回升，全省5℃以下低温过程结束，但北方新一股中等偏强冷空气将于24日上半夜影响粤北，后半夜影响广州，全省大部又将出现大范围5℃以下低温，粤北部分市县有0℃以下低温。</description>
+<pubDate>Wed, 23 Dec 2026 14:26:39 +0800</pubDate>
+</item>
+<item><title>大学生做作业花费千余元买AI 专家提醒：应避免盲目跟风消费</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753459.shtml</link><description>
+　　本报讯(记者相旭阳)为完成课程作业，一些大学生开始自费购买AI(人工智能)服务。效率提升的背后，这笔新的学习开支，正成为部分学生的负担。有学生发现，一年来为此的开销已超过千元。对此，专家提醒，大学生应避免盲目跟风消费。</description>
+<pubDate>Wed, 23 Dec 2026 14:22:29 +0800</pubDate>
+</item>
+<item><title>（年终特稿）直面超强厄尔尼诺考验 中国织密防灾网</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753449.shtml</link><description>
+　　中新社北京12月23日电 (记者 陈溯)风雪将至，预警先行。面对今年12月大范围雨雪冰冻天气，中国提前拉响应急警报。</description>
+<pubDate>Wed, 23 Dec 2026 14:21:55 +0800</pubDate>
+</item>
+<item><title>2026年消费品以旧换新政策惠及超3亿人次</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753457.shtml</link><description>
+　　记者从商务部了解到，今年以来，消费品以旧换新政策质效大幅提升，惠及超3亿人次，持续发挥扩消费、促转型、惠民生等多重效能。</description>
+<pubDate>Wed, 23 Dec 2026 14:20:19 +0800</pubDate>
+</item>
+<item><title>民建振华委员会扎根“国之重器” 书写“专业报国”新答卷</title><link>https://www.chinanews.com.cn/gn/2026/12-23/10753428.shtml</link><description>
+　　中新网上海12月23日电(范宇斌 王敏)民建上海振华重工(集团)股份有限公司基层委员会(以下简称“民建振华委员会”)近日荣获第一届民主党派、无党派人士“四新”、“三好”先进集体，成为上海5家获此殊荣的基层组织之一。</description>
+<pubDate>Wed, 23 Dec 2026 14:19:45 +0800</pubDate>
+</item>
+<item><title>老外的冬至餐桌 家常菜品“中国味”</title><link>http://www.chinanews.com.cn/shipin/cns/2026/12-23/news1078735.shtml</link><description>
+　　今年12月，“中餐——中国人关于食物烹饪及享用的知识和实践”列入联合国教科文组织人类非物质文化遗产代表作名录。近日，中新社记者走进三个在华外籍家庭，看他们用家常菜，品出团圆、分享与记忆。来自乌克兰的尤利娅，喜欢饺子背后美好的寓意。美国小伙扎克则学到了中餐的“分享”文化。对于韩国华人卢佳音来说，中餐则意味着一份童年记忆。(范思忆 孙恒业 廖艳 北京报道）</description>
+<pubDate>Wed, 23 Dec 2026 14:18:24 +0800</pubDate>
+</item>
+<item><title>与特朗普通话后 泽连斯基预计乌克兰将获新一批防空弹药</title><link>https://www.chinanews.com.cn/gj/2026/12-23/10753454.shtml</link><description>
+　　中新网12月23日电 据路透社22日报道，乌克兰总统泽连斯基表示，在与美国总统特朗普通话后，乌克兰预计将在近期获得新一批关键防空弹药。</description>
+<pubDate>Wed, 23 Dec 2026 14:15:48 +0800</pubDate>
+</item>
+<item><title>发票数据显示：前11个月全国省际贸易持续向好</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753450.shtml</link><description>
+　　中新网12月23日电 据国家税务总局网站消息，当前，全国统一大市场建设已经进入纵深推进的关键阶段。国家税务总局发票数据显示，前11个月，全国统一大市场建设稳步推进，呈现三方面积极特点。</description>
+<pubDate>Wed, 23 Dec 2026 14:15:48 +0800</pubDate>
+</item>
+<item><title>“商代青铜器三大发现”集中亮相江西</title><link>https://www.chinanews.com.cn/cul/2026/12-23/10753434.shtml</link><description>
+　　中新社南昌12月23日电 (记者 李韵涵)“江河辉映共铸华夏——商代青铜器三大发现与区域文明互动联展”23日在江西省博物馆开幕，本次展览联动中国24家文博机构，集中展出青铜器、玉器、陶器、甲骨等各类文物231件(套)。</description>
+<pubDate>Wed, 23 Dec 2026 14:15:36 +0800</pubDate>
+</item>
+<item><title>看三江口鱼跃成景！华裔青年走进“长江第一城”</title><link>http://www.chinanews.com.cn/hr/shipin/2026/12-23/news1078734.shtml</link><description>
+　　金沙江与岷江相拥处，万里长江开始有了自己的名字。十年禁渔以来，江水一日日还清，沿江的通信塔也悄悄换了身份——挂上智能感知摄像头与监测设备，化作昼夜守望江面的“数字塔”，把禁渔的承诺落进每一寸看得见的水域。</description>
+<pubDate>Wed, 23 Dec 2026 14:10:16 +0800</pubDate>
+</item>
+<item><title>2026年度中国职业教育十大学术热点发布</title><link>https://www.chinanews.com.cn/gn/2026/12-23/10753429.shtml</link><description>
+　　中新网北京12月23日电 由中华职业教育社指导、《教育与职业》杂志社主办的2026年度中国职业教育十大学术热点发布会20日在北京举行。</description>
+<pubDate>Wed, 23 Dec 2026 14:07:26 +0800</pubDate>
+</item>
+<item><title>中老缅泰四国在云南举行联合打击湄公河流域违法犯罪演练</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753444.shtml</link><description>
+　　中新网西双版纳12月23日电 (王临梓)12月22日，“守望—2026”中老缅泰联合打击湄公河流域违法犯罪活动演练在云南省西双版纳傣族自治州澜沧江景哈水域举行，旨在深化四国执法安全合作，提升联合打击跨境违法犯罪的实战能力。</description>
+<pubDate>Wed, 23 Dec 2026 14:06:22 +0800</pubDate>
+</item>
+<item><title>城楼为幕彝绣为裳 云南楚雄上演非遗展演</title><link>https://www.chinanews.com.cn/tp/2026/12-23/10753440.shtml</link><description>
+
+图为模特现场展示传统彝绣服饰礼服。何明杰 摄
+
+图为彝绣日常服饰展演现场。何明杰 摄
+
+图为模特展示融入彝绣元素的通勤装、运动休闲装及校服文创等现代服饰。何明杰 摄  
+
+图为“创意楚雄·锦绣彝年”非遗展演现场。何明杰 摄  
+
+图为当地乡亲登上T台走秀，展现生活风貌。何明杰 摄</description>
+<pubDate>Wed, 23 Dec 2026 14:06:02 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
