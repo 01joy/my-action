@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>2025年香港本地创新活动总开支达540.57亿港元　同比上升5%</title><link>https://www.chinanews.com.cn/dwq/2026/12-23/10753787.shtml</link><description>
+　　中新社香港12月23日电 香港特区政府统计处23日发布《2025年香港创新活动统计》。报告显示，2025年香港的本地创新活动总开支达540.57亿港元，相对本地生产总值的比率为1.62%，较2024年的517.14亿港元增长约5%。</description>
+<pubDate>Wed, 23 Dec 2026 22:23:01 +0800</pubDate>
+</item>
+<item><title>黑龙江省光彩事业促进会第五次会员代表大会在哈尔滨召开</title><link>https://www.chinanews.com.cn/txy/2026/12-23/10753794.shtml</link><description>
+　　中新网哈尔滨12月23日电 (韩雪)黑龙江省光彩事业促进会第五次会员代表大会于23日在哈尔滨召开。中央统战部光彩事业指导中心副主任、中国光彩事业基金会秘书长冯克非，黑龙江省委统战部副部长、省工商联党组书记夏天出席会议。黑龙江省工商联党组成员、副主席何天新代表第四届理事会作工作报告，黑龙江省工商联党组成员、副主席乔惠东主持本次大会。</description>
+<pubDate>Wed, 23 Dec 2026 22:21:47 +0800</pubDate>
+</item>
+<item><title>侨心聚力兴酒旅 宁夏举杯邀世界</title><link>https://www.chinanews.com.cn/hr/2026/12-23/10753795.shtml</link><description>
+　　中新网银川12月23日电 题：侨心聚力兴酒旅 宁夏举杯邀世界</description>
+<pubDate>Wed, 23 Dec 2026 22:21:35 +0800</pubDate>
+</item>
+<item><title>中国发起并举办首次余震预测技术国际大赛</title><link>https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml</link><description>
+　　中新网北京12月23日电 (记者 孙自法)余震预测是地震科学领域长期以来亟待攻克的科学难题，也是各国震后应急决策高度关注的现实问题。</description>
+<pubDate>Wed, 23 Dec 2026 22:20:15 +0800</pubDate>
+</item>
+<item><title>中国高等教育学会设计教育专业委员会2026学术年会举办</title><link>https://www.chinanews.com.cn/edu/2026/12-23/10753799.shtml</link><description>
+　　中新网桂林12月23日电 中国高等教育学会设计教育专业委员会2026学术年会暨委员会会议日前在广西师范大学召开。</description>
+<pubDate>Wed, 23 Dec 2026 22:19:57 +0800</pubDate>
+</item>
+<item><title>包银高铁全线贯通一周年：“草原钢城”与“塞上明珠”牵手成环</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753773.shtml</link><description>
+　　中新网银川12月23日电 题：包银高铁全线贯通一周年：“草原钢城”与“塞上明珠”牵手成环</description>
+<pubDate>Wed, 23 Dec 2026 22:19:35 +0800</pubDate>
+</item>
+<item><title>甘肃自然保护地管理全链条闭环</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753798.shtml</link><description>
+　　中新网兰州12月23日电 (刘薛梅 缪宇翔)新修订的《甘肃省自然保护区条例》《甘肃祁连山国家级自然保护区管理条例》将于2027年1月1日起正式施行，构建起规划编制、设立审批、分区管控、执法监督全链条闭环管理体系，为自然保护地体系建设筑牢法治根基。</description>
+<pubDate>Wed, 23 Dec 2026 22:18:55 +0800</pubDate>
+</item>
+<item><title>沪皖智力联动助力科创和产业创新深度融合</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753782.shtml</link><description>
+　　中新网合肥12月23日电 (刘鸿鹤)来自上海市及安徽省内的党外专家一行30余人，22日走进合肥科创企业生产车间和研发一线，开展“美好安徽智汇行”调研活动。</description>
+<pubDate>Wed, 23 Dec 2026 22:18:47 +0800</pubDate>
+</item>
+<item><title>云南古宁高速公路先行建设段举行通车仪式 丽江城区外环快速闭环</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753781.shtml</link><description>
+　　中新网丽江12月23日电 (朱金磊)由云南省建设投资控股集团有限公司投资建设的云南丽江古城至宁蒗高速公路(下称“古宁高速”)先行建设段23日举行通车仪式。该路段将于24日24时起正式通车，标志着丽江城区外环快速通道顺利闭环成型。</description>
+<pubDate>Wed, 23 Dec 2026 22:18:45 +0800</pubDate>
+</item>
+<item><title>黑龙江省光彩事业图片展开展 定格光彩事业实践成果</title><link>https://www.chinanews.com.cn/txy/2026/12-23/10753800.shtml</link><description>
+　　中新网哈尔滨12月23日电 (韩雪)23日，“光彩映龙江”黑龙江省光彩事业图片展展出，以影像梳理黑龙江光彩事业发展历程，集中呈现黑龙江省光彩事业促进会第四届理事会实践成果。</description>
+<pubDate>Wed, 23 Dec 2026 22:18:43 +0800</pubDate>
+</item>
+<item><title>海南以旅琼作家为纽带汇聚全国文学力量</title><link>https://www.chinanews.com.cn/cul/2026/12-23/10753772.shtml</link><description>
+　　中新网海口12月23日电 (记者 张茜翼)当北方进入候鸟南迁季，海南迎来的不只有越冬候鸟，还有一支“以笔为翼”的作家队伍。海南正以旅琼作家为纽带，把全国文学资源引入自贸港，也让海南故事走向更远处。</description>
+<pubDate>Wed, 23 Dec 2026 22:18:07 +0800</pubDate>
+</item>
+<item><title>清远长隆金毛羚牛种群实现“五代同堂” 幼崽23日亮相</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753778.shtml</link><description>
+　　中新网清远12月23日电(王华 邓泳怡)广东清远长隆森林王国(简称：清远长隆)内新生的金毛羚牛幼崽23日与游客见面。据悉，清远长隆2026年内新生25头金毛羚牛，目前清远长隆金毛羚牛种群总数已超120头，实现“五代同堂”。</description>
+<pubDate>Wed, 23 Dec 2026 22:17:41 +0800</pubDate>
+</item>
+<item><title>崖州湾国家实验室广州粮油作物创新平台揭牌</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753780.shtml</link><description>
+　　中新网广州12月23日电 (记者 许青青)崖州湾国家实验室、岭南现代农业科学与技术广东省实验室(以下简称“岭南实验室”)、华南农业大学三方23日在华南农业大学签署“崖州湾国家实验室广州粮油作物创新平台”共建协议，并共同为平台揭牌。</description>
+<pubDate>Wed, 23 Dec 2026 22:17:37 +0800</pubDate>
+</item>
+<item><title>浙江巾帼共富工坊牵手200个相对薄弱村 将订单送到家门口</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753767.shtml</link><description>
+　　中新网金华12月23日电(张煜欢)石斛的清香混着麦香，养生饺饼筒在煎锅里嗞嗞作响。23日，浙江省“妈妈的味道”共富市集在浙江金华磐安开集，特色小吃、药膳美食和手作好物引得市民驻足。当天，浙江全省党建引领“巾帼共富工坊”建设现场推进活动在磐安举行，浙江全省巾帼共富工坊服务中心牵手相对薄弱村计划正式启动。</description>
+<pubDate>Wed, 23 Dec 2026 22:17:09 +0800</pubDate>
+</item>
+<item><title>贵州罗甸诚邀游客赴北纬25度暖冬之约</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753769.shtml</link><description>
+　　中新网贵阳12月23日电 (记者 刘美伶)“这个冬天，跟着阳光去罗甸，跟着赛事趣旅行”罗甸暖冬系列活动推介会23日在贵州省贵阳市举行。</description>
+<pubDate>Wed, 23 Dec 2026 22:16:55 +0800</pubDate>
+</item>
+<item><title>甘肃以林草织锦绣</title><link>https://www.chinanews.com.cn/gn/2026/12-23/10753770.shtml</link><description>
+　　中新网兰州12月23日电 (刘薛梅 缪宇翔)甘肃是打好“三北”工程攻坚战和科学推进国土绿化的主战场，“十四五”期间，全省累计完成林草沙综合治理6930万亩，连续5年稳居全国前列。</description>
+<pubDate>Wed, 23 Dec 2026 22:16:49 +0800</pubDate>
+</item>
+<item><title>武汉以百余项文旅活动诚邀四海宾朋来汉跨年</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753804.shtml</link><description>
+　　中新网武汉12月23日电 (王梦媛)2027年元旦期间，武汉将以“山海寻梦江城追光——2027相约武汉迎新年”为主题，推出五大系列、百余项文旅活动，以盛大仪式感邀约八方游客赴江城跨年迎新。</description>
+<pubDate>Wed, 23 Dec 2026 22:16:47 +0800</pubDate>
+</item>
+<item><title>为社区科学加能 全国首家科学加能站亮相北京</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753766.shtml</link><description>
+　　中新网北京12月23日电 (记者 孙自法)中国科技馆12月23日发布消息说，作为该馆拓展科普服务场景、推动优质科普资源向基层延伸的一次创新实践，全国首家科学加能站——太阳宫科学加能站当天在北京正式亮相。</description>
+<pubDate>Wed, 23 Dec 2026 22:16:25 +0800</pubDate>
+</item>
+<item><title>2025年欧盟进口玩具近八成来自中国</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753783.shtml</link><description>
+　　中新网布鲁塞尔12月23日电 (记者 德永健)在圣诞节到来之际，欧盟23日公布的统计数据显示，2025年欧盟玩具进口总额76亿欧元，近八成进口玩具来自中国。</description>
+<pubDate>Wed, 23 Dec 2026 22:16:19 +0800</pubDate>
+</item>
+<item><title>瑞梅铁路（广东段）完成全部架梁任务</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753768.shtml</link><description>
+　　中新网梅州12月23日电 (郭军 彭国曦 许艾湖)12月23日，随着最后一孔T梁精准落位，瑞梅铁路(广东段)486孔T梁架设任务全部完成，项目建设取得阶段性成果。此次架梁任务的收官，彻底打通了施工关键节点，为后续轨道铺设、附属工程施工及全线按期通车目标落地筑牢了坚实基础。</description>
+<pubDate>Wed, 23 Dec 2026 22:16:19 +0800</pubDate>
+</item>
+<item><title>“苏州桃花坞木版年画四百年”展在何香凝美术馆开幕</title><link>https://www.chinanews.com.cn/cul/2026/12-23/10753806.shtml</link><description>
+　　中新网深圳12月23日电 (记者 索有为)“雕琢风华——苏州桃花坞木版年画四百年”23日在何香凝美术馆开幕，展览梳理了桃花坞木版年画四百年来的发展脉络，旨在以年画为媒，令来自五湖四海的观众一同体会画中的姑苏风华，在一版一色间感受江南风物与人间烟火。</description>
+<pubDate>Wed, 23 Dec 2026 22:15:39 +0800</pubDate>
+</item>
+<item><title>《民事财产保全若干问题解答》在福建发布</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753797.shtml</link><description>
+　　中新网福州12月23日电 (郑江洛)23日，福建省高级人民法院正式发布《民事财产保全若干问题解答》(以下简称《解答》)，旨在审慎规范做好民事财产保全工作，最大限度平衡债权实现与市场主体保护，营造良好的法治化营商环境。今年以来，全省法院对6359家企业财产采取“活封活扣”措施，涉及执行案件8137件、执行标的72.44亿元。</description>
+<pubDate>Wed, 23 Dec 2026 22:15:35 +0800</pubDate>
+</item>
+<item><title>西藏林芝尼洋公园建成开放 荒滩变身滨水新客厅</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753764.shtml</link><description>
+　　中新网拉萨12月23日电 (贡嘎来松)22日，由中国电建成都院勘察设计的尼洋河林芝市中心城区段综合治理工程——尼洋公园正式建成开放，成为当地市民、游客亲近尼洋河的城市新地标。</description>
+<pubDate>Wed, 23 Dec 2026 22:15:11 +0800</pubDate>
+</item>
+<item><title>甘肃青年学子丹青之约 一幅书画一段史</title><link>https://www.chinanews.com.cn/cul/2026/12-23/10753803.shtml</link><description>
+　　中新网兰州12月23日电 (戴文昌)在甘肃财贸职业学院陇台书画常设交流阵地，80余幅台胞书画作品集中展出。一幅幅书画作品或勾勒烽火岁月，或抒写家国情怀，让两岸同胞共同的历史记忆在笔墨间徐徐展开。</description>
+<pubDate>Wed, 23 Dec 2026 22:14:33 +0800</pubDate>
+</item>
+<item><title>三亚加速布局黄金产业链 打造国际化高端化珠宝产业高地</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753807.shtml</link><description>
+　　中新网三亚12月23日电 (张月和)三亚市黄金产业发展研讨会23日举行。其间，三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝(海南)有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。</description>
+<pubDate>Wed, 23 Dec 2026 22:14:21 +0800</pubDate>
+</item>
+<item><title>广西柳州家事少年审判改革十周年 多元联动化解家庭纠纷</title><link>https://www.chinanews.com.cn/sh/2026/12-23/10753796.shtml</link><description>
+　　中新网柳州12月23日电 (陈梅)“十年来，柳州市探索专业化审判、社会化协同、本土化赋能的家事少年司法保护路径，打造可复制、可推广的家事审判工作模式。”12月23日，广西柳州市中级人民法院副院长李国龙在柳州市家事少年审判改革十周年座谈会上表示。</description>
+<pubDate>Wed, 23 Dec 2026 22:13:49 +0800</pubDate>
+</item>
+<item><title>跨界对话：水生态故事怎样讲给大众听？</title><link>https://www.chinanews.com.cn/gn/2026/12-23/10753760.shtml</link><description>
+　　中新网绍兴12月23日电(项菁)同样一条河，科研人员看到的是一串水质指标，老百姓记住的却是童年戏水的那条河。水生态文明怎样从实验室走向大众，从治理成效变成人人记得住的故事？</description>
+<pubDate>Wed, 23 Dec 2026 22:13:09 +0800</pubDate>
+</item>
+<item><title>“望长安——纪念赵望云诞辰120周年艺术研究展”在西安开展</title><link>https://www.chinanews.com.cn/cul/2026/12-23/10753809.shtml</link><description>
+　　中新网西安12月23日电 (记者 李一璠)12月23日，由中国美术家协会、中共陕西省委宣传部指导，陕西省文学艺术界联合会主办的“望长安——纪念赵望云诞辰120周年艺术研究展”开幕式暨《赵望云全集》首发仪式在位于陕西西安的长安画派艺术中心举行。展览将持续至2027年1月22日。</description>
+<pubDate>Wed, 23 Dec 2026 22:13:05 +0800</pubDate>
+</item>
+<item><title>全球首台多场景通用型岩石隧道掘进机下线</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753738.shtml</link><description>
+　　中新社长沙12月23日电 (向一鹏 胡清)全球首台具备整机自由回退、小半径转弯能力的多场景通用型岩石隧道掘进机23日在湖南长沙下线。该装备专门针对煤矿井下岩石巷道研制，破解传统掘进装备“进得去、退不出、转场难”的行业难题，为煤矿岩巷安全高效施工提供新方案。</description>
+<pubDate>Wed, 23 Dec 2026 22:12:53 +0800</pubDate>
+</item>
+<item><title>深圳盐田港年吞吐量首破1700万标箱</title><link>https://www.chinanews.com.cn/cj/2026/12-23/10753763.shtml</link><description>
+　　中新网广州12月23日电(记者 蔡敏婕)盐田国际集装箱码头23日发布消息称，深圳盐田港区今年集装箱吞吐量突破1700万标箱，成为深圳首个达到该箱量的单体码头。</description>
+<pubDate>Wed, 23 Dec 2026 22:12:49 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
