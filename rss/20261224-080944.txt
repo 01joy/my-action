@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>有不法分子诱导群众下载非法养老App 人社部提醒</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754127.shtml</link><description>
+　　中新网12月24日电 据人社部微信公众号消息，人力资源社会保障部养老保险司社保中心24日发布公告称，近日接到群众举报，有不法分子冒充该部工作人员，以发放高额养老金的名义，通过诱导群众下载“福万家”“颐享养老”“银龄康养”等所谓养老App并缴纳激活费、手续费、保证金、解冻费等方式骗取钱财。</description>
+<pubDate>Thu, 24 Dec 2026 16:06:54 +0800</pubDate>
+</item>
+<item><title>商务部：明年将进一步优化消费品以旧换新政策实施机制</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10754136.shtml</link><description>
+　　在商务部今天举行的例行新闻发布会上，新闻发言人介绍，2027年商务部将把实施扩大内需战略和就业优先战略摆在突出位置，强化精准分类施策，推动消费扩容提质，进一步巩固消费对经济发展的主引擎作用。</description>
+<pubDate>Thu, 24 Dec 2026 16:03:20 +0800</pubDate>
+</item>
+<item><title>我国将开展数据赋能服务业扩能提质行动</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10754135.shtml</link><description>
+　　央视网消息(新闻联播)：记者12月23日从国家发展改革委了解到，我国将开展数据赋能服务业扩能提质行动。在生产性服务业方面，强化科技服务数智化能力，布局建设一批数据领域概念验证和中试平台；加快智能立体仓库、智能装卸设备、无人配送车等推广应用；推动绿色循环回收数字化，鼓励提供智能回收箱、预约上门回收等服务。在生活性服务业方面，我国还将构建数智便民服务圈；鼓励具备条件的地方探索建设智慧养老院；打造智能辅助诊疗系统，推广智能健康助手应用，创新居家诊疗、个性化药械研制等服务模式。</description>
+<pubDate>Thu, 24 Dec 2026 16:02:48 +0800</pubDate>
+</item>
+<item><title>从成都到巴黎 一家中国电竞俱乐部何以聚集各国青年？</title><link>https://www.chinanews.com.cn/ty/2026/12-24/10754101.shtml</link><description>
+　　中新网成都12月24日电 题：从成都到巴黎 一家中国电竞俱乐部何以聚集各国青年？</description>
+<pubDate>Thu, 24 Dec 2026 16:02:32 +0800</pubDate>
+</item>
+<item><title>货运量超500万吨 平陆运河交出通航百日答卷</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10754134.shtml</link><description>
+　　今年9月，西部陆海新通道骨干工程——平陆运河建成通航，为广西进一步向海图强、开放发展注入了新动能。今天(24日)是平陆运河通航的第100天，这条通江达海的运河，给广西和西南地区带来了哪些改变？</description>
+<pubDate>Thu, 24 Dec 2026 16:01:20 +0800</pubDate>
+</item>
+<item><title>“小白杨”扎根甘肃的五年</title><link>https://www.chinanews.com.cn/txy/2026/12-24/10754092.shtml</link><description>
+　　中新网兰州12月24日电 (记者 王牧雨)一张筛查表、一把软尺，再加上一句“弯腰、低头、双手自然下垂”……在甘肃省白银市靖远县的一所中学里，医护人员顺着每个同学的脊柱一节一节摸下去，逐一为学生检查脊柱发育情况。这样的场景，民进甘肃省委会“小白杨行动”团队的医护人员已在甘肃各地的校园里经历了5年。</description>
+<pubDate>Thu, 24 Dec 2026 16:00:50 +0800</pubDate>
+</item>
+<item><title>接待游客年均增25% 银川提速建设国际旅游目的地</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10754099.shtml</link><description>
+　　中新网银川12月24日电 (记者 李佩珊)12月24日，宁夏银川市第十七届人民代表大会第一次会议开幕，银川市人民政府代市长马秀兰作政府工作报告，晒出全市文旅发展成绩单：过去五年，当地接待游客人次、旅游花费年均分别增长25%、34%；2026年接待游客预计首次突破6000万人次，西夏陵列入《世界遗产名录》并成功创建国家5A级景区，文旅市场活力持续释放。</description>
+<pubDate>Thu, 24 Dec 2026 15:59:44 +0800</pubDate>
+</item>
+<item><title>今年前11月中国粮食价格波幅远小于国际水平</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10754086.shtml</link><description>
+　　中新社北京12月24日电 (记者 陈溯)记者24日从中国国家粮食和物资储备局获悉，今年前11月中国粮食价格波幅远小于同期国际市场价格波幅。</description>
+<pubDate>Thu, 24 Dec 2026 15:58:46 +0800</pubDate>
+</item>
+<item><title>到2030年，基本建成国家多式联运基础设施体系：攻坚多式联运 推动物流降本</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10754133.shtml</link><description>
+　　到2030年，基本建成国家多式联运基础设施体系</description>
+<pubDate>Thu, 24 Dec 2026 15:58:12 +0800</pubDate>
+</item>
+<item><title>我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务，任务标识向社会公开征集</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754132.shtml</link><description>
+　　新华社快讯：我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务，任务标识向社会公开征集。</description>
+<pubDate>Thu, 24 Dec 2026 15:57:52 +0800</pubDate>
+</item>
+<item><title>商务部：中国不是欧洲面临问题的制造者，而是解决问题的同路人</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10754116.shtml</link><description>
+　　中新网12月24日电 商务部24日举行例行新闻发布会。会上，有记者提问：我们关注到，近日，商务部召开了欧盟企业圆桌会，听取在华商会和企业的意见及诉求，请问发言人能否介绍详细情况？</description>
+<pubDate>Thu, 24 Dec 2026 15:53:25 +0800</pubDate>
+</item>
+<item><title>警惕！所谓“经济寒冬论”是流感病毒</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10754130.shtml</link><description>
+　　回望2026年，中国经济稳健前行，动能向新、结构向优态势更趋明显，在变乱交织的世界中，可谓“风景这边独好”。这样的成绩来之不易。</description>
+<pubDate>Thu, 24 Dec 2026 15:50:05 +0800</pubDate>
+</item>
+<item><title>前十月城镇新增就业超千万 “产业树”长出更多“就业果”</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10754125.shtml</link><description>
+　　今年以来，针对经济发展中遇到的难题和老百姓关心的民生问题，国家陆续出台了一系列政策措施。一项项政策落地见效，为经济发展增添了新的活力。从今天起，总台新闻频道推出系列报道《政策落地看变化》。年终岁尾，一起跟随记者走进企业、社区和乡村，看看这一年来，在各项政策的支持下，企业抓住了哪些新的发展机遇，老百姓的工作和生活又有了哪些实实在在的变化。</description>
+<pubDate>Thu, 24 Dec 2026 15:47:21 +0800</pubDate>
+</item>
+<item><title>全国绿色食品销售中心开馆 六省区市绿色食品亮相北京</title><link>https://www.chinanews.com.cn/tp/2026/12-24/10754102.shtml</link><description>
+
+图为市民品尝柚子。中新社记者 王紫儒 摄
+
+12月24日，全国绿色食品销售中心落成开馆仪式暨首届全国绿色食品产销推介会在北京中国国际科技会展中心举行。中新社记者 王紫儒 摄
+
+12月24日，全国绿色食品销售中心落成开馆仪式暨首届全国绿色食品产销推介会在北京中国国际科技会展中心举行。中新社记者 王紫儒 摄
+
+图为市民选购黑龙江山药。中新社记者 王紫儒 摄
+
+图为市民品尝由新疆面粉制作的面食。中新社记者 王紫儒 摄
+
+12月24日，全国绿色食品销售中心落成开馆仪式暨首届全国绿色食品产销推介会在北京中国国际科技会展中心举行。中新社记者 王紫儒 摄
+
+图为市民选购杂粮煎饼。中新社记者 王紫儒 摄
+
+图为市民查看杂粮煎饼配料表。中新社记者 王紫儒 摄
+
+图为市民选购沙棘汁。中新社记者 王紫儒 摄</description>
+<pubDate>Thu, 24 Dec 2026 15:45:53 +0800</pubDate>
+</item>
+<item><title>中国外交部：中俄关系坚持不结盟、不对抗、不针对第三方</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754123.shtml</link><description>　　中新网北京12月24日电  (记者  张素)中国外交部发言人郭嘉昆24日主持例行记者会。</description>
+<pubDate>Thu, 24 Dec 2026 15:45:01 +0800</pubDate>
+</item>
+<item><title>请记住，“平安夜”是这么来的！</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754121.shtml</link><description>
+76年前的今天</description>
+<pubDate>Thu, 24 Dec 2026 15:41:27 +0800</pubDate>
+</item>
+<item><title>报道称在伊朗无人机中发现的芯片与中国有关 中方：反对没有根据的恶意关联</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754120.shtml</link><description>
+　　中新网北京12月24日电  (记者  张素)中国外交部发言人郭嘉昆24日主持例行记者会。会上，有记者就美国媒体报道在伊朗无人机中发现的芯片据称是通过中国和东南亚的中间商供应一事提问。</description>
+<pubDate>Thu, 24 Dec 2026 15:40:22 +0800</pubDate>
+</item>
+<item><title>老外会点中国功夫很合理吧？老外在河南学多种武艺</title><link>http://www.chinanews.com.cn/sh/shipin/cns-d/2026/12-24/news1078853.shtml</link><description>
+　　天地之中再起“武林风”。近日，第十四届中国郑州国际少林武术大赛在河南郑州举行，来自24个国家和地区的两千多名武术健儿相聚郑州，以武为桥，开展一场文明互鉴的对话。法国参赛选手马里奥·法雷表示，两年前他在郑州跟随两位师父开始学习功夫太极，当他练太极的时候，会觉得自己变年轻了，身体也特别舒服，“我正在学不同的太极项目，有大刀、太极剑、太极扇。”(记者 赵梦阳 张楠 制作 周昂煜)</description>
+<pubDate>Thu, 24 Dec 2026 15:40:00 +0800</pubDate>
+</item>
+<item><title>十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754118.shtml</link><description>
+　　全国人大常委会法制工作委员会今天举行记者会，会上介绍，十四届全国人大常委会第七十七次委员长会议决定，十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行。</description>
+<pubDate>Thu, 24 Dec 2026 15:39:28 +0800</pubDate>
+</item>
+<item><title>2026年版医保药品目录总数达到3331种</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754117.shtml</link><description>
+　　今天，国务院新闻办举行国务院政策例行吹风会，介绍2026年版国家医保药品目录有关情况。基本医疗和工伤保险药品目录新增107种药品，其中51个是一类创新药。新版医保药品目录总数达到3331种。</description>
+<pubDate>Thu, 24 Dec 2026 15:38:34 +0800</pubDate>
+</item>
+<item><title>中国同周边国家互联互通合作接连取得重要进展 外交部回应</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754115.shtml</link><description>　　中新网北京12月24日电(记者 张素 李晓喻)中国外交部发言人郭嘉昆24日主持例行记者会。有记者提问：近年来，中国同老挝、越南等周边国家的互联互通合作接连取得重要进展，为各领域务实合作提供了新的支撑。未来中方是否将继续加大对相关领域的投入？</description>
+<pubDate>Thu, 24 Dec 2026 15:37:36 +0800</pubDate>
+</item>
+<item><title>今年1—11月 协议期内谈判药报销达2.5亿人次</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754114.shtml</link><description>
+　　新药好药纳入目录后，只有患者用得上、报得了，才能说明目录真正落地。在今天国务院新闻办举行的国务院政策例行吹风会上，国家医保局介绍，各地将医保目录药品配备情况纳入定点医疗机构协议管理。今年1—11月，协议期内共有460种谈判药品，医保基金支付金额达1321亿元，同比增长21%。</description>
+<pubDate>Thu, 24 Dec 2026 15:37:16 +0800</pubDate>
+</item>
+<item><title>台湾陈老师出书传结艺 山东女孩慈城展上含泪道谢 牵挂多年盼重逢</title><link>http://www.chinanews.com.cn/sh/shipin/cns-d/2026/12-24/news1078852.shtml</link><description>
+　　一根线绳在指尖缠绕翻转，几十秒就能打出一个“双钱结”，与山西出土的春秋晚期小方壶上的纹饰一模一样。中国古代绳结原本并无固定统称，45年前，陈夏生与台湾《汉声》杂志社编辑共同推敲选定“中国结”名称，让这门流传数千年的传统手艺有了鲜明标识。</description>
+<pubDate>Thu, 24 Dec 2026 15:36:32 +0800</pubDate>
+</item>
+<item><title>是否希望美国总统特朗普否决AI芯片法案？中国外交部回应</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754113.shtml</link><description>　　中新网北京12月24日电  (记者  张素)中国外交部发言人郭嘉昆24日主持例行记者会。会上，有记者就中方是否希望美国总统特朗普否决针对先进人工智能(AI)芯片及设备的新出口管制法案一事进行提问。</description>
+<pubDate>Thu, 24 Dec 2026 15:36:30 +0800</pubDate>
+</item>
+<item><title>招标投标法修订草案将二审 拟防范拖欠企业账款</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754111.shtml</link><description>　　中新网北京12月24日电(记者 谢雁冰 周昕)招标投标法修订草案二次审议稿将提请十四届全国人大常委会第二十六次会议审议。全国人大常委会法工委发言人施春风24日在记者会上表示，草案二审稿拟防范拖欠企业账款。增加规定招标文件应当包括账期支付方面的相关内容。</description>
+<pubDate>Thu, 24 Dec 2026 15:33:00 +0800</pubDate>
+</item>
+<item><title>甘肃敦煌雪落大漠景如画</title><link>http://www.chinanews.com.cn/sh/shipin/cns-d/2026/12-24/news1078851.shtml</link><description>
+　　12月23日，一场瑞雪悄然漫过甘肃敦煌戈壁，落在鸣沙山的连绵沙脊上，也落在月牙泉的静水边。戈壁少雪，一场雪就让这片大漠换了一副面容。千年沙山雪月，成了敦煌冬天最动人的一笔，吸引游客骑骆驼观赏大漠雪景。</description>
+<pubDate>Thu, 24 Dec 2026 15:32:44 +0800</pubDate>
+</item>
+<item><title>2026台湾青年京津冀冰雪季活动在北京开幕</title><link>https://www.chinanews.com.cn/ty/2026/12-24/10754096.shtml</link><description>
+　　中新网北京12月24日电 (金志成)以“双奥之城 青春之约”为主题的2026台湾青年京津冀冰雪季活动12月23日在北京世园公园中国馆开幕，两岸青年代表及有关人士约500人参加。</description>
+<pubDate>Thu, 24 Dec 2026 15:30:54 +0800</pubDate>
+</item>
+<item><title>国家医保局：2027年1月1日后回输CAR-T即可报销</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754109.shtml</link><description>
+　　新版医保目录纳入一款原价129万元的细胞治疗类药品CAR-T，符合条件的患者自付费用有望降至10万元以内。不少患者关心，如果现在已经完成单采，或是在2026年底前完成单采，能否享受医保报销？在今天国务院新闻办举行的国务院政策例行吹风会上，国家医保局回应：只要药品回输发生在2027年1月1日目录正式实施之后，就可以按规定报销。</description>
+<pubDate>Thu, 24 Dec 2026 15:30:50 +0800</pubDate>
+</item>
+<item><title>持刀侵闯中国驻日使馆凶犯被判18个月监禁 中方对判决强烈不满</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754108.shtml</link><description>
+　　中新网北京12月24日电  (记者  张素)中国外交部发言人郭嘉昆24日主持例行记者会。</description>
+<pubDate>Thu, 24 Dec 2026 15:30:42 +0800</pubDate>
+</item>
+<item><title>外交部：欢迎南非重返二十国集团合作并继续发挥建设性作用</title><link>https://www.chinanews.com.cn/gn/2026/12-24/10754107.shtml</link><description>　　中新网北京12月24日电(记者 张素 李晓喻)中国外交部发言人郭嘉昆24日主持例行记者会。有记者提问：英国外交部确认，随着英国接任2027年二十国集团(G20)轮值主席国，南非将全面恢复参与G20事务。中方对此有何评论？</description>
+<pubDate>Thu, 24 Dec 2026 15:30:00 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
