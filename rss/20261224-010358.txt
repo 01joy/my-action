@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>1.2亿日元当街被抢走！日本连发街头“大劫案”</title><link>https://www.chinanews.com.cn/gj/2026/12-24/10753885.shtml</link><description>
+　　1.2亿日元当街被抢走！相隔不到两天，距离不过约500米，日本连发街头“大劫案”｜国际早察</description>
+<pubDate>Thu, 24 Dec 2026 08:34:36 +0800</pubDate>
+</item>
+<item><title>善待求职者也是长期投资</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753884.shtml</link><description>
+　　一位求职者感受到被尊重，随手一条短视频、几句感受，就能发酵成热点。人才选择一家企业、扎根一座城市，往往不是被一句口号打动。打动他们的，永远是触手可及的细节暖意。</description>
+<pubDate>Thu, 24 Dec 2026 08:29:29 +0800</pubDate>
+</item>
+<item><title>补贴退潮后，词元生意怎么做</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10753883.shtml</link><description>
+　　今年上半年，几家电信运营商推出Token(词元)套餐；“双11”期间Token上线购物平台，并在直播间以超低价格热销。人们乐见AI消费潮起，但疑问也随之而来：卖Token是门好生意吗？补贴退潮后，消费者还会持续买单吗？</description>
+<pubDate>Thu, 24 Dec 2026 08:27:39 +0800</pubDate>
+</item>
+<item><title>儿童贪玩误吞磁力珠 不料“吸”进消化道 医生提醒</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753880.shtml</link><description>
+　　近日，徐州市儿童医院消化内科和普外科接连收治多名误食磁力珠的小患者。其中一名十岁男孩误吞一串磁力珠，经跨院转诊，由胃镜成功取出二十七枚；另一名四岁幼童则因多颗磁力珠在肠腔内相互吸附成团，造成大段肠梗阻和多处肠穿孔，不得不手术治疗。</description>
+<pubDate>Thu, 24 Dec 2026 08:24:47 +0800</pubDate>
+</item>
+<item><title>山西新绛化工厂有二次爆炸风险 当地已转移千人 救援进行中</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753879.shtml</link><description>
+　　12月23日22时10分左右，山西省运城市新绛县德鑫化工有限公司发生爆炸。</description>
+<pubDate>Thu, 24 Dec 2026 08:22:07 +0800</pubDate>
+</item>
+<item><title>寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753878.shtml</link><description>
+　　中国天气网讯 今天(12月24日)至27日，寒潮将继续影响我国，中东部大部气温将普遍下降6至8℃，局地降温可达14℃以上。明天至27日，南北方多地气温将会刷新今年下半年来新低，最低气温0℃线将再次南压至贵州南部、华南北部一带。由于暖湿气流较弱，这次寒潮将以大风降温为主，雨雪较弱，北方降雪分散，南方降雨范围广但强度弱。</description>
+<pubDate>Thu, 24 Dec 2026 08:19:41 +0800</pubDate>
+</item>
+<item><title>美国第三季度经济增速终值保持在4.3%</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10753872.shtml</link><description>
+　　中新社华盛顿12月23日电 (记者 沙晗汀)美国商务部当地时间23日公布的最终修正数据显示，今年第三季度美国实际国内生产总值(GDP)环比按年率计算增长4.3%，与此前公布的修正数据持平。</description>
+<pubDate>Thu, 24 Dec 2026 08:17:51 +0800</pubDate>
+</item>
+<item><title>年终回望 超六成受访青年建议对无法改变的人和事“翻篇”</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753876.shtml</link><description>
+　　年终回望 超六成受访青年建议对无法改变的人和事“翻篇”</description>
+<pubDate>Thu, 24 Dec 2026 08:16:19 +0800</pubDate>
+</item>
+<item><title>寒潮将影响我国中东部地区 我国东部和南部海区有大风</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753871.shtml</link><description>
+　　中新网12月24日电 据中央气象台网站消息，预计24日至26日，寒潮继续影响我国大部地区，中东部大部地区有明显降温，山东半岛北部局地有较强降雪，关注降温、大风和雨雪对能源供应、人体健康、农林牧业生产等的影响。南部和东部海域作业平台、航行船舶等需防范大风影响。</description>
+<pubDate>Thu, 24 Dec 2026 08:12:46 +0800</pubDate>
+</item>
+<item><title>自媒体原创遭恶意投诉后被封号 法院判定平台应担责</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753873.shtml</link><description>
+　　当前，越来越多创作者在自媒体平台经营个人账号，通过产出原创内容，引流变现。为保护原创，各大平台普遍建立了“通知—删除”机制，即接到合格投诉通知后，下架涉嫌侵权的内容。随后，平台还会对违规账号予以相应处罚。这样保护原创的机制，在一些人手中成了打压原创作者的利器，他们伪造“原创证明”，发起恶意投诉，平台采信后，原创作者被封号。</description>
+<pubDate>Thu, 24 Dec 2026 08:09:26 +0800</pubDate>
+</item>
+<item><title>今年育儿补贴已发放超过2900万人 明年1月4日开启新一年度申请</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753869.shtml</link><description>
+　　记者今天从国家卫生健康委了解到，截至目前，全国31个省(自治区、直辖市)和新疆生产建设兵团发放2026年育儿补贴已超过2900万人。</description>
+<pubDate>Thu, 24 Dec 2026 08:01:32 +0800</pubDate>
+</item>
+<item><title>感冒药和退烧药别盲目同服 流感出现这3个信号快就医</title><link>https://www.chinanews.com.cn/jk/2026/12-24/10753868.shtml</link><description>
+　　眼下正值流感季，身体不舒服别硬扛，出现这3个信号快就医。</description>
+<pubDate>Thu, 24 Dec 2026 07:54:35 +0800</pubDate>
+</item>
+<item><title>CAR-T医疗服务费用纳入医保，意味着什么？</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753867.shtml</link><description>
+　　继一款CAR-T细胞治疗药品纳入医保后，12月22日国家医保局发布通知，对相关医疗服务提出收费规范，相关价格项目同步纳入医保支付范围。CAR-T细胞治疗不仅是一款药，更是一整套医疗服务，包括前期评估、患者免疫细胞采集、自体细胞回输等环节。如今医疗服务也进医保，患者将如何获益？从创新高价药到配套医疗服务，医保改革在如何进一步推进？《新闻1+1》带来分析解读。</description>
+<pubDate>Thu, 24 Dec 2026 07:53:37 +0800</pubDate>
+</item>
+<item><title>转正前被通知“加时考察” 劳动者有权对延长试用期说不</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753866.shtml</link><description>
+　　“公司延长试用期，就是变相逼迫我离职。”近日，四川成都的何女士向《工人日报》记者反映，今年6月，她入职一家公司担任运营助理，劳动合同约定的试用期为6月17日至9月16日。然而，在试用期满的前几天，公司主管却告知何女士，由于她在工作上没有跟上项目进度，需要延长试用期。</description>
+<pubDate>Thu, 24 Dec 2026 07:47:47 +0800</pubDate>
+</item>
+<item><title>全国公物仓应用服务平台累计盘活资产64.6万件次</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10753865.shtml</link><description>
+　　12月22日至23日，全国机关事务工作会议在北京召开。记者从会上了解到，各级党政机关持续落实过紧日子要求，截至11月底，通过全国公物仓应用服务平台，已累计盘活资产64.6万件次，原值39.4亿元。</description>
+<pubDate>Thu, 24 Dec 2026 07:45:47 +0800</pubDate>
+</item>
+<item><title>大风蓝色预警：10省区市部分地区有大风 局地阵风可达10级以上</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753864.shtml</link><description>
+　　中国天气网讯 中央气象台12月24日06时继续发布大风蓝色预警：</description>
+<pubDate>Thu, 24 Dec 2026 07:43:47 +0800</pubDate>
+</item>
+<item><title>寒潮蓝色预警：东北华北江南等地降温8至10℃ 局地降幅超14℃</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753863.shtml</link><description>
+　　中国天气网讯 中央气象台12月24日06时继续发布寒潮蓝色预警：</description>
+<pubDate>Thu, 24 Dec 2026 07:41:47 +0800</pubDate>
+</item>
+<item><title>事关你的钱袋子！快到年底了，这些事没做的抓紧</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753862.shtml</link><description>
+快到年底了</description>
+<pubDate>Thu, 24 Dec 2026 07:38:44 +0800</pubDate>
+</item>
+<item><title>高架飙车189km/h？一男子AI合成视频博流量被查</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753861.shtml</link><description>
+　　近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。</description>
+<pubDate>Thu, 24 Dec 2026 07:35:20 +0800</pubDate>
+</item>
+<item><title>北京今天有弱降雪气温下降 明后天将全天冰冻</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753860.shtml</link><description>
+　　中国天气网讯 今天(12月24日)，北京有弱降雪，平原地区短时有零星小雪，山区有小雪，最高气温降至2℃。明后天，北京气温继续下降，将全天冰冻，最低气温更是低至-10℃，公众出行注意防寒保暖。</description>
+<pubDate>Thu, 24 Dec 2026 07:33:08 +0800</pubDate>
+</item>
+<item><title>山西新绛化工厂爆炸事故已致5人失联1人轻伤</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753859.shtml</link><description>
+　　中新网运城12月24日电(范丽芳 陆祁国)12月24日6时许，山西新绛县就“新绛县德鑫化工有限公司爆炸事故”发布第二次情况通报。截至目前，事故共造成5人失联、1人轻伤。</description>
+<pubDate>Thu, 24 Dec 2026 07:11:23 +0800</pubDate>
+</item>
+<item><title>12月24日新闻早报</title><link>https://www.chinanews.com.cn/iframe/2026/12-24/10753858.shtml</link><description></description>
+<pubDate>Thu, 24 Dec 2026 07:00:14 +0800</pubDate>
+</item>
+<item><title>山西新绛一化工厂发生爆炸 事故造成5人失联</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753857.shtml</link><description>
+　　记者从现场救援指挥部了解到，2026年12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。</description>
+<pubDate>Thu, 24 Dec 2026 06:57:48 +0800</pubDate>
+</item>
+<item><title>盘点2026时尚消费：六成受访青年期待“科技国潮”</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10753856.shtml</link><description>
+　　盘点2026时尚消费：六成受访青年期待“科技国潮”</description>
+<pubDate>Thu, 24 Dec 2026 06:46:35 +0800</pubDate>
+</item>
+<item><title>2026，你的时间都去哪儿了</title><link>https://www.chinanews.com.cn/sh/2026/12-24/10753855.shtml</link><description>
+　　2026，你的时间都去哪儿了</description>
+<pubDate>Thu, 24 Dec 2026 06:38:11 +0800</pubDate>
+</item>
+<item><title>新能源汽车出海，这些城市是“隐性搭子”</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10753854.shtml</link><description>
+　　相关数据显示：今年前11月，我国汽车出口1030.3万辆。同期，新能源汽车出口517.4万辆，同比增长1.2倍，占汽车出口总量的50.2%。从整车出口到零部件域外组装，从“产品出海”到“服务出海”，中国新能源汽车破浪出海的背后，生产、出口、服务各环节紧密衔接，全链路协同发力，共同助力中国新能源汽车驶向全球市场。</description>
+<pubDate>Thu, 24 Dec 2026 06:32:22 +0800</pubDate>
+</item>
+<item><title>“AI+消费”多点开花，打开市场增长新空间</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10753853.shtml</link><description>
+　　智能好物激发商品消费热情，技术赋能推动服务迭代升级</description>
+<pubDate>Thu, 24 Dec 2026 06:25:28 +0800</pubDate>
+</item>
+<item><title>真相来了丨个头大的都是催大的吗？关于草莓的最新消费提示</title><link>https://www.chinanews.com.cn/cj/2026/12-24/10753852.shtml</link><description>
+　　当下正是草莓大量上市的时节，一些关于草莓的传言又开始“重出江湖”。比如：草莓的个头大是因为使用了膨大素；空心草莓是打药造成的等等。这些关于草莓的传言都是真的吗？</description>
+<pubDate>Thu, 24 Dec 2026 06:17:01 +0800</pubDate>
+</item>
+<item><title>联大正式任命联合国副秘书长波拉德为代理秘书长</title><link>https://www.chinanews.com.cn/gj/2026/12-24/10753851.shtml</link><description>
+　　中新社联合国12月23日电 (记者 王帆)联合国大会23日正式任命联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期自2027年1月1日至2月28日。这意味着，波拉德将成为首位领导联合国的女性。</description>
+<pubDate>Thu, 24 Dec 2026 06:14:13 +0800</pubDate>
+</item>
+<item><title>法国官方将2027年总统选举投票日期提前一周</title><link>https://www.chinanews.com.cn/gj/2026/12-24/10753850.shtml</link><description>
+　　中新社巴黎12月23日电 (记者 李洋)法国官方当地时间23日宣布将2027年总统选举投票日期提前一周。</description>
+<pubDate>Thu, 24 Dec 2026 06:13:09 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
