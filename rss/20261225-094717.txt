@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>韩国上调寒潮灾害预警级别</title><link>https://www.chinanews.com.cn/gj/2026/12-25/10754737.shtml</link><description>
+　　中新网首尔12月25日电 (记者 金旭)韩国行政安全部25日表示，当天13时起，韩国寒潮灾害危机预警级别由“关注”上调至“注意”，以应对即将到来的大范围寒潮天气。</description>
+<pubDate>Fri, 25 Dec 2026 17:39:21 +0800</pubDate>
+</item>
+<item><title>韩国西南部海域两船相撞致重油泄漏</title><link>https://www.chinanews.com.cn/gj/2026/12-25/10754733.shtml</link><description>
+　　中新社首尔12月25日电 (记者 金旭)当地时间25日4时20分许，韩国西南部海域发生两船相撞事故，造成重油泄漏，事故未造成人员伤亡。韩国总统李在明已指示有关部门全力防止海洋污染扩散。</description>
+<pubDate>Fri, 25 Dec 2026 17:38:39 +0800</pubDate>
+</item>
+<item><title>直播海报：连接燕郊、平谷 记者体验北京地铁22号线</title><link>https://www.chinanews.com.cn/sh/2026/12-25/10754884.shtml</link><description>
+</description>
+<pubDate>Fri, 25 Dec 2026 17:33:17 +0800</pubDate>
+</item>
+<item><title>韩国海关申报网站遭黑客攻击 约86万人信息或遭泄露</title><link>https://www.chinanews.com.cn/gj/2026/12-25/10754883.shtml</link><description>
+　　中新网12月25日电 据韩联社报道，当地时间25日，韩国关税厅(海关)表示，旅客携带物品海关申报网站遭黑客攻击，约86万名用户的个人信息可能遭到泄露。</description>
+<pubDate>Fri, 25 Dec 2026 17:32:51 +0800</pubDate>
+</item>
+<item><title>日媒：日本新政党“自由党”正式成立</title><link>https://www.chinanews.com.cn/gj/2026/12-25/10754882.shtml</link><description>
+　　中新网12月25日电 据日本共同社报道，当地时间25日，日本新政党“自由党”正式成立，参议员羽田次郎担任党首、前众议员小泽一郎担任干事长。</description>
+<pubDate>Fri, 25 Dec 2026 17:31:24 +0800</pubDate>
+</item>
+<item><title>国务院安委办、应急管理部视频调度岁末年初安全防范工作</title><link>https://www.chinanews.com.cn/gn/2026/12-25/10754829.shtml</link><description>
+　　12月25日上午，国务院安委办、应急管理部视频调度岁末年初安全防范工作。</description>
+<pubDate>Fri, 25 Dec 2026 17:28:30 +0800</pubDate>
+</item>
+<item><title>聚力体育强省 解锁2026河北活力之姿</title><link>https://www.chinanews.com.cn/gsztc/2026/12-25/10754878.shtml</link><description>
+　　12月12日19时，随着裁判员一声哨响，2026年河北省五人制足球超级联赛(简称“河北五超”)总决赛在辛集市澳森全民健身中心体育馆打响。在现场4000余名球迷的呐喊助威声中，保定队最终以3比1战胜邢台队，蝉联联赛总冠军。</description>
+<pubDate>Fri, 25 Dec 2026 17:27:38 +0800</pubDate>
+</item>
+<item><title>千年长城显文明底蕴 燕赵之约聚中外心声</title><link>https://www.chinanews.com.cn/gsztc/2026/12-25/10754877.shtml</link><description>
+　　第四届“长城之约”全球推广活动在唐山迁安举行专家解码长城文化遗产当代力量
+
+　　千年长城显文明底蕴 燕赵之约聚中外心声</description>
+<pubDate>Fri, 25 Dec 2026 17:24:44 +0800</pubDate>
+</item>
+<item><title>商务部：2026年1-11月全国吸收外资6616.3亿元人民币</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10754852.shtml</link><description>
+　　中新网12月25日电 据商务部网站消息，2026年1-11月，全国新设立外商投资企业59851家，同比下降2.2%；实际使用外资金额6616.3亿元人民币，同比下降4.6%。</description>
+<pubDate>Fri, 25 Dec 2026 17:16:25 +0800</pubDate>
+</item>
+<item><title>水利部会商部署黄河封河期防凌工作</title><link>https://www.chinanews.com.cn/gn/2026/12-25/10754841.shtml</link><description>
+　　中新网12月25日电 据水利部微信公众号消息，2026年12月13日黄河内蒙古河段首封后，封河快速发展，截至12月25日10时，黄河干流封河长度630.8千米，其中上游内蒙古河段封河582千米，中游山陕河段封河48.8千米。黄河封河过程总体平稳，未发生较大险情。据预报，2026—2027年黄河凌汛期冷空气活动频次可能偏多，冷暖起伏大，阶段性强降温和强升温事件频繁，黄河流凌、封河突发性强，封冻河段稳定性差，“忽冷忽热”导致冰凌极易在河道狭窄处形成冰塞、冰坝，防凌形势复杂严峻。</description>
+<pubDate>Fri, 25 Dec 2026 17:13:41 +0800</pubDate>
+</item>
+<item><title>四川：到2030年进出川大通道将达70条以上</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10754808.shtml</link><description>
+　　中新网成都12月25日电(记者 王鹏)四川省政府新闻办25日在成都举行“万千气象看四川·起步奋进‘十五五’”系列主题新闻发布会，解读《四川省“十五五”现代综合交通运输体系发展规划》。四川省铁路和机场建设办公室专职副主任、省发展改革委副主任崔大鹏介绍，“十五五”时期，四川将围绕畅通大动脉、做强主枢纽、织密微循环、夯实融合网四个方面，推动综合交通运输体系提质升级。到2030年，全省进出川大通道将达到70条以上，成都国际航空枢纽旅客吞吐量达到1亿人次。</description>
+<pubDate>Fri, 25 Dec 2026 17:13:33 +0800</pubDate>
+</item>
+<item><title>“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10754840.shtml</link><description>
+　　回望2026年，高科技相关行业利润增长显著，部分传统行业、中小微企业则暂时承压。表现在微观层面，不少人感慨“生意不好做”“赚钱更难了”。我们既要正视普通人微观感受背后的真问题，也要警惕所谓“经济寒冬论”流感病毒扩散，把暂时困难渲染成永远失去赚钱机会的假象，加剧焦虑和悲观情绪。</description>
+<pubDate>Fri, 25 Dec 2026 17:12:53 +0800</pubDate>
+</item>
+<item><title>信心，从“向上箭头”里读出来</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10754831.shtml</link><description>
+　　原标题：信心，从“向上箭头”里读出来(望海楼)</description>
+<pubDate>Fri, 25 Dec 2026 17:11:31 +0800</pubDate>
+</item>
+<item><title>各地多举措应对寒潮天气</title><link>https://www.chinanews.com.cn/sh/2026/12-25/10754838.shtml</link><description>
+
+　　央视网消息(新闻联播)：12月24日，受新一轮寒潮影响，新疆、甘肃、内蒙古、东北地区等地出现6—10℃降温。从23日开始，甘肃河西走廊多地出现降雪，部分道路出现积雪结冰，当地交通、公路、交警等部门连夜开展除雪防滑作业，保障道路通行。黑龙江鹤岗24日夜间最低气温将降至-35℃左右，当地组织农技人员深入田间大棚，指导种植户做好保温防寒工作。24日，内蒙古呼和浩特出现新一轮降雪天气，当地相关部门及时启动应急预案，不间断清扫站前广场、进出站口等区域积雪，做好旅客进站、候车服务，并协调做好铁路与公交、出租车接驳。中央气象台预计，本轮寒潮将持续至26日，将影响我国大部地区，公众需及时增添衣物。</description>
+<pubDate>Fri, 25 Dec 2026 17:10:51 +0800</pubDate>
+</item>
+<item><title>广东将推动200个传统本科专业智能化升级</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10754806.shtml</link><description>
+　　中新网广州12月25日电 (记者 程景伟)在广东省人民政府新闻办公室25日举行的新闻发布会上，广东省教育厅一级巡视员李璧亮表示，“十五五”期间，高校方面，广东将实施面向人工智能领域人才培养的“天玑计划”，建设20个以上“人工智能+”“冲补强”重点建设学科，推动200个传统本科专业智能化升级，加快培养“人工智能+X”复合型人才。</description>
+<pubDate>Fri, 25 Dec 2026 17:10:27 +0800</pubDate>
+</item>
+<item><title>中美经贸磋商联合安排延期有助“降风险、减压力、强预期”</title><link>https://www.chinanews.com.cn/gj/2026/12-25/10754819.shtml</link><description>
+　　全球媒体聚焦 | 中美经贸磋商联合安排延期有助“降风险、减压力、强预期”</description>
+<pubDate>Fri, 25 Dec 2026 17:07:47 +0800</pubDate>
+</item>
+<item><title>2.6亿种消费品正在放入你我“购物车”</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10754814.shtml</link><description>
+　　市场监管总局日前发布数据，截至12月15日，我国消费品品种总量超2.6亿，其中，2026年登记使用商品条码的消费品新增2465.3万款。</description>
+<pubDate>Fri, 25 Dec 2026 17:06:31 +0800</pubDate>
+</item>
+<item><title>推动海洋产业融合发展 激发海洋经济新活力</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10754812.shtml</link><description>
+　　产业融合是培育海洋新质生产力、壮大海洋经济的关键路径。顺应海洋产业迭代升级趋势，通过推动产业纵向延伸、横向融合与陆海统筹，加强技术攻关、成果转化和人才培养，强化政策协同、金融支持和场景牵引，多措并举推动海洋产业融合发展落地见效，持续激发海洋经济新活力。</description>
+<pubDate>Fri, 25 Dec 2026 17:05:45 +0800</pubDate>
+</item>
+<item><title>民盟湖南省第十五届委员会第七次全体会议召开</title><link>https://www.chinanews.com.cn/txy/2026/12-25/10754805.shtml</link><description>
+　　中新网长沙12月25日电 (刘曼 曾聪)12月24日，民盟湖南省第十五届委员会第七次全体会议在长沙召开。湖南省政协副主席、民盟省委会主委何寄华出席会议并作工作报告。</description>
+<pubDate>Fri, 25 Dec 2026 17:04:59 +0800</pubDate>
+</item>
+<item><title>稳健前行，当好世界经济增长的“稳定锚”</title><link>https://www.chinanews.com.cn/ll/2026/12-25/10754835.shtml</link><description>
+　　稳健前行，当好世界经济增长的“稳定锚”(和音)</description>
+<pubDate>Fri, 25 Dec 2026 17:04:03 +0800</pubDate>
+</item>
+<item><title>广西凤山以科技改造36万亩油茶林 带动石漠化治理1.2万亩</title><link>https://www.chinanews.com.cn/sh/2026/12-25/10754804.shtml</link><description>
+　　中新网广西河池12月25日电 (黄开均 杨波)广西河池市凤山县粤桂协作工作领导小组办公室25日提供的信息显示，该县以科技手段改造36万亩油茶低产林，3年完成低产林改造3.2万亩，亩产山茶果提升30%，并由此带动石漠化治理1.2万亩、森林覆盖率提升0.8个百分点。</description>
+<pubDate>Fri, 25 Dec 2026 17:03:53 +0800</pubDate>
+</item>
+<item><title>天津市河西区政协原党组成员、副主席陈丁接受审查调查</title><link>https://www.chinanews.com.cn/gn/2026/12-25/10754842.shtml</link><description>
+　　中新网12月25日电 据天津市纪委监委消息：天津市河西区政协原党组成员、副主席陈丁涉嫌严重违纪违法，目前正接受天津市纪委监委纪律审查和监察调查。</description>
+<pubDate>Fri, 25 Dec 2026 17:03:47 +0800</pubDate>
+</item>
+<item><title>科普知识、配齐物资、按时巡查——甘肃会宁加强安置群众安全保障</title><link>https://www.chinanews.com.cn/sh/2026/12-25/10754832.shtml</link><description>
+　　科普知识、配齐物资、按时巡查——</description>
+<pubDate>Fri, 25 Dec 2026 17:02:55 +0800</pubDate>
+</item>
+<item><title>【理响中国·铿锵有理|蓝图里的新机遇】打破边界：区域“组队”带来多少可能？</title><link>https://www.chinanews.com.cn/gn/2026/12-25/10754795.shtml</link><description>
+
+　　区域协调发展，关系到现代化建设的空间格局，也关系到每个人的发展机会。习近平总书记围绕新时代促进区域协调发展作出一系列重要论述，强调要“构建优势互补、高质量发展的区域经济布局”。“十五五”规划纲要以专章部署“促进区域联动发展”。从“一亩三分地”到“一盘棋”，区域联动正在把制度红利变成群众看得见、摸得着的实惠。</description>
+<pubDate>Fri, 25 Dec 2026 17:00:58 +0800</pubDate>
+</item>
+<item><title>新华述评｜聚焦群众急难愁盼 扎实办好民生实事</title><link>https://www.chinanews.com.cn/gn/2026/12-25/10754837.shtml</link><description>
+　　新华社北京12月24日电#8195;题：聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五</description>
+<pubDate>Fri, 25 Dec 2026 16:57:36 +0800</pubDate>
+</item>
+<item><title>湖南江永腊香粿香漫乡野 传统美食添活力</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10754801.shtml</link><description>
+　　中新网永州12月25日电 (田海忠 谢文彬)冬至过后，湖南省永州市江永县桃川镇腊香四溢，年味渐浓。该镇桃源社区一板鸭店内，一排排板鸭在阳光下油亮饱满，店主欧日贵、曾鸾珠夫妇忙着腌制、熏制，儿子欧俊杰一边照看熏炉，一边接待顾客、对接线上订单，抢抓岁末销售旺季。</description>
+<pubDate>Fri, 25 Dec 2026 16:55:40 +0800</pubDate>
+</item>
+<item><title>寒潮影响持续！为何这次降温幅度更大？</title><link>https://www.chinanews.com.cn/sh/2026/12-25/10754839.shtml</link><description>
+　　中央气象台12月25日06时继续发布寒潮蓝色预警：</description>
+<pubDate>Fri, 25 Dec 2026 16:55:34 +0800</pubDate>
+</item>
+<item><title>第45届省港杯足球赛公布赛程 广东队以中甲冠军班底出战</title><link>https://www.chinanews.com.cn/ty/2026/12-25/10754803.shtml</link><description>
+　　中新网广州12月25日电 (记者 王坚)第45届省港杯足球赛新闻发布会25日在广州举行。会上通报，本届省港杯足球赛定于2027年1月6日19时30分在广州越秀山体育场举行第一回合比赛，1月13日(周三)20时在香港大球场进行第二回合比赛。</description>
+<pubDate>Fri, 25 Dec 2026 16:54:12 +0800</pubDate>
+</item>
+<item><title>全国摄影艺术展览精品展湖南桃江巡展</title><link>https://www.chinanews.com.cn/cul/2026/12-25/10754807.shtml</link><description>
+　　中新网益阳12月25日电 (李胜财 何为)第30届全国摄影艺术展览精品展湖南桃江巡展暨“浪漫桃花江·竹乡遇见美”主题摄影活动25日在湖南桃江县启幕，这是素有摄影界“国展”之称的国家级影像展首次落地县级行政区，将持续展出至2027年2月18日，让民众在家门口共享光影之美。</description>
+<pubDate>Fri, 25 Dec 2026 16:53:42 +0800</pubDate>
+</item>
+<item><title>报告：支持自由贸易、维护多边贸易体制符合中德共同关切</title><link>https://www.chinanews.com.cn/gn/2026/12-25/10754809.shtml</link><description>
+　　中新社上海12月25日电 《德国蓝皮书：德国发展报告(2026)》(蓝皮书)25日在上海发布。蓝皮书指出，中德两国都是经济全球化和贸易自由化的支持者和受益者，支持自由贸易、维护多边贸易体制符合中德共同关切。</description>
+<pubDate>Fri, 25 Dec 2026 16:52:24 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
