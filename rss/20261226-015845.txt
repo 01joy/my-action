@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展</title><link>https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml</link><description>
+　　12月23日22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成5名工人失联、1名工人轻伤。受爆炸波及，周边村镇出现了不同程度的玻璃震碎、天花板、墙体开裂等现象，部分村庄的供暖供电暂时还没有恢复。附近村民的转移安置情况如何？</description>
+<pubDate>Sat, 26 Dec 2026 07:29:17 +0800</pubDate>
+</item>
+<item><title>12月26日新闻早报</title><link>https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml</link><description></description>
+<pubDate>Sat, 26 Dec 2026 06:47:23 +0800</pubDate>
+</item>
+<item><title>中国人民银行：推动货币政策操作框架改革完善</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml</link><description>
+　　中国人民银行12月25日发布消息称，要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能。推动货币政策操作框架改革完善。</description>
+<pubDate>Sat, 26 Dec 2026 06:38:16 +0800</pubDate>
+</item>
+<item><title>各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml</link><description>
+　　各地陆续推出跨年迎新消费季活动——</description>
+<pubDate>Sat, 26 Dec 2026 06:26:29 +0800</pubDate>
+</item>
+<item><title>“AI数学家”袭来，人类数学家何为</title><link>https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml</link><description>
+　　辅助推进黎曼猜想证明、批量发布论文手稿……AI给数学带来的连续冲击引发关注</description>
+<pubDate>Sat, 26 Dec 2026 06:22:41 +0800</pubDate>
+</item>
+<item><title>一票难求！APEC盛会主会场开放预约</title><link>https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml</link><description>
+　　深圳国际交流中心是亚太经合组织第三十三次领导人非正式会议的主会场，近期正式开启个人预约参观，迅速成为市民打卡新地标。</description>
+<pubDate>Sat, 26 Dec 2026 06:17:55 +0800</pubDate>
+</item>
+<item><title>金价今年跌超16% 明年或将怎么走？</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml</link><description>
+　　今年以来国际金价累计下跌超过16%。如果这一跌势延续，金价今年可能创下2013年以来最大年度跌幅。今年地缘冲突持续发酵，全球通胀维持高位。黄金通常被视作避险、抗通胀资产，按常理金价应当获得支撑，但金价却反而大幅走弱，背后原因是什么？</description>
+<pubDate>Sat, 26 Dec 2026 06:07:40 +0800</pubDate>
+</item>
+<item><title>普京签署总统令征召28.6万人入伍</title><link>https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml</link><description>
+　　中新社莫斯科12月25日电  俄罗斯总统普京25日签署总统令，规定2027年将征召28.6万名俄罗斯公民入伍服义务兵役。俄法律信息网站当天已公布相应文件。</description>
+<pubDate>Sat, 26 Dec 2026 06:05:00 +0800</pubDate>
+</item>
+<item><title>中国男子冰球职业联赛（沈阳站）收官 北京京狮队高居榜首</title><link>https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml</link><description>
+　　中新社沈阳12月26日电 (记者 李晛)2026—2027赛季中国男子冰球职业联赛(沈阳站)25日晚收官。</description>
+<pubDate>Sat, 26 Dec 2026 06:03:38 +0800</pubDate>
+</item>
+<item><title>直播：连接燕郊、平谷 记者体验北京地铁22号线</title><link>https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml</link><description></description>
+<pubDate>Sat, 26 Dec 2026 05:31:28 +0800</pubDate>
+</item>
+<item><title>CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役</title><link>https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml</link><description>
+　　中新社沈阳12月25日电 (记者 韩宏)2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮，辽宁队25日晚主场迎战天津队，最终以109比103战胜天津队，迎来两连胜。</description>
+<pubDate>Sat, 26 Dec 2026 00:22:34 +0800</pubDate>
+</item>
+<item><title>一图读懂·公益诉讼检察工作情况</title><link>https://www.chinanews.com.cn/fz/2026/12-25/10755105.shtml</link><description>
+
+　　文案：罗丽丽 袁瑜晨</description>
+<pubDate>Fri, 25 Dec 2026 23:45:58 +0800</pubDate>
+</item>
+<item><title>尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml</link><description>
+
+　　市场监管总局日前发布数据，截至2026年12月15日，我国消费品品种总量超2.6亿。</description>
+<pubDate>Fri, 25 Dec 2026 23:38:02 +0800</pubDate>
+</item>
+<item><title>目录“上新”，用药选择更多负担更轻</title><link>https://www.chinanews.com.cn/jk/2026/12-25/10755103.shtml</link><description>
+　　目录“上新”，用药选择更多负担更轻(权威发布)</description>
+<pubDate>Fri, 25 Dec 2026 23:32:09 +0800</pubDate>
+</item>
+<item><title>财经老王丨明年，国家的钱要怎么花？</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml</link><description>
+　　全国财政工作会议今天闭幕，2027年，我国将实施更加积极有效的财政政策。老王在会上注意到，明年国家的钱怎么花，一头连着大家挣钱的机会，一头连着家庭的生活开支。</description>
+<pubDate>Fri, 25 Dec 2026 23:28:31 +0800</pubDate>
+</item>
+<item><title>灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓</title><link>https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml</link><description>
+　　元旦临近，各地节庆消费、鲜花市场和海鲜供应持续升温。</description>
+<pubDate>Fri, 25 Dec 2026 23:18:56 +0800</pubDate>
+</item>
+<item><title>“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人</title><link>https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml</link><description>
+　　“原来北京不只有故宫和长城，还有如此强烈的未来感。此行让我看到了一座伟大城市独特的一面！”结束北京之行后，英国网红博主迈克尔#12539;霍拉斯克发出了这样的感慨。</description>
+<pubDate>Fri, 25 Dec 2026 23:03:53 +0800</pubDate>
+</item>
+<item><title>台青知世派｜台商二代：大陆是台胞安心发展的沃土</title><link>https://www.chinanews.com.cn/gn/2026/12-25/10755099.shtml</link><description>
+　　编者按：深化两岸融合发展、促进两岸青年交流互鉴，是落实新时代对台工作大政方针、夯实两岸同胞血脉亲情与民意根基的重要举措。近年来，在国台办系列惠台政策加持与大陆各省市全方位落地推进下，两岸经济文化交流持续走深走实，为广大台湾青年跨越海峡、登陆发展、逐梦前行搭建了广阔舞台、提供了坚实保障。为生动展现两岸青年深度交融、携手奋进的时代风貌，环球网特推出“台青知世派·赣鄱起新声”系列报道。聚焦扎根大陆发展的台湾青年群体，透过青春视角观察两岸融合发展新气象，记录其融入大陆社会、深耕各行各业、追梦拼搏的鲜活故事，诠释两岸同胞同根同源、同心同行的深厚情谊，书写两岸青年相知相融、携手共进的动人篇章。</description>
+<pubDate>Fri, 25 Dec 2026 22:58:17 +0800</pubDate>
+</item>
+<item><title>衡水产品吸引中外人士关注</title><link>https://www.chinanews.com.cn/gsztc/2026/12-25/10755098.shtml</link><description>
+
+　　“四海相约·臻品共鉴——中外特色优品推介活动”11月27日在北京举办，乌拉圭、古巴、芬兰等国特色商品与我国国内优质好物同台展出。河北衡水携本土优质产业产品亮相，吸引中外人士关注。</description>
+<pubDate>Fri, 25 Dec 2026 22:57:45 +0800</pubDate>
+</item>
+<item><title>在河北李家庄感受家国情怀的传承与回响</title><link>https://www.chinanews.com.cn/gsztc/2026/12-25/10755097.shtml</link><description>
+　　在河北李家庄感受家国情怀的传承与回响
+
+　　“新中国统一战线从这里走来”各民主党派河北省委会将初心转化为行动 服务发展大局</description>
+<pubDate>Fri, 25 Dec 2026 22:56:41 +0800</pubDate>
+</item>
+<item><title>河北景县深耕“活”字文章</title><link>https://www.chinanews.com.cn/gsztc/2026/12-25/10755096.shtml</link><description>
+
+　　闲置小学变身绿色生态高新农业实训基地，积压已久的住房难题最终寻得答案。近年来，河北省衡水市景县聚焦民众急难愁盼，创新思路、精准发力，一手唤醒沉睡闲置资产，一手攻坚历史遗留纠纷，以务实举措写好民生“活”字文章。</description>
+<pubDate>Fri, 25 Dec 2026 22:56:19 +0800</pubDate>
+</item>
+<item><title>【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？</title><link>https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml</link><description>
+　　近期，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。新版“安保三文件”名为“安保”实为扩军，扯下日本自我标榜的“和平国家”、“被动防卫”、“安全红利”三层遮羞布，暴露出高市内阁突破“专守防卫”、加速再军事化、冲击地区稳定的危险行径。</description>
+<pubDate>Fri, 25 Dec 2026 22:53:49 +0800</pubDate>
+</item>
+<item><title>从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇</title><link>https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml</link><description>
+　　国际在线专稿：2026年，中国经济稳健前行，动能向新、结构向优的态势更趋明显，实现“十五五”良好开局。岁末，翻阅海外媒体的报道不难发现，从新一年的旅行计划到跨国企业未来数年的发展布局，国际舆论场上关于民生、经济、文旅的篇章，章章都有中国的身影。透过“外媒关键词”展望2027，中国经济增长的新动能从何而来？又将为世界带来哪些崭新机遇？</description>
+<pubDate>Fri, 25 Dec 2026 22:48:52 +0800</pubDate>
+</item>
+<item><title>“经”彩新图景丨“持续筑牢”：一图读懂乡村振兴的坚实底气！</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10755088.shtml</link><description>
+　　中央农村工作会议提出“持续筑牢农业农村发展基础，扎实推进乡村全面振兴”。基础牢不牢，既要看粮食能否稳产，也要看农民能否增收、乡村生活能否改善、基层治理能否有效。一图读懂，带你从中央农村工作会议看乡村全面振兴的持续推进！</description>
+<pubDate>Fri, 25 Dec 2026 22:40:20 +0800</pubDate>
+</item>
+<item><title>定调！2027，云南经济工作这么干！</title><link>https://www.chinanews.com.cn/cj/2026/12-25/10755086.shtml</link><description>
+　　中新网昆明12月25日电 (刘丽慧)“全力推进实干兴滇、富民强省，以实际行动迎接党的二十一大胜利召开。”</description>
+<pubDate>Fri, 25 Dec 2026 22:38:44 +0800</pubDate>
+</item>
+<item><title>人民论坛实评 | 遇事不慌、谋事有方、干事有效</title><link>https://www.chinanews.com.cn/ll/2026/12-25/10755087.shtml</link><description>
+　　“堂堂高材生，怎么五谷都分不清？”“想打听点情况，你怎么都不了解？”一些年轻干部刚到村里，可能有过这样手足无措的窘迫。</description>
+<pubDate>Fri, 25 Dec 2026 22:37:30 +0800</pubDate>
+</item>
+<item><title>民革十四届五中全会在北京召开</title><link>https://www.chinanews.com.cn/txy/2026/12-25/10754984.shtml</link><description>
+　　中新网北京12月25日电 (金志成)中国国民党革命委员会第十四届中央委员会第五次全体会议于12月24日至25日在北京召开。会议的主要议题是：学习贯彻中共二十届五中全会和中央经济工作会议精神，听取和审议民革第十四届中央常务委员会工作报告、中央内部监督委员会工作报告等。</description>
+<pubDate>Fri, 25 Dec 2026 22:31:15 +0800</pubDate>
+</item>
+<item><title>吉林集中发布33本冰雪新书 为长春大冬会添书香</title><link>https://www.chinanews.com.cn/cul/2026/12-25/10754996.shtml</link><description>
+　　中新网长春12月25日电 (记者 吕盛楠)世界哪个纬度盛产天然粉雪？世界大学生冬季运动会的冰上项目都有哪些？25日，在吉林外国语大学举行的“阅吉林 悦大冬”冰雪主题新书发布会上，现场大学生对相关冰雪知识应答自如。会上推出的33本冰雪主题图书，引发学生浓厚兴趣。</description>
+<pubDate>Fri, 25 Dec 2026 22:28:53 +0800</pubDate>
+</item>
+<item><title>黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标</title><link>https://www.chinanews.com.cn/sh/2026/12-25/10754992.shtml</link><description>
+　　中新网哈尔滨12月25日电 (韩雪)25日，黑龙江省召开新闻发布会，介绍2026—2030年新一轮妇女、儿童发展规划相关情况。规划对接国家妇女儿童发展纲要，立足省情增设本土指标，聚焦托育、教育公平、女性权益、基层参与等民生重点。</description>
+<pubDate>Fri, 25 Dec 2026 22:28:49 +0800</pubDate>
+</item>
+<item><title>广西自贸试验区以制度创新赋能中国—东盟自贸区3.0版建设</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-25/10755014.shtml</link><description>
+　　中新网南宁12月25日电 (林浩)广西壮族自治区商务厅25日介绍，今年以来，中国(广西)自由贸易试验区持续发挥沿边临港、面向东盟的区位优势，以首创性、集成式改革破解开放发展中的堵点，形成第八批自治区级制度创新成果，推动中国—东盟自贸区3.0版便利化措施落地实施。</description>
+<pubDate>Fri, 25 Dec 2026 22:28:45 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
