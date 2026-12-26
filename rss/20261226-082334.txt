@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>第四届“AI+公共治理”学术研讨会在厦门大学举办</title><link>https://www.chinanews.com.cn/sh/2026/12-26/10755233.shtml</link><description>
+　　中新网厦门12月26日电 (李思源 谢晨馨)26日，“智能时代的社会变革——第四届‘AI+公共治理’学术研讨会”在厦门大学举行。来自清华大学、上海交通大学、西安交通大学和厦门大学等20余所高校，以及《管理世界》《中国行政管理》等学术期刊的50余位专家学者与150余名师生代表，围绕智能时代的社会变革与治理机制、智能社会风险与协同治理等议题展开研讨。</description>
+<pubDate>Sat, 26 Dec 2026 16:09:06 +0800</pubDate>
+</item>
+<item><title>新华述评｜坚持统筹近中远 一体贯通谋发展</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755252.shtml</link><description>
+　　新华社北京12月25日电#8195;题：坚持统筹近中远 一体贯通谋发展——学习领会中央经济工作会议精神述评之六</description>
+<pubDate>Sat, 26 Dec 2026 16:07:56 +0800</pubDate>
+</item>
+<item><title>台湾岛以东海域交通执法和救助演练结束</title><link>https://www.chinanews.com.cn/gn/2026/12-26/10755246.shtml</link><description>
+　　记者从海事巡逻船“海巡06”轮上了解到，交通运输部台湾岛以东海域海上交通专项执法和海上人命安全救助演练圆满结束。本次行动为期4天，重点维护了通航秩序和船舶航行安全，进一步检验了海上应急救援能力。</description>
+<pubDate>Sat, 26 Dec 2026 16:01:01 +0800</pubDate>
+</item>
+<item><title>广西横钦高速通车 打造零碳货运廊道</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755234.shtml</link><description>
+　　中新网广西钦州12月26日电(翟李强 杜可人)12月26日，由中国能建葛洲坝集团投资建设的鹿寨至钦州港公路(横县至钦州港段)(简称“横钦高速”)正式通车。这条连接广西茉莉花产区和钦州港的向海通道，打造规模化、全链条零碳货运廊道，与平陆运河在钦州港水陆呼应，构建起公路、水运联动的综合联运体系。</description>
+<pubDate>Sat, 26 Dec 2026 15:52:15 +0800</pubDate>
+</item>
+<item><title>这部老剧，凭什么火了20年</title><link>https://www.chinanews.com.cn/cul/2026/12-26/10755235.shtml</link><description>
+　　中新网北京12月26日电(记者 上官云)“不抛弃也不放弃，所以我们就叫钢七连！”每当看到这句话，不少人的脑海中会自动浮现出熟悉的画面，想起那位意气风发的连长。</description>
+<pubDate>Sat, 26 Dec 2026 15:33:00 +0800</pubDate>
+</item>
+<item><title>湖南发布优抚医疗优待政策 推“十免十优一赠送”</title><link>https://www.chinanews.com.cn/sh/2026/12-26/10755231.shtml</link><description>
+　　中新网长沙12月26日电 (记者 鲁毅)免收诊查费，优先就诊、优先安排床位，多项检查、康复、治疗自付费用减免……湖南省荣军优抚医院12月26日发布新版《优抚对象及军人军属医疗优待政策》，推出“十免十优一赠送”措施。</description>
+<pubDate>Sat, 26 Dec 2026 15:24:29 +0800</pubDate>
+</item>
+<item><title>北京市大学生“人工智能+”创新大赛决赛举行</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214926.shtml</link><description></description>
+<pubDate>Sat, 26 Dec 2026 15:20:35 +0800</pubDate>
+</item>
+<item><title>2026年中国无人机竞速联赛成都站开赛 300余名飞手同台竞速</title><link>https://www.chinanews.com.cn/ty/2026/12-26/10755229.shtml</link><description>
+　　中新网成都12月26日电(记者 何浠)2026年中国无人机竞速联赛(简称DRA)成都站26日在成都市温江区三足乌无人机实训基地开赛。来自全国74支俱乐部的300余名运动员齐聚成都，展开为期4天的多轴无人机竞速较量。</description>
+<pubDate>Sat, 26 Dec 2026 15:17:57 +0800</pubDate>
+</item>
+<item><title>报告：中国自动驾驶处于由制度与立法赋能向运营赋能过渡关键阶段</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755230.shtml</link><description>
+　　中新网北京12月26日电 (记者 孙自法)自动驾驶商业化进程如何？近日发布的《2026车路云一体化暨自动驾驶创新发展指数报告》称，当前，中国自动驾驶产业总体处于由制度与立法赋能向运营赋能过渡的关键阶段。</description>
+<pubDate>Sat, 26 Dec 2026 15:14:57 +0800</pubDate>
+</item>
+<item><title>广西最大侨乡玉林市容县通高铁</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755227.shtml</link><description>
+　　中新社广西玉林12月26日电 (记者 蒋雪林)南宁至珠海高铁(简称“南珠高铁”)玉林北至岑溪东段26日开通运营，容县南站、岑溪东站同步建成投用，广西南宁至玉林市容县、梧州岑溪市实现高铁直达。</description>
+<pubDate>Sat, 26 Dec 2026 14:43:57 +0800</pubDate>
+</item>
+<item><title>2026第十三届时代记忆大会在津举行，共话中国产业新图景</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755222.shtml</link><description>
+　　中新网天津12月26日电 (记者 周亚强)2026第十三届时代记忆大会近日在天津开幕。本次大会以“新质驱动·融合共生”为主题，来自各界代表、各行业商协会以及产业链上下游伙伴等400余名与会嘉宾齐聚一堂，聚焦培育和发展新质生产力，共探科技创新和产业创新深度融合新路径，共话“十五五”开局与中国产业新图景。</description>
+<pubDate>Sat, 26 Dec 2026 14:42:57 +0800</pubDate>
+</item>
+<item><title>“超级镜子发电站”落地 吉林新能源再添稳定电源</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755221.shtml</link><description>
+　　中新网白城12月26日电 (记者 郭佳)吉西基地鲁固直流通榆100兆瓦光热项目26日在吉林省白城市通榆县并网发电，这是吉林省今年投运的第二座塔式熔盐光热电站，将进一步增强区域新能源供电的稳定性。</description>
+<pubDate>Sat, 26 Dec 2026 14:41:59 +0800</pubDate>
+</item>
+<item><title>破解农业科创成果转化堵点 沈阳农科硅谷孵化园正式开园</title><link>https://www.chinanews.com.cn/sh/2026/12-26/10755220.shtml</link><description>
+　　中新网沈阳12月26日电 (记者 赵桂华)让农业科研成果更快走向田间地头，沈阳再添科创转化新载体。12月26日，沈阳市沈河区农科硅谷孵化园开园暨入驻企业签约仪式在农科硅谷举行，校地战略合作、科创企业、服务平台集中签约，标志着农业科创成果转化新平台正式投入运营。</description>
+<pubDate>Sat, 26 Dec 2026 14:40:48 +0800</pubDate>
+</item>
+<item><title>河北省保定市产学研合作推进大会召开</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755226.shtml</link><description>
+　　中新网保定12月26日电 (李玉素 徐巧明 班静怡)12月26日，保定市产学研合作推进大会在河北省保定市召开。本次大会以“促进产学研深度融合 赋能产业高质量发展”为主题，旨在推动保定科技创新和产业创新深度融合，促进科技成果加速转化，实现优势互补共赢。</description>
+<pubDate>Sat, 26 Dec 2026 14:39:54 +0800</pubDate>
+</item>
+<item><title>当阿诗玛遇见阿里山 昆明石林台创园农文旅融合焕发新动能</title><link>https://www.chinanews.com.cn/sh/2026/12-26/10755225.shtml</link><description>
+　　中新网昆明12月26日电 (罗如玉)冬日，云南昆明石林台湾农民创业园(以下简称“石林台创园”)特色产业基地连片铺展，杏林大观园内康养旅居游客往来不绝。</description>
+<pubDate>Sat, 26 Dec 2026 14:39:36 +0800</pubDate>
+</item>
+<item><title>冰雪竞渡、年味绵长：伊春汤旺推出沉浸式林区冬日体验</title><link>https://www.chinanews.com.cn/sh/2026/12-26/10755224.shtml</link><description>
+　　中新网伊春12月26日电 题：冰雪竞渡、年味绵长：伊春汤旺推出沉浸式林区冬日体验</description>
+<pubDate>Sat, 26 Dec 2026 14:38:12 +0800</pubDate>
+</item>
+<item><title>南珠高铁玉林北至岑溪东段开通运营 广西容县和岑溪市迈入高铁时代</title><link>https://www.chinanews.com.cn/sh/2026/12-26/10755223.shtml</link><description>
+　　中新网广西梧州12月26日电(张广权 门仲元)南宁至珠海高铁(简称“南珠高铁”)玉林北至岑溪东段26日开通运营，容县南站、岑溪东站同步投入使用，广西容县、岑溪市迈入高铁时代。南宁至岑溪的铁路行车时间由此前的5小时缩短至约1小时30分。</description>
+<pubDate>Sat, 26 Dec 2026 14:37:40 +0800</pubDate>
+</item>
+<item><title>（走进中国乡村）贵州深山鲟鱼走俏海外</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755216.shtml</link><description>
+　　中新社贵阳12月26日电 题：贵州深山鲟鱼走俏海外</description>
+<pubDate>Sat, 26 Dec 2026 14:36:50 +0800</pubDate>
+</item>
+<item><title>中新健康｜换了老花镜还是看不清？需警惕白内障</title><link>https://www.chinanews.com.cn/jk/2026/12-26/10755217.shtml</link><description>
+
+　　中新网北京12月26日电(张静)看东西像隔了一层雾，换了几副眼镜仍旧模糊；手机上的字越凑越近……这些视觉变化，可能与白内障有关。近日，“行稳致远”全视觉临床思维大讲堂暨屈光白内障发展质量论坛在京举行，与会专家指出，白内障的核心病理改变是晶状体浑浊，其中以年龄相关性白内障最为多见，公众在疾病认知与诊疗上仍存在不少误区。</description>
+<pubDate>Sat, 26 Dec 2026 14:36:16 +0800</pubDate>
+</item>
+<item><title>2026—2027年广西“县超”揭幕</title><link>https://www.chinanews.com.cn/ty/2026/12-26/10755218.shtml</link><description>
+　　中新网广西靖西12月26日电(黄令妍)12月25日，“国控杯”2026—2027年广西县级足球超级联赛(以下简称：广西“县超”)在百色靖西市举行开幕式暨揭幕战。</description>
+<pubDate>Sat, 26 Dec 2026 14:35:38 +0800</pubDate>
+</item>
+<item><title>剧作家罗怀谈创作：创新需要向源头回望</title><link>https://www.chinanews.com.cn/cul/2026/12-26/10755215.shtml</link><description>
+　　中新网北京12月26日电(记者 上官云)日前，上海昆剧团昆剧《汉宫秋》在俞振飞昆曲厅首演，引发业内关注。对此，该剧编剧、剧作家罗怀臻在接受中新网记者采访时，透露了该昆剧剧本创作的故事。</description>
+<pubDate>Sat, 26 Dec 2026 14:31:54 +0800</pubDate>
+</item>
+<item><title>安徽省文化馆和安徽省非物质文化遗产馆开启试运营</title><link>https://www.chinanews.com.cn/tp/2026/12-26/10755208.shtml</link><description>
+
+12月26日，民众在位于合肥的安徽省非物质文化遗产馆内参观。中新社记者 储玮玮 摄  
+
+12月26日，民众在位于合肥的安徽省非物质文化遗产馆内拍照。中新社记者 储玮玮 摄  
+
+12月26日，民众在位于合肥的安徽省非物质文化遗产馆内参观砀山兰花印染技艺。中新社记者 储玮玮 摄  
+
+12月26日，民众在位于合肥的安徽省非物质文化遗产馆内参观五禽戏。中新社记者 储玮玮 摄  
+
+12月26日，民众在位于合肥的安徽省非物质文化遗产馆内敲击寿州锣鼓。中新社记者 储玮玮 摄  
+
+12月26日，在位于合肥的安徽省文化馆内，民众在参观2026中国农民画传承与创新大展。中新社记者 储玮玮 摄  
+
+12月26日，在位于合肥的安徽省文化馆内，民众在参观2026中国农民画传承与创新大展。中新社记者 储玮玮 摄  
+
+12月26日，民众在位于合肥的安徽省非物质文化遗产馆内参观芜湖铁画。中新社记者 储玮玮 摄  
+
+12月26日，在位于合肥的安徽省非物质文化遗产馆内，民众通过壁挂式互动音频设备收听凤阳唢呐和灵璧菠林喇叭。中新社记者 储玮玮 摄    </description>
+<pubDate>Sat, 26 Dec 2026 14:31:46 +0800</pubDate>
+</item>
+<item><title>风浪之下，中国饭碗稳稳在手</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755214.shtml</link><description>
+　　12月24日至25日，全国粮食和物资储备工作会议在北京召开，对粮食保供稳价、应急保障等作出部署。</description>
+<pubDate>Sat, 26 Dec 2026 14:29:38 +0800</pubDate>
+</item>
+<item><title>安徽铜陵一炼钢厂转炉发生喷爆 致4人死亡</title><link>https://www.chinanews.com.cn/sh/2026/12-26/10755211.shtml</link><description>
+　　中新网12月26日电 据“义安应急”微信公众号消息，12月26日，安徽省铜陵市义安区应急管理局发布情况通报：2026年12月25日13时40分许，安徽省铜陵市义安经济开发区旋力特殊钢有限公司炼钢厂转炉发生喷爆，造成4人死亡。事故发生后，市、区两级立即启动应急预案，第一时间开展人员搜救、事故处置及善后等工作。后续情况将及时发布。</description>
+<pubDate>Sat, 26 Dec 2026 14:23:41 +0800</pubDate>
+</item>
+<item><title>黑河—布拉戈维申斯克浮箱固冰通道客货运输开通</title><link>https://www.chinanews.com.cn/sh/2026/12-26/10755207.shtml</link><description>
+　　中新网黑河12月26日电 (张钧凯 侯福鑫 韩雪)26日，连接中国黑河与俄罗斯布拉戈维申斯克的浮箱固冰通道客货运输正式启用，为黑龙江冰封时段跨境往来新增一条运输路径。</description>
+<pubDate>Sat, 26 Dec 2026 14:13:43 +0800</pubDate>
+</item>
+<item><title>马来西亚华裔青少年于广东侨乡信宜追寻先辈“下南洋”足迹</title><link>https://www.chinanews.com.cn/hr/2026/12-26/10755209.shtml</link><description>
+　　中新社广东茂名12月26日电 (梁盛 高干)青砖骑楼藏侨史，古巷文脉牵南洋。22名来自马来西亚的华裔青少年近日走进广东知名侨乡茂名信宜，开启2026年“风韵南粤好心茂名”寻根之旅冬令营活动第4站。他们先后参观了窦州古城、李季濂故居、锦纶泰旧址，沿着先辈“下南洋”的路线沉浸式寻根，在一砖一瓦之间读懂跨越山海的桑梓情怀。</description>
+<pubDate>Sat, 26 Dec 2026 14:13:37 +0800</pubDate>
+</item>
+<item><title>日本黄瓜价格飞涨创纪录，行业人士：40年来首见</title><link>https://www.chinanews.com.cn/gj/2026/12-26/10755213.shtml</link><description>
+　　中新网12月26日电 综合日媒报道，近期，日本国内市场黄瓜价格飞涨，东京等地超市单根黄瓜售价普遍超过300日元(约合人民币12.4元)，部分超市甚至卖到400多日元(约合人民币16.5元)。</description>
+<pubDate>Sat, 26 Dec 2026 14:13:37 +0800</pubDate>
+</item>
+<item><title>华南地区最长公路隧道建成通车</title><link>https://www.chinanews.com.cn/gn/2026/12-26/10755212.shtml</link><description>
+　　今天(26日)，海南琼中什运至白沙高速公路鹦哥岭隧道及连接线工程建成通车。鹦哥岭隧道左线长8282米、右线长8260米，双洞合计16542米，是目前华南地区已建成通车的最长公路隧道。</description>
+<pubDate>Sat, 26 Dec 2026 14:12:39 +0800</pubDate>
+</item>
+<item><title>子弹库战国帛书第一卷回归祖国 三卷合璧</title><link>https://www.chinanews.com.cn/gn/2026/12-26/10755210.shtml</link><description>
+　　中新社北京12月26日电 (记者 应妮)记者从中国国家文物局26日在北京举行的新闻发布会获悉，子弹库战国帛书第一卷回归祖国。至此，子弹库帛书三卷全部回归，国宝终得合璧。</description>
+<pubDate>Sat, 26 Dec 2026 14:08:04 +0800</pubDate>
+</item>
+<item><title>（年终特稿）一座海岛，成中国开放新前沿</title><link>https://www.chinanews.com.cn/cj/2026/12-26/10755205.shtml</link><description>
+　　中新社海口12月26日电 (记者 王子谦)“手续少、速度快”，来自老挝的宋玛尼·维蓬(Sounmanivong Viengphone)正于海南岛上参加2026海南“村VA”东南亚邀请赛，对免签入境的便利感触尤深。</description>
+<pubDate>Sat, 26 Dec 2026 14:04:34 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
