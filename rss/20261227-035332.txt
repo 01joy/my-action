@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>（八闽千姿）从庙檐到航站楼：厦门高崎机场的城市记忆</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755510.shtml</link><description>
+　　中新社厦门12月27日电 题：从庙檐到航站楼：厦门高崎机场的城市记忆</description>
+<pubDate>Sun, 27 Dec 2026 11:45:52 +0800</pubDate>
+</item>
+<item><title>海上一箭12星 中国成功发射吉利星座07组卫星</title><link>https://www.chinanews.com.cn/gn/2026/12-27/10755511.shtml</link><description>
+　　中新社北京12月27日电 北京时间12月27日8时51分，中国在山东海阳附近海域使用捷龙三号运载火箭，以“一箭12星”方式，成功将吉利星座07组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。</description>
+<pubDate>Sun, 27 Dec 2026 11:44:20 +0800</pubDate>
+</item>
+<item><title>湖南“跨境贸易”加速跑 催生国际青年创业潮</title><link>https://www.chinanews.com.cn/cj/2026/12-27/10755509.shtml</link><description>
+　　中新社长沙12月27日电 题：湖南“跨境贸易”加速跑 催生国际青年创业潮</description>
+<pubDate>Sun, 27 Dec 2026 11:44:02 +0800</pubDate>
+</item>
+<item><title>沙特拦截胡塞武装巡航导弹 造成2死24伤</title><link>https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml</link><description>
+　　中新社北京12月27日电 综合消息：沙特阿拉伯民防部门当地时间26日晚通报称，一枚也门胡塞武装向该国首都利雅得发射的巡航导弹被拦截，该事件造成2人死亡、24人受伤。也门胡塞武装27日称，沙特对该国首都萨那发动空袭。</description>
+<pubDate>Sun, 27 Dec 2026 11:35:47 +0800</pubDate>
+</item>
+<item><title>钙含量超牛奶 这种菜被称为“天然消炎药”</title><link>https://www.chinanews.com.cn/life/2026/12-27/10755508.shtml</link><description>
+距离2027年</description>
+<pubDate>Sun, 27 Dec 2026 11:35:17 +0800</pubDate>
+</item>
+<item><title>最高法发布商标注册与保护专题指导性案例</title><link>https://www.chinanews.com.cn/gn/2026/12-27/10755507.shtml</link><description>
+　　今日，最高人民法院发布第50批指导性案例，本批指导性案例以商标注册与保护为主题，旨在解决涉商标案件审判实践中的争议问题，明确类案裁判规则，统一法律适用，促进提升相关案件办理质效，进一步引导形成良好的商标注册、使用秩序，倡导诚实信用、公平竞争理念，有力服务保障品牌强国建设。</description>
+<pubDate>Sun, 27 Dec 2026 11:33:13 +0800</pubDate>
+</item>
+<item><title>摔倒无小事！冰雪运动有技巧 防寒防伤多留意</title><link>https://www.chinanews.com.cn/jk/2026/12-27/10755506.shtml</link><description>
+　　一到冬天，各地的冰场、雪场就热闹起来，但是每年都有不少在冰雪运动中受伤的案例，运动前，大家都知道得配齐头盔、护具、雪镜、手套等装备。这些护具该怎么佩戴才能最大力度保护我们的安全呢？来看看医生的建议。</description>
+<pubDate>Sun, 27 Dec 2026 11:30:01 +0800</pubDate>
+</item>
+<item><title>涨价、爆单 这一行业月薪过万 急缺人</title><link>https://www.chinanews.com.cn/cj/2026/12-27/10755504.shtml</link><description>
+　　随着元旦、春节临近，家政市场迎来一年中的旺季。预约订单持续增长，不少家政公司通过涨时薪、加强跨省劳务协作等方式，保障节前用工稳定。家政员介绍，平常一个月能收入1万元左右，春节期间可以拿到约一万五千元。</description>
+<pubDate>Sun, 27 Dec 2026 11:24:23 +0800</pubDate>
+</item>
+<item><title>CBA常规赛：北京首钢128：104战胜广东东阳光</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214963.shtml</link><description></description>
+<pubDate>Sun, 27 Dec 2026 11:23:06 +0800</pubDate>
+</item>
+<item><title>中亚媒体走进新疆阿勒泰 参访人类滑雪起源地博物馆</title><link>https://www.chinanews.com.cn/tp/2026/12-27/10755472.shtml</link><description>
+
+图为参访团成员参观博物馆。袁鹏冲 摄
+
+图为参访团成员了解博物馆内岩画内容。袁鹏冲 摄
+
+图为参访团成员了解人类滑雪起源地研究历程大事记。袁鹏冲 摄
+
+图为参访团成员参观馆内展品。袁鹏冲 摄
+
+图为参访团参观馆内展品。袁鹏冲 摄</description>
+<pubDate>Sun, 27 Dec 2026 11:17:42 +0800</pubDate>
+</item>
+<item><title>换一个角度，香港原来这么“硬核”</title><link>https://www.chinanews.com.cn/dwq/2026/12-27/10755501.shtml</link><description>
+　　你见过从太空拍到的香港吗？前不久，由香港科技大学团队研制的“天韵相机”，在太空中拍下了首批香港遥感影像。镜头之下，维港两岸、山海相连，熟悉的城市从另一个角度呈现。而这张影像背后，是香港科研的一次蓄力突破。</description>
+<pubDate>Sun, 27 Dec 2026 11:07:18 +0800</pubDate>
+</item>
+<item><title>【新思想引领新征程】用心用情守护灾区群众温暖过冬</title><link>https://www.chinanews.com.cn/gn/2026/12-27/10755474.shtml</link><description>
+
+　　央视网消息(新闻联播)：受灾群众的安危冷暖始终是习近平总书记深深的牵挂。他强调，各级党委和政府要把工作进一步做细做实，把灾区群众的生产生活安排好。今年，我国多地遭遇极端天气和自然灾害，给人们生产生活带来严重影响。各地区各部门认真落实总书记要求，用心用情守护灾区群众温暖过冬。</description>
+<pubDate>Sun, 27 Dec 2026 11:06:18 +0800</pubDate>
+</item>
+<item><title>第八批中国援巴巴多斯医疗队收获当地广泛赞誉——“最可靠的白衣卫士”</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755500.shtml</link><description>
+　　人民日报记者 程是颉 陈一鸣</description>
+<pubDate>Sun, 27 Dec 2026 11:05:40 +0800</pubDate>
+</item>
+<item><title>“中文热”打开了解中国新窗口</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755499.shtml</link><description>
+　　新华社北京12月26日电 原标题：越来越多外国人学中文 “中文热”打开了解中国新窗口</description>
+<pubDate>Sun, 27 Dec 2026 11:04:43 +0800</pubDate>
+</item>
+<item><title>大批日本民众集会批评自卫队乱象 反对扩军修宪</title><link>https://www.chinanews.com.cn/gj/2026/12-27/10755498.shtml</link><description>
+　　26日，部分日本民众在东京新宿车站附近举行集会，批评日本自卫队霸凌事件等乱象。集会参加者表示，自卫队内部管理混乱，信息不透明。此外，日本政府不断增加防卫费、推动修宪，可能进一步加剧自卫队失控的风险。</description>
+<pubDate>Sun, 27 Dec 2026 11:03:27 +0800</pubDate>
+</item>
+<item><title>从本土叙事到跨国对话 妈祖文化加快走向世界</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755497.shtml</link><description>
+　　12月18日，由中国经济信息社主办的妈祖文化国际传播指数发布暨研讨会在北京举行，《妈祖文化国际传播指数报告(2026)》于会上发布。文化与传播机构代表、地方部门负责人与高校、智库专家齐聚现场，以妈祖文化国际传播指数发布为切入点，深度研讨妈祖文化的时代价值与国际传播策略。</description>
+<pubDate>Sun, 27 Dec 2026 11:02:31 +0800</pubDate>
+</item>
+<item><title>CBA常规赛：北京首钢队战胜广东东阳光队</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214958.shtml</link><description></description>
+<pubDate>Sun, 27 Dec 2026 11:02:03 +0800</pubDate>
+</item>
+<item><title>新华述评｜为世界经济谋增长，中国方案如何作答</title><link>https://www.chinanews.com.cn/gn/2026/12-27/10755477.shtml</link><description>
+
+　　单边主义和保护主义持续蔓延，地缘冲突外溢效应不断显现，主权债务高企和金融脆弱性相互交织……世界经济面临诸多挑战之际，国际社会迫切期待听到中国声音，看到中国方案。</description>
+<pubDate>Sun, 27 Dec 2026 11:01:45 +0800</pubDate>
+</item>
+<item><title>秉持开放精神，凝聚世界经济增长合力（国际论坛）</title><link>https://www.chinanews.com.cn/ll/2026/12-27/10755495.shtml</link><description>
+　　人民日报</description>
+<pubDate>Sun, 27 Dec 2026 10:59:55 +0800</pubDate>
+</item>
+<item><title>习近平2026外交足迹</title><link>https://www.chinanews.com.cn/gn/2026/12-27/10755473.shtml</link><description>
+
+  </description>
+<pubDate>Sun, 27 Dec 2026 10:59:51 +0800</pubDate>
+</item>
+<item><title>脚下是断层，头顶是雨林：华南最长公路隧道是如何建成的？</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755492.shtml</link><description>
+　　中新网海南白沙12月27日电 (王子谦 于志垚)12月26日，驱车驶入海南什运至白沙高速公路，没多久便钻进了鹦哥岭隧道中。车辆平稳行驶，灯光明亮照耀，不到7分钟便完成山中穿行。</description>
+<pubDate>Sun, 27 Dec 2026 10:59:43 +0800</pubDate>
+</item>
+<item><title>国际农发基金总裁：中国8亿人脱贫 离不开有力政策支持</title><link>https://www.chinanews.com.cn/ydyl/2026/12-27/10755494.shtml</link><description>
+　　高端访谈丨国际农发基金总裁：中国8亿人脱贫 离不开有力政策支持</description>
+<pubDate>Sun, 27 Dec 2026 10:58:23 +0800</pubDate>
+</item>
+<item><title>欧美同学会代表相聚关山月故里踏寻漠阳文脉</title><link>https://www.chinanews.com.cn/txy/2026/12-27/10755490.shtml</link><description>
+　　中新网阳江12月27日电 (孙秋霞 杨晓桐)2026“漫步阳江—江海漠阳·山月故里”活动26日在阳江那蓬村启幕，近200名广东省内外欧美同学会代表、归国留学人才、专家学者、师生代表相聚关山月故里，踏古巷、访故居、览乡野，沉浸式品读岭南古村风韵、感悟国画大家人文底蕴。</description>
+<pubDate>Sun, 27 Dec 2026 10:58:19 +0800</pubDate>
+</item>
+<item><title>近千名骑行爱好者齐聚从化竞逐“环两山”公路自行车赛</title><link>https://www.chinanews.com.cn/ty/2026/12-27/10755488.shtml</link><description>
+　　中新网广州12月27日电 (记者 张璐)“环两山·骑广州·赢未来”2026中国广州环南昆山—罗浮山引领区公路自行车公开赛暨冬雪夏骑自行车挑战赛(简称“赛事”)26日在广州市从化区举行，吸引近千名骑行爱好者参加。</description>
+<pubDate>Sun, 27 Dec 2026 10:57:11 +0800</pubDate>
+</item>
+<item><title>陕西省滑雪大会铜川照金启幕 冰雪赛事助推文体旅商融合</title><link>https://www.chinanews.com.cn/ty/2026/12-27/10755487.shtml</link><description>
+　　中新网陕西铜川12月27日电 (记者 张一辰)“全民健身 运动三秦”陕西省第十三届滑雪大会26日在铜川照金国际滑雪场启幕，千余名滑雪爱好者齐聚此间，共享冰雪运动盛宴。</description>
+<pubDate>Sun, 27 Dec 2026 10:56:11 +0800</pubDate>
+</item>
+<item><title>国家推出30项举措促进民营经济高质量发展</title><link>https://www.chinanews.com.cn/cj/2026/12-27/10755491.shtml</link><description>
+　　央视网消息(新闻联播)：国家发展改革委、最高人民法院等七部门近日联合实施“法治护航民营经济”行动，出台30项务实举措，深入落实民营经济促进法。这批举措聚焦保障公平竞争、规范涉企执法、依法保护合法权益、完善投融资支持等七个方面。</description>
+<pubDate>Sun, 27 Dec 2026 10:51:03 +0800</pubDate>
+</item>
+<item><title>北京房山特色礼物亮相北京西站</title><link>https://www.chinanews.com.cn/tp/2026/12-27/10755471.shtml</link><description>
+
+图为一名外籍旅客通过翻译软件选购物品。中新社记者 贾天勇 摄
+
+图为一名旅客试戴虎头帽。中新社记者 贾天勇 摄
+
+图为旅客选购羊年文创礼品。中新社记者 贾天勇 摄
+
+图为一名旅客购买了文创礼品后打卡拍照。中新社记者 贾天勇 摄</description>
+<pubDate>Sun, 27 Dec 2026 10:50:19 +0800</pubDate>
+</item>
+<item><title>旧改之后，小区谁来管？</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755489.shtml</link><description>
+　　旧改之后，小区谁来管｜都匀老旧小区长效管护观察</description>
+<pubDate>Sun, 27 Dec 2026 10:50:00 +0800</pubDate>
+</item>
+<item><title>上海10公里精英赛在苏州河畔鸣枪起跑</title><link>https://www.chinanews.com.cn/tp/2026/12-27/10755470.shtml</link><description>
+
+图为跑者在赛前做热身运动。中新社记者 殷立勤 摄
+
+图为跑者从起点出发。中新社记者 殷立勤 摄
+
+图为跑者在赛前做热身运动。中新社记者 殷立勤 摄
+
+图为跑者从起点出发。中新社记者 殷立勤  
+
+图为跑者从起点出发。中新社记者 殷立勤 摄</description>
+<pubDate>Sun, 27 Dec 2026 10:49:22 +0800</pubDate>
+</item>
+<item><title>有一种安全感，叫“人民子弟兵”！</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755486.shtml</link><description>
+从来自边防线的敬礼</description>
+<pubDate>Sun, 27 Dec 2026 10:48:06 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
