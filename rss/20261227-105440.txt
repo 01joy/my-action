@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>京沪高铁一站直达、车次编码改革&#8204; 明天起铁路出行有变化</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755635.shtml</link><description>
+　　记者从中国国家铁路集团有限公司(以下简称“国铁集团”)获悉，12月28日零时起，全国铁路实行2027年一季度列车运行图，同步实施第二批列车车次变更，启用新的动车组列车车次编码体系。即将实施的铁路新图有哪些重要调整？2027年大家通勤、出差、探亲往来是否会更加高效便捷？</description>
+<pubDate>Sun, 27 Dec 2026 18:43:24 +0800</pubDate>
+</item>
+<item><title>市场监管总局部署冬季供暖锅炉安全保供工作</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755627.shtml</link><description>
+　　中新网12月27日电 据“市说新语”微信公众号消息，近日，市场监管总局以视频形式组织召开冬季供暖锅炉安全保供调度会，部署供暖季以及元旦、春节前供暖锅炉安全保障和保供工作。据了解，目前全国供暖锅炉数量约1.2万台，锅炉安全形势总体平稳。</description>
+<pubDate>Sun, 27 Dec 2026 18:36:18 +0800</pubDate>
+</item>
+<item><title>第三届首都安全治理论坛在北京召开</title><link>https://www.chinanews.com.cn/gn/2026/12-27/10755628.shtml</link><description>
+　　中新网北京12月27日电 12月26日，第三届首都安全治理论坛在北京召开。会上，中国人民公安大学与社会科学文献出版社联合发布了《平安中国蓝皮书：平安北京建设发展报告(2026)》。</description>
+<pubDate>Sun, 27 Dec 2026 18:34:36 +0800</pubDate>
+</item>
+<item><title>共话“此刻”与“明天” 2026青葱青年影展（庐山）落幕</title><link>https://www.chinanews.com.cn/cul/2026/12-27/10755626.shtml</link><description>
+　　中新网江西庐山12月27日电 2026青葱青年影展(庐山)日前在江西庐山落下帷幕。</description>
+<pubDate>Sun, 27 Dec 2026 18:31:42 +0800</pubDate>
+</item>
+<item><title>纯猪肉冒充！39.9元一斤“卤牛肉”翻车 商家被行政处罚</title><link>https://www.chinanews.com.cn/cj/2026/12-27/10755625.shtml</link><description>
+　　12月26日，总台《食安中国》报道，一家超市以39.9元一斤销售卤牛腱子，经检测确认该产品为纯猪肉，不含任何牛肉成分。节目播出后，“央视曝光假卤牛肉”“39.9元一斤卤牛肉竟是纯猪肉”等多个话题词登上热搜。</description>
+<pubDate>Sun, 27 Dec 2026 18:16:31 +0800</pubDate>
+</item>
+<item><title>纪录片《左宗棠收复新疆》让边疆史照见中华民族共同体根脉</title><link>https://www.chinanews.com.cn/txy/2026/12-27/10755623.shtml</link><description>
+　　这部纪录片带来的不仅是历史回望，更是面向当下的精神启迪。</description>
+<pubDate>Sun, 27 Dec 2026 18:15:53 +0800</pubDate>
+</item>
+<item><title>专家称，安全应成为具身智能“与生俱来的属性”</title><link>https://www.chinanews.com.cn/cj/2026/12-27/10755619.shtml</link><description>
+　　中新网合肥12月27日电 (记者 张俊)2026人工智能安全治理大会27日在安徽省合肥市召开。与会专家认为，安全应成为具身智能“与生俱来的属性”，要健全具身智能全生命周期的安全治理方案。</description>
+<pubDate>Sun, 27 Dec 2026 18:12:10 +0800</pubDate>
+</item>
+<item><title>美食文旅节目《寻味山海》在苏州、无锡、南通三城觅奇鲜</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755624.shtml</link><description>
+　　中新网北京12月27日电 长江奔涌入海，泥沙层层沉积，铺展出苏州、无锡、南通三地同处的这片冲积平原。滩涂、河网与湖荡在此交汇，为江南的至鲜筑牢了天然根基。大型风物美食文旅节目《寻味山海》26日晚在总台综合频道播出，观众跟随主持人循着一脉水，寻三城至鲜。</description>
+<pubDate>Sun, 27 Dec 2026 18:11:28 +0800</pubDate>
+</item>
+<item><title>河南高等级航道实现“零的突破”</title><link>https://www.chinanews.com.cn/cj/2026/12-27/10755622.shtml</link><description>
+　　中新网信阳12月27日电 (记者 王宇)12月27日，淮河河南淮滨至固始三河尖航道提升工程正式通航，标志着该省高等级航道实现“零的突破”。信阳港固始港区中心作业区同日投用。</description>
+<pubDate>Sun, 27 Dec 2026 18:08:36 +0800</pubDate>
+</item>
+<item><title>全国多所高校学子广州比拼AIGC与计算传播创新创意</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755618.shtml</link><description>
+　　中新网广州12月27日电 (记者 王坚)据暨南大学新闻与传播学院27日消息，第三届“金木棉杯”AIGC与计算传播创新大赛决赛近日在位于广州的暨南大学番禺校区举行。本届大赛吸引全国约120所高校学生参赛，共收到参赛作品505份，1022人次参赛。</description>
+<pubDate>Sun, 27 Dec 2026 18:07:50 +0800</pubDate>
+</item>
+<item><title>百余名摩托车手竞逐云南安宁 矿山赛道考验控车硬功夫</title><link>https://www.chinanews.com.cn/ty/2026/12-27/10755617.shtml</link><description>
+　　中新网昆明12月27日电 (王迪)12月26日至27日，第十届安宁八街大黑山摩托车矿山越野赛在云南省昆明市安宁市八街街道举行。来自全国各地的174名车手齐聚大黑山，在这条由采矿留下的原生地貌构成的赛道上展开竞速。</description>
+<pubDate>Sun, 27 Dec 2026 18:07:26 +0800</pubDate>
+</item>
+<item><title>传统文化如何“创生”？第十三届时代记忆大会研讨非遗传承新路</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755615.shtml</link><description>
+　　中新网天津12月27日电 (记者 周亚强)26日，正在此间举行的2026第十三届时代记忆大会上，来自全国各地的专家学者、非遗技艺传承人及各界嘉宾围绕传承红色基因、人文经济提质、非遗文旅融合、深耕民间外交，以及文化赋能新质生产力等议题展开研讨。</description>
+<pubDate>Sun, 27 Dec 2026 18:07:18 +0800</pubDate>
+</item>
+<item><title>2026年黑龙江“冷水鱼·冬捕季”启幕</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755614.shtml</link><description>
+　　中新网哈尔滨12月27日电(记者 王妮娜)12月27日，2026年黑龙江“冷水鱼·冬捕季”系列活动在大庆市杜尔伯特蒙古族自治县连环湖畔启幕，活动将历时60天，持续到2027年2月24日。</description>
+<pubDate>Sun, 27 Dec 2026 18:06:58 +0800</pubDate>
+</item>
+<item><title>2026第九届江苏人工智能大会在盐城开幕 推动人工智能产业高质量发展</title><link>https://www.chinanews.com.cn/cj/2026/12-27/10755611.shtml</link><description>
+　　中新网盐城12月27日电(记者 谷华)27日上午，以“开放·融合·机遇”为主题的2026第九届江苏人工智能大会暨盐城人工智能场景发布会在盐城开幕。</description>
+<pubDate>Sun, 27 Dec 2026 18:06:22 +0800</pubDate>
+</item>
+<item><title>2026上海10公里精英赛鸣枪开跑</title><link>https://www.chinanews.com.cn/ty/2026/12-27/10755613.shtml</link><description>
+　　中新网上海12月27日电(缪璐 杨海燕)2026安世半导体(中国)上海10公里精英赛27日鸣枪开跑。两个月前，受台风“蔷琵”影响，这场世界田联金标赛事被迫延期，于是本来带着“上马热身”标签的赛事，在今年成了上马系列赛的“压轴赛”。</description>
+<pubDate>Sun, 27 Dec 2026 18:06:18 +0800</pubDate>
+</item>
+<item><title>“和光同尘——卢江枫绘画作品展”在京开幕</title><link>https://www.chinanews.com.cn/cul/2026/12-27/10755616.shtml</link><description>
+　　中新网北京12月27日电 (记者 高凯)由清华大学美术学院绘画系主办的“和光同尘——卢江枫绘画作品展”日前在北京798一九空间开幕。展览展出清华大学美术学院博士研究生卢江枫创作的42幅绘画作品，被认为呈现出其围绕中西文化交融与综合材料绘画当代语言的探索收获。</description>
+<pubDate>Sun, 27 Dec 2026 18:03:22 +0800</pubDate>
+</item>
+<item><title>粤港澳青少年齐聚佛山“以球会友”</title><link>https://www.chinanews.com.cn/dwq/2026/12-27/10755610.shtml</link><description>
+　　中新网佛山12月27日电 (记者 张璐)记者27日获悉，2026粤港澳大湾区青少年篮球交流赛及训练营在佛山顺德举行，吸引了来自广东省15个地市及香港、澳门地区的青少年参加。</description>
+<pubDate>Sun, 27 Dec 2026 18:02:16 +0800</pubDate>
+</item>
+<item><title>【中新画报】一组影像，回望港澳2026前行足迹</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1215003.shtml</link><description>
+
+2026年3月22日，鸭脷洲洪圣传统文化节在香港鸭脷洲洪圣广场举行。这一传统节庆源于鸭脷洲居民每年农历二月举办的洪圣诞庆祝活动，已于2014年被列入首份《香港非物质文化遗产清单》。图为现场举行“龙舟拜庙”民俗仪式。中新网记者 李志华 摄
+
+2026年3月29日，“2026澳门国际幻彩大巡游”在澳门大三巴牌坊前开幕，多支海内外表演队伍穿梭于澳门历史城区，展现澳门作为海上丝绸之路交汇处的独特城市魅力。图为来自土耳其的“e猫表情包笑团”。中新网记者 郑嘉伟 摄
+
+2026年7月1日，香港特区政府在香港会议展览中心举办酒会，庆祝香港回归祖国29周年。图为酒会上，首位来自香港的航天员黎家盈通过视频送上祝福，并在空间站展示香港特别行政区区旗。中新网记者 张祥毅 摄
+
+2026年7月3日，正在香港开展系列开放参观和文化交流活动的中国人民解放军海军导弹驱逐舰南宁舰、导弹护卫舰衡阳舰组成的海军舰艇编队，在昂船洲军营面向香港青少年开放参观。中新网记者 张祥毅 摄
+
+2026年7月9日，立讯精密、珞石机器人、齐云山食品等7只新股在香港交易所集体挂牌上市，刷新今年香港交易所单日IPO数量之最。图为7家企业的上市敲钟仪式。中新网记者 张祥毅 摄
+
+2026年7月16日凌晨，众多球迷在香港百年老字号茶楼莲香楼，边喝早茶，边观看2026年美加墨世界杯半决赛阿根廷与英格兰的比赛直播。不少香港商家在本届世界杯期间延长营业时间，收获观赛消费红利。图为一名阿根廷队球迷庆祝进球。中新网记者 张祥毅 摄
+
+2026年9月9日，由香港特区政府和香港贸易发展局合办的第11届“一带一路”高峰论坛在香港会议展览中心举行。图为观展女士与“张雪机车”展区合影。中新网记者 李志华 摄
+
+2026年9月16日，香港特区行政长官李家超在特区立法会公布《香港特别行政区经济和社会发展第一个五年规划(2026—2030年)》(香港第一个五年规划)及《行政长官2026年施政报告》(施政报告)。图为李家超公布两份文件后，走出立法会。中新网记者 张祥毅 摄
+
+2026年9月20日，“湾区升明月”2026大湾区电影音乐晚会在澳门银河综艺馆举行。晚会由电影频道节目中心、澳门特区政府文化局、紫荆文化集团、凤凰卫视主办，以“我们一家”为主题，讲述中华儿女的共同文化记忆。图为晚会现场。中新网记者 陈永诺 摄
+
+2026年10月1日晚，香港举办2026年国庆烟花汇演，庆祝中华人民共和国成立77周年。31888枚烟花在维多利亚港夜空绽放，持续约23分钟。图为璀璨烟花与维港两岸夜景交织辉映。中新网记者 李志华 摄
+
+2026年10月12日，港深之间最重要的24小时客运陆路口岸皇岗口岸在“改版升级”后正式开通运行。该口岸实施“一地两检”安排及“合作查验、一次放行”的通关模式，总建筑面积达68.97万平方米，是全国规模最大的单体口岸建筑，也是全球最大的陆路口岸综合体。图为深圳民众观看皇岗口岸的升旗仪式。中新网记者 张祥毅 摄
+
+2026年12月8日，穆斯塔法·贝拉夫(右一，Mustapha Berraf)在香港当选新一届国家及地区奥委会协会(简称“国际奥协”)主席。当天，第28届国际奥协全体代表大会在香港亚洲国际博览馆举行。中新网记者 陈永诺 摄
+
+2026年12月12日，在香港举行的2026年世界乒乓球职业大联盟(WTT)香港总决赛混双决赛中，中国组合王楚钦/孙颖莎以3比1战胜中国台北组合林昀儒/郑怡静，夺得冠军。图为王楚钦/孙颖莎(前)在比赛中回球。中新网记者 陈永诺 摄
+
+2026年12月18日，美国网红“甲亢哥”(IShowSpeed)再度到访香港。他登上传统中式帆船“张保仔号”，畅游维多利亚港；还在九龙寨城公园参观“九龙城寨光影之旅”电影场景展。2025年4月，“甲亢哥”曾游览香港太平山顶等地。图为“甲亢哥”(前排 右二)在中环码头一带了解香港特色民俗文化。中新网记者 李志华 摄</description>
+<pubDate>Sun, 27 Dec 2026 17:45:48 +0800</pubDate>
+</item>
+<item><title>追着那道多彩的光——文明交流互鉴摄影纪实</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214995.shtml</link><description></description>
+<pubDate>Sun, 27 Dec 2026 17:18:44 +0800</pubDate>
+</item>
+<item><title>中央军委表彰全军装备保障先进单位和先进个人</title><link>https://www.chinanews.com.cn/gn/2026/12-27/10755607.shtml</link><description>
+　　新华社北京12月27日电 中央军委日前印发《关于表彰全军装备保障先进单位和先进个人的通报》，对10个先进单位、20名先进个人予以表彰。</description>
+<pubDate>Sun, 27 Dec 2026 17:14:55 +0800</pubDate>
+</item>
+<item><title>昊邦医药集团：把“植物王国”变成医药宝库</title><link>https://www.chinanews.com.cn/txy/2026/12-27/10755606.shtml</link><description>
+　　中新网昆明12月27日电 题：昊邦医药集团：把“植物王国”变成医药宝库</description>
+<pubDate>Sun, 27 Dec 2026 17:14:39 +0800</pubDate>
+</item>
+<item><title>乌苏里江畔“热雪”沸腾 黑龙江饶河县中俄冰雪户外运动嘉年华开幕</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755605.shtml</link><description>
+　　中新网双鸭山12月27日电 (田德雨 安贺)12月27日，黑龙江双鸭山饶河县中俄冰雪户外运动嘉年华开幕式在四排赫哲风情旅游景区天鹅广场举办。</description>
+<pubDate>Sun, 27 Dec 2026 17:13:43 +0800</pubDate>
+</item>
+<item><title>“中国故事”AI影创产业高峰对话将在杭州举行</title><link>https://www.chinanews.com.cn/cul/2026/12-27/10755604.shtml</link><description>
+　　中新网杭州12月27日电(曹丹)当生成式人工智能从“工具箱”变成“基础设施”，影视工业的门槛被一再拉低，“讲好中国故事”也随之打开新的想象空间。</description>
+<pubDate>Sun, 27 Dec 2026 17:13:39 +0800</pubDate>
+</item>
+<item><title>气温骤降警惕！心梗为啥总挑冬夜下手？</title><link>https://www.chinanews.com.cn/jk/2026/12-27/10755609.shtml</link><description>
+　　冬季是心血管疾病的高发期，很多人觉得心梗是突如其来的意外，但其实风险早已潜伏多年，只是很多人并未放在心上，日积月累，最终在某一刻彻底发作。</description>
+<pubDate>Sun, 27 Dec 2026 17:13:15 +0800</pubDate>
+</item>
+<item><title>“话说月季”对话沙龙举办  学者研讨种业创新与全产业链升级</title><link>https://www.chinanews.com.cn/sh/2026/12-27/10755603.shtml</link><description>
+　　中新网北京12月27日电 (记者 张素)“花店里被称作‘玫瑰’的鲜切花，在植物学上其实是现代月季。”中国农业大学国家级创新团队首席高俊平教授近日在一场沙龙上作主题报告时说。</description>
+<pubDate>Sun, 27 Dec 2026 17:11:55 +0800</pubDate>
+</item>
+<item><title>第四届济南国际双年展把田野“搬”进展馆 邀公众感知自然与社会</title><link>https://www.chinanews.com.cn/cul/2026/12-27/10755602.shtml</link><description>
+　　中新网济南12月27日电 (记者 赵晓)用传统土布手工缝绣的九曲黄河，以缤纷彩纸雕刻而成的“剪纸宇宙”，自带冰融音效、反映气候变暖的“艺术档案”……12月27日，第四届济南国际双年展百人探展团暨策展人见面会在山东美术馆举办，媒体记者和博主达人沉浸式探展，被各类兼具艺术性、趣味性、互动感的展品所吸引。</description>
+<pubDate>Sun, 27 Dec 2026 17:11:01 +0800</pubDate>
+</item>
+<item><title>全国近2000名户外运动爱好者齐聚粤北翁源竞逐山地徒步赛</title><link>https://www.chinanews.com.cn/ty/2026/12-27/10755600.shtml</link><description>
+　　中新网韶关12月27日电 (记者 王坚)来自粤港澳大湾区等全国各地的近2000名户外运动爱好者27日走进粤北韶关翁源，在当地东华山参加山地徒步赛。</description>
+<pubDate>Sun, 27 Dec 2026 17:09:58 +0800</pubDate>
+</item>
+<item><title>商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问</title><link>https://www.chinanews.com.cn/cj/2026/12-27/10755608.shtml</link><description>
+　　中新网12月27日电 据商务部网站消息，商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问。</description>
+<pubDate>Sun, 27 Dec 2026 17:08:34 +0800</pubDate>
+</item>
+<item><title>习言道｜习近平：“病树”该拔就拔、该伐就伐</title><link>https://www.chinanews.com.cn/gn/2026/12-27/10755587.shtml</link><description>
+
+　　中新网12月27日电 题：(中国共产党的KPI)习近平：“病树”该拔就拔、该伐就伐</description>
+<pubDate>Sun, 27 Dec 2026 17:08:26 +0800</pubDate>
+</item>
+<item><title>为健康中国建设贡献中医力量</title><link>https://www.chinanews.com.cn/jk/2026/12-27/10755593.shtml</link><description>
+　　记者 武少民 白剑峰</description>
+<pubDate>Sun, 27 Dec 2026 17:07:36 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
