@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>银川至巴彦浩特铁路通车 两地50分钟可达</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10756015.shtml</link><description>
+　　中新网阿拉善12月28日电 (记者 杨迪 李爱平)12月28日，国内首条时速200公里客运单线铁路——银川至巴彦浩特铁路(下称“银巴铁路”)建成通车。</description>
+<pubDate>Mon, 28 Dec 2026 17:08:19 +0800</pubDate>
+</item>
+<item><title>李强出席澜沧江－湄公河合作第五次领导人会议</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215094.shtml</link><description></description>
+<pubDate>Mon, 28 Dec 2026 17:07:36 +0800</pubDate>
+</item>
+<item><title>以“证券知识培训”为名荐股非法经营数额超5亿元，廖某强获刑8年</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10756014.shtml</link><description>
+　　中新网北京12月28日电(记者 高萌)12月28日，最高人民法院发布一批维护金融安全专题指导性案例。其中，在廖某强非法经营案中，廖某强以“教育培训”为名行“荐股投资”之实，情节特别严重，被依法以非法经营罪论处，获刑8年，并处罚金人民币1亿元。</description>
+<pubDate>Mon, 28 Dec 2026 17:06:37 +0800</pubDate>
+</item>
+<item><title>一片雪花撬动万亿产业 中国“冰雪经济”正热</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10756085.shtml</link><description>
+　　入冬以来，全国多地持续打造新场景、新业态，带动冰雪旅游持续升温。从“冰天雪地”到“金山银山”，曾经的“冷资源”正被不断盘活，成为激发冬日消费活力的“热引擎”。</description>
+<pubDate>Mon, 28 Dec 2026 17:06:15 +0800</pubDate>
+</item>
+<item><title>“时机耐人寻味” 美国为何对古巴发动打击？</title><link>https://www.chinanews.com.cn/gj/2026/12-28/10756083.shtml</link><description>
+　　中新网12月28日电 综合报道，当地时间28日，美国总统特朗普发文称，美国军方已对古巴发动精确打击。美国为何对古巴发动打击？</description>
+<pubDate>Mon, 28 Dec 2026 17:06:01 +0800</pubDate>
+</item>
+<item><title>福建漳州：民生综合体赋能基层治理 社区变化“天差地别”</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10755997.shtml</link><description>
+　　中新网漳州12月28日电 (彭莉芳 陈悦 张金川)午饭过后，漳州市龙海区石码街道后港小区中庭的石板凳上，几位老人围坐着泡茶闲谈。62岁的林秀霞近来是这里的常客，作为2017年入住的拆迁安置居民，她用“天差地别”形容小区今年的变化。</description>
+<pubDate>Mon, 28 Dec 2026 17:04:09 +0800</pubDate>
+</item>
+<item><title>香港故事｜人生在这里“加载”精彩——“老外”视角中的香港吸引力</title><link>https://www.chinanews.com.cn/dwq/2026/12-28/10756077.shtml</link><description>
+　　新华社香港12月27日电#8195;题：人生在这里“加载”精彩——“老外”视角中的香港吸引力</description>
+<pubDate>Mon, 28 Dec 2026 17:03:17 +0800</pubDate>
+</item>
+<item><title>2026年11月全国查处违反中央八项规定精神问题43332起 </title><link>https://www.chinanews.com.cn/gn/2026/12-28/10756079.shtml</link><description>
+　　12月28日，中央纪委国家监委公布了2026年11月全国查处违反中央八项规定精神问题汇总情况。当月，全国共查处违反中央八项规定精神问题43332起，批评教育和处理50471人，其中党纪政务处分35422人，这是连续第159个月公布月报数据。</description>
+<pubDate>Mon, 28 Dec 2026 17:03:09 +0800</pubDate>
+</item>
+<item><title>“赣企通”平台正式上线 江西涉企服务实现“一入口、一站办”</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10755996.shtml</link><description>
+　　中新网南昌12月28日电 (记者 姜涛)江西省“赣企通”平台28日正式上线运行。该平台作为全省统一的涉企服务总入口、总平台，整合“办事、政策、服务、互动”四大核心板块及多个特色专区，推动涉企服务从分散办理向统筹集约、从企业跑腿向数据跑路转变。</description>
+<pubDate>Mon, 28 Dec 2026 17:02:49 +0800</pubDate>
+</item>
+<item><title>云南高铁开通十周年：运送旅客超3.2亿人次</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10755992.shtml</link><description>
+　　中新网昆明12月28日电 (记者 缪超)据中国铁路昆明局集团有限公司消息，自2016年12月28日沪昆高铁、南昆客专全线开通运营以来，截至目前云南已开通高铁十周年，高铁累计运送旅客超3.2亿人次。</description>
+<pubDate>Mon, 28 Dec 2026 17:02:31 +0800</pubDate>
+</item>
+<item><title>点赞经贸实力、点赞文化魅力、点赞开放活力——2026，世界这样好评中国</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10756075.shtml</link><description>
+　　2026年，来自全球的目光，持续聚焦中国。</description>
+<pubDate>Mon, 28 Dec 2026 17:01:59 +0800</pubDate>
+</item>
+<item><title>特朗普称美国战机向古巴投下32枚导弹</title><link>https://www.chinanews.com.cn/gj/2026/12-28/10756078.shtml</link><description>
+　　新华社华盛顿12月28日电#8195;美国总统特朗普28日说，美国国务卿鲁比奥正在与古巴官员进行对话。</description>
+<pubDate>Mon, 28 Dec 2026 17:01:33 +0800</pubDate>
+</item>
+<item><title>享惠再升级 闽企深耕东盟外贸更便利——中国-东盟自贸区3.0版升级议定书正式生效</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-28/10756076.shtml</link><description>
+　　12月3日，在厦门海关所属东渡海关的监管下，一批价值168万元印尼进口的半精制卡拉胶顺利通关放行，该批货物凭优惠原产地证书享受关税减让15.2万元。中国—东盟自贸区3.0版升级议定书(以下简称升级议定书)自本月正式生效实施，越来越多的企业对升级议定书带来的正向激励充满了期待。</description>
+<pubDate>Mon, 28 Dec 2026 16:59:33 +0800</pubDate>
+</item>
+<item><title>财政部、税务总局明确契税有关事项</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10756061.shtml</link><description>
+　　中新网12月28日电 据财政部网站消息，财政部、税务总局发布《关于明确契税有关事项的公告》。</description>
+<pubDate>Mon, 28 Dec 2026 16:59:31 +0800</pubDate>
+</item>
+<item><title>明年起我国将调整部分商品关税税率税目</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10756053.shtml</link><description>
+　　中新网12月28日电 据财政部网站消息，国务院关税税则委员会发布《2027年关税调整方案》(以下简称《方案》)。《方案》深入贯彻党的二十大和二十届历次全会精神，完整准确全面贯彻新发展理念，加快构建新发展格局，坚持稳中求进工作总基调，统筹国内国际两个大局，统筹发展和安全，通过科学调整进口关税税率、优化税目设置，继续实施协定税率、特惠税率，支持加快现代化产业体系建设，切实保障和改善民生，扩大优质商品供给，推进百年变局下高水平对外开放，着力推动高质量发展。《方案》将自2027年1月1日起实施。</description>
+<pubDate>Mon, 28 Dec 2026 16:59:21 +0800</pubDate>
+</item>
+<item><title>每一个平凡的日子，都值得书写</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10756029.shtml</link><description>
+　　你有没有想过，那些看起来再普通不过的日子，其实也值得被记录？</description>
+<pubDate>Mon, 28 Dec 2026 16:57:33 +0800</pubDate>
+</item>
+<item><title>日月谈：一个“通”字，道出两岸同胞美好愿望</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10756072.shtml</link><description>
+　　2026海峡两岸年度汉字评选结果近日出炉，“通”字获逾139万票，以最高票当选。一个“通”字，抒发了两岸同胞要和平、要发展、要交流、要合作的共同心声，承载着两岸同胞希望加强沟通往来、增进相互了解、实现互利共荣的美好愿望，可谓一字千钧。</description>
+<pubDate>Mon, 28 Dec 2026 16:56:47 +0800</pubDate>
+</item>
+<item><title>特朗普称预计不会进一步打击古巴</title><link>https://www.chinanews.com.cn/gj/2026/12-28/10756074.shtml</link><description>
+　　新华社华盛顿12月28日电#8195;在美军打击古巴军事设施后，美国总统特朗普28日说，预计不会对古巴实施进一步打击。</description>
+<pubDate>Mon, 28 Dec 2026 16:56:43 +0800</pubDate>
+</item>
+<item><title>玉溪抚仙湖畔人鸥同乐 邂逅冬日暖阳</title><link>https://www.chinanews.com.cn/tp/2026/12-28/10756043.shtml</link><description>
+
+12月28日，云南玉溪澄江市气温回升，众多游客来到抚仙湖畔喂鸥赏景，感受七彩云南的冬日暖阳。中新社记者 刘冉阳 摄
+
+12月28日，云南玉溪澄江市气温回升，众多游客来到抚仙湖畔喂鸥赏景，感受七彩云南的冬日暖阳。中新社记者 刘冉阳 摄
+
+12月28日，云南玉溪澄江市气温回升，众多游客来到抚仙湖畔喂鸥赏景，感受七彩云南的冬日暖阳。中新社记者 刘冉阳 摄
+
+12月28日，云南玉溪澄江市气温回升，众多游客来到抚仙湖畔喂鸥赏景，感受七彩云南的冬日暖阳。中新社记者 刘冉阳 摄
+
+12月28日，云南玉溪澄江市气温回升，众多游客来到抚仙湖畔喂鸥赏景，感受七彩云南的冬日暖阳。中新社记者 刘冉阳 摄
+
+12月28日，云南玉溪澄江市气温回升，众多游客来到抚仙湖畔喂鸥赏景，感受七彩云南的冬日暖阳。中新社记者 刘冉阳 摄</description>
+<pubDate>Mon, 28 Dec 2026 16:56:41 +0800</pubDate>
+</item>
+<item><title>相向而行，读懂世界眼中的中国（望海楼）</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10756067.shtml</link><description>
+　　行李箱是不少旅客的随身伙伴。岁末回望2026年，中国持续推进高水平对外开放，不断深化国际合作，中外人员往来日益密切。人潮涌动中，一只只行李箱随着旅客来往穿梭。箱中装着什么，能照见一段行程，也勾勒出世界对中国发展的关注。从三只行李箱出发，我们可以观察世界眼中的中国。</description>
+<pubDate>Mon, 28 Dec 2026 16:55:53 +0800</pubDate>
+</item>
+<item><title>青海检察机关依法对杜海民涉嫌受贿案提起公诉</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10756042.shtml</link><description>
+　　中新网12月28日电 据最高检网站消息，日前，青海省公安厅原党委委员、副厅长杜海民(副厅级)涉嫌受贿罪一案，由青海省监察委员会调查终结，移送检察机关审查起诉。经青海省人民检察院交办，由西宁市人民检察院依法向西宁市中级人民法院提起公诉。案件正在进一步办理中。</description>
+<pubDate>Mon, 28 Dec 2026 16:55:47 +0800</pubDate>
+</item>
+<item><title>贵州检察机关依法对吴道明涉嫌受贿案提起公诉</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10756039.shtml</link><description>
+　　中新网12月28日电 据最高检网站消息，日前，贵州省监狱管理局原党委委员、副局长，贵州黔新企业集团有限公司原总经理吴道明(副厅级)涉嫌受贿罪一案，由贵州省监察委员会调查终结，移送检察机关审查起诉。经贵州省人民检察院指定管辖，由铜仁市人民检察院依法向铜仁市中级人民法院提起公诉。案件正在进一步办理中。</description>
+<pubDate>Mon, 28 Dec 2026 16:55:35 +0800</pubDate>
+</item>
+<item><title>贵州检察机关依法对彭显华涉嫌受贿案提起公诉</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10756037.shtml</link><description>
+　　中新网12月28日电 据最高检网站消息，日前，贵州省发展和改革委员会原党组成员、副主任，贵州省粮食和物资储备局原党组书记、局长彭显华(副厅级)涉嫌受贿罪一案，由贵州省监察委员会调查终结，移送检察机关审查起诉。经贵州省人民检察院指定管辖，由毕节市人民检察院依法向毕节市中级人民法院提起公诉。案件正在进一步办理中。</description>
+<pubDate>Mon, 28 Dec 2026 16:55:25 +0800</pubDate>
+</item>
+<item><title>湖南省应急管理厅原党委书记、厅长李大剑被“双开”</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10756032.shtml</link><description>
+　　中新网12月28日电 据湖南省纪委监委消息：经湖南省委批准，湖南省纪委监委对湖南省应急管理厅原党委书记、厅长李大剑严重违纪违法问题进行了立案审查调查。</description>
+<pubDate>Mon, 28 Dec 2026 16:55:15 +0800</pubDate>
+</item>
+<item><title>山东检察机关依法对徐景颜涉嫌受贿、滥用职权案提起公诉</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10756036.shtml</link><description>
+　　中新网12月28日电 据最高检网站消息，日前，山东省政府原参事徐景颜(正厅级)涉嫌受贿罪、滥用职权罪一案，由山东省监察委员会调查终结，移送检察机关审查起诉。经山东省人民检察院指定管辖，由烟台市人民检察院依法向烟台市中级人民法院提起公诉。案件正在进一步办理中。</description>
+<pubDate>Mon, 28 Dec 2026 16:55:05 +0800</pubDate>
+</item>
+<item><title>市场监管总局部署开展元旦、春节期间食品安全“你点我检”活动</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10756030.shtml</link><description>
+　　中新网12月28日电 据市场监管总局网站消息，2027年元旦、春节将至，节令食品生产销售迎来高峰。为强化食品安全社会共治，市场监管总局在全国范围部署开展以“年货点检 消费更安心”为主题的食品安全“你点我检”活动。</description>
+<pubDate>Mon, 28 Dec 2026 16:54:57 +0800</pubDate>
+</item>
+<item><title>我国建成700多个美丽河湖 清水绿岸加快走进百姓生活</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10756045.shtml</link><description>
+　　记者近日从生态环境部获悉，我国已累计建成美丽河湖700多个，清水绿岸正加快走进百姓生活。</description>
+<pubDate>Mon, 28 Dec 2026 16:54:03 +0800</pubDate>
+</item>
+<item><title>我国黑土地质量有效提升</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10756063.shtml</link><description>
+
+视频：我国黑土地质量有效提升来源：央视新闻</description>
+<pubDate>Mon, 28 Dec 2026 16:52:36 +0800</pubDate>
+</item>
+<item><title>共启金色新十年，共绘合作新图景，桂林峰会走向“澜湄合作2.0”</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-28/10756060.shtml</link><description>
+　　【环球时报报道 记者 郝爽言 冯帆】澜沧江—湄公河合作第五次领导人会议于12月27日至29日在广西桂林举行。据中国外交部发言人郭嘉昆此前介绍，中国国务院总理李强和泰国总理阿努廷将共同主持会议，柬埔寨首相洪玛奈、老挝总理沙伦赛、缅甸总统敏昂莱、越南总理黎明兴将应邀与会。澜湄合作第五次领导人会议将以“共启金色新十年，共绘合作新图景”为主题，总结成果经验，共商合作大计，加快推进“澜湄合作2.0”建设。越南新闻网站“VietNamNet”27日报道称，此次会议标志着澜湄合作进入第二个十年，预计将确立长期战略方向，并在未来十年为区域合作注入新的动力。在全球和区域发生深刻变化的背景下，各国面临着相互交织的发展机遇和挑战，澜湄合作第五次领导人会议具有特殊的意义。</description>
+<pubDate>Mon, 28 Dec 2026 16:51:30 +0800</pubDate>
+</item>
+<item><title>特朗普称美对古巴发动打击后，鲁比奥正与古巴对话</title><link>https://www.chinanews.com.cn/gj/2026/12-28/10756065.shtml</link><description>
+　　中新网12月28日电 据美媒报道，美国总统特朗普28日对福克斯新闻频道说，在美国对古巴发动“精确打击”后，美国国务卿鲁比奥“正与古巴对话”。</description>
+<pubDate>Mon, 28 Dec 2026 16:51:04 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
