@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>刑事诉讼法修正草案二审 完善刑事诉讼程序总体要求的规定</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10755781.shtml</link><description>
+　　中新网北京12月28日电  (记者 谢雁冰  周昕)刑事诉讼法修正草案28日提请十四届全国人大常委会会议二次审议。修正草案二审稿进一步完善刑事诉讼程序总体要求的规定。</description>
+<pubDate>Mon, 28 Dec 2026 09:47:43 +0800</pubDate>
+</item>
+<item><title>中国冰雪旅游三号线七台河首推仪式举行</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10755763.shtml</link><description>
+　　中新网七台河12月28日电(赵宇航 侯玉奇)27日，黑龙江省七台河市第九届“冠军传奇·冰雪嘉年华”、第二届“冰超”联赛启动暨中国冰雪旅游三号线七台河首推仪式在湖滨广场举行。鸡西、七台河、双鸭山、鹤岗四市联合发布“鸡七双鹤”冰雪旅游线路，合力打造黑龙江“四小龙”区域文旅品牌。</description>
+<pubDate>Mon, 28 Dec 2026 09:43:59 +0800</pubDate>
+</item>
+<item><title>中俄最大界湖兴凯湖开启冬捕作业</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10755759.shtml</link><description>
+　　中新网鸡西12月28日电 (张方洲 郝明亮 韩雪)随着气温持续下降，中俄最大界湖兴凯湖于27日6时迎来冬季捕捞，本轮冬捕周期约两个月。</description>
+<pubDate>Mon, 28 Dec 2026 09:43:37 +0800</pubDate>
+</item>
+<item><title>线上“精装修”，线下“毛坯房”——“幽灵外卖”新变种调查</title><link>https://www.chinanews.com.cn/fz/2026/12-28/10755771.shtml</link><description>
+　　◆2026年6月，网络餐饮新规施行，外卖行业迈入全链条、穿透式严管新阶段。然而，新规落地半年，曾经游走在灰色地带的“幽灵外卖”并未销声匿迹，反而在利益驱使下衍生出新变种。</description>
+<pubDate>Mon, 28 Dec 2026 09:40:33 +0800</pubDate>
+</item>
+<item><title>被称为“沉默的肝脏杀手”，这种食物不能这样吃！</title><link>https://www.chinanews.com.cn/jk/2026/12-28/10755758.shtml</link><description>
+　　能造成不可逆的肝损伤，被称为“沉默的肝脏杀手”，这种食物不能这样吃！</description>
+<pubDate>Mon, 28 Dec 2026 09:37:45 +0800</pubDate>
+</item>
+<item><title>金融法草案三审 进一步规范金融产品营销行为</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10755765.shtml</link><description>
+　　中新网北京12月28日电 (记者 谢雁冰 周昕 郭超凯)金融法草案28日提请十四届全国人大常委会第二十六次会议三次审议。草案三审稿进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度。</description>
+<pubDate>Mon, 28 Dec 2026 09:32:20 +0800</pubDate>
+</item>
+<item><title>国有资产法草案三审 明确加强境外国有资产管理</title><link>https://www.chinanews.com.cn/gn/2026/12-28/10755762.shtml</link><description>
+　　中新网北京12月28日电  (记者 谢雁冰  周昕)国有资产法草案28日提请十四届全国人大常委会第二十六次会议三次审议。草案三审稿明确，国家加强境外国有资产管理。</description>
+<pubDate>Mon, 28 Dec 2026 09:27:40 +0800</pubDate>
+</item>
+<item><title>这一年，我们看到了“中国人能飞”的许多种可能</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10755761.shtml</link><description>
+　　2026年，哪些流行语“戳”中你的心？哪些新生活、新创意成为年轻人的潮流？我们记录这些热词、这些选择，目光不只停留在青年追逐的风尚本身，更想看见：宏大的时代叙事，如何落到普通人的脚下，化作一次又一次具体、鲜活、勇敢的出发。</description>
+<pubDate>Mon, 28 Dec 2026 09:25:58 +0800</pubDate>
+</item>
+<item><title>京沪高铁首次开行一站直达列车</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10755757.shtml</link><description>
+　　新华社权威快报 | 京沪高铁首次开行一站直达列车</description>
+<pubDate>Mon, 28 Dec 2026 09:23:10 +0800</pubDate>
+</item>
+<item><title>年轻人“为回忆买单”，撬动内需新空间</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10755754.shtml</link><description>
+　　近日举行的中央经济工作会议，提出做好明年经济工作要把握好的若干重大问题，排在首位的是“培育和激发内需潜力”。会议提出，“要整体优化扩大内需政策，推动消费扩容提质”，并对实施零售业创新提升工程、加快培育体验消费等消费增长点作出重要部署。当前，我国居民消费需求日益呈现多元化、个性化和品质化特征，文化因素在促进消费结构升级、培育新型消费和拓展消费场景中的作用不断强化。充分挖掘文化资源的经济价值，推动文化与消费深度融合，成为丰富优质消费供给、释放内需潜力的重要途径。</description>
+<pubDate>Mon, 28 Dec 2026 09:19:19 +0800</pubDate>
+</item>
+<item><title>前11个月全国社会物流总额352.6万亿元 同比增长4.7%</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10755752.shtml</link><description>
+　　中国物流与采购联合会今天(28日)发布今年1—11月物流运行数据。前11个月，物流需求规模继续扩大，需求结构转换提速，新动能拉动作用进一步增强。</description>
+<pubDate>Mon, 28 Dec 2026 09:12:47 +0800</pubDate>
+</item>
+<item><title>产业和就业当算“一本账”（人民时评）</title><link>https://www.chinanews.com.cn/ll/2026/12-28/10755751.shtml</link><description>
+　　产业向哪里延伸，岗位供给就谋划在哪里；岗位需要什么本领，人才培养就教什么；人流动到哪里，权益保障就跟到哪里</description>
+<pubDate>Mon, 28 Dec 2026 09:09:57 +0800</pubDate>
+</item>
+<item><title>化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺</title><link>https://www.chinanews.com.cn/gj/2026/12-28/10755750.shtml</link><description>
+　　化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺｜国际早察</description>
+<pubDate>Mon, 28 Dec 2026 09:07:29 +0800</pubDate>
+</item>
+<item><title>立己达人，赋能全球发展的合作力</title><link>https://www.chinanews.com.cn/ll/2026/12-28/10755749.shtml</link><description>
+　　立己达人，赋能全球发展的合作力(和音)</description>
+<pubDate>Mon, 28 Dec 2026 09:05:37 +0800</pubDate>
+</item>
+<item><title>两万余人居住的保护区，如何成为候鸟天堂</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10755748.shtml</link><description>
+　　两万余人居住的保护区，如何成为候鸟天堂</description>
+<pubDate>Mon, 28 Dec 2026 09:01:14 +0800</pubDate>
+</item>
+<item><title>格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”</title><link>https://www.chinanews.com.cn/gj/2026/12-28/10755747.shtml</link><description>
+　　中新网12月28日电 据丹麦《政治报》当地时间27日报道，在格陵兰岛归属问题引发的紧张局势期间，格陵兰岛自治政府总理延斯-弗雷德里克·尼尔森曾四次拒绝美国总统特朗普的通话请求。</description>
+<pubDate>Mon, 28 Dec 2026 08:49:24 +0800</pubDate>
+</item>
+<item><title>居家可治 阿尔茨海默病治疗有新突破</title><link>https://www.chinanews.com.cn/jk/2026/12-28/10755745.shtml</link><description>
+　　阿尔茨海默病进展隐匿，目前无法治愈或逆转病程。近日，一种治疗早期阿尔茨海默病的皮下注射药物开出全国首张处方，为早期患者带来更便捷的治疗新选择。</description>
+<pubDate>Mon, 28 Dec 2026 08:37:31 +0800</pubDate>
+</item>
+<item><title>一款新药获批上市，首发挂网价是如何确定的？</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10755744.shtml</link><description>
+　　新药上市价格如何定</description>
+<pubDate>Mon, 28 Dec 2026 08:33:05 +0800</pubDate>
+</item>
+<item><title>中东部气温回升昼夜温差加大 新疆西藏等地警惕较强降雪</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10755743.shtml</link><description>
+　　中国天气网讯 今明天(12月28日至29日)，我国中东部大部地区以晴为主，气温逐步回升，仅在新疆、西藏等部分地区有较强降雪。受静稳天气影响，华北、黄淮等地能见度转差。低能见度、道路湿滑天气出行需注意交通安全，气温回升昼夜温差加大，注意调整着装谨防感冒。</description>
+<pubDate>Mon, 28 Dec 2026 08:30:16 +0800</pubDate>
+</item>
+<item><title>【香港故事·我的2026】46岁横渡港澳 方力申的人生下半场</title><link>http://www.chinanews.com.cn/ga/shipin/cns/2026/12-28/news1079112.shtml</link><description>
+　　46岁的香港艺人方力申，在2026年收获了不少关注。今年他不仅在香港红馆开起个人演唱会；更通过一次横渡港澳的慈善长途泳，让大众关注到他在公益方面的努力。回顾这一年，他说自己迈入了人生的下半场，横渡港澳过程中的种种艰辛与成就，让他更坚定了以游泳做慈善的道路，并希望在未来能够一直坚持下去。(记者 温孟馨 周圣昀）</description>
+<pubDate>Mon, 28 Dec 2026 08:28:30 +0800</pubDate>
+</item>
+<item><title>冷热皆宜、长短可选！元旦旅游市场持续升温</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10755740.shtml</link><description>
+　　2027年元旦假期临近，旅游市场持续升温。北上赏冰雪、南下享暖阳，短途周边游、演唱会跨年等多元需求集中释放，勾勒出一幅“冷热皆宜、长短可选”的假日消费图景。</description>
+<pubDate>Mon, 28 Dec 2026 08:25:14 +0800</pubDate>
+</item>
+<item><title>多部门研究部署，2027年要做这些事！</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10755739.shtml</link><description>
+　　近期，多部门召开工作会议，深入贯彻落实中央经济工作会议决策部署，其中对2027年重点任务进行研究部署。这些要点值得关注↓</description>
+<pubDate>Mon, 28 Dec 2026 08:24:18 +0800</pubDate>
+</item>
+<item><title>未来三天全国大部天气晴好 31日起寒潮影响中东部大部</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10755738.shtml</link><description>
+　　中新网12月28日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆、西藏、黑龙江、吉林等地降雪较强。预计28日至29日，新疆西部、西藏西部和南部多降雪，高海拔山区局地有大暴雪，关注强降雪对交通、农牧业、生产生活、旅游等的影响。关注31日起中东部地区冷空气过程。</description>
+<pubDate>Mon, 28 Dec 2026 08:21:34 +0800</pubDate>
+</item>
+<item><title>给大家提个醒：天气再冷，也记得开窗通风！</title><link>https://www.chinanews.com.cn/life/2026/12-28/10755737.shtml</link><description>
+入冬之后</description>
+<pubDate>Mon, 28 Dec 2026 07:59:10 +0800</pubDate>
+</item>
+<item><title>一人感染全家都可能中招！这4个习惯赶快改</title><link>https://www.chinanews.com.cn/jk/2026/12-28/10755736.shtml</link><description>
+12月27日</description>
+<pubDate>Mon, 28 Dec 2026 07:56:10 +0800</pubDate>
+</item>
+<item><title>AI会取代老师吗？</title><link>https://www.chinanews.com.cn/edu/2026/12-28/10755735.shtml</link><description>
+　　智能辅导、智慧课堂、自适应学习……AI正在搭建各种场景渠道，与各个阶段的教育实践深度融合。一方面，AI给教育现代化带来了崭新气象；另一方面，“教师被取代”“学校消失论”等讨论不绝于耳，不免令人忧虑。浪潮之下，我们应该拥抱什么？又应该警惕什么？对此，中国科学院院士、北京大学计算机学院教授梅宏谈了他的看法。</description>
+<pubDate>Mon, 28 Dec 2026 07:53:00 +0800</pubDate>
+</item>
+<item><title>金价大幅回落，水贝柜台前人挤人！商户：忙到没空吃饭</title><link>https://www.chinanews.com.cn/cj/2026/12-28/10755734.shtml</link><description>
+　　广东深圳水贝市场是我国最大的黄金珠宝集散地。元旦、春节双节临近，婚庆、礼赠等需求集中释放，叠加金价从高位回落，金饰柜台前人气旺盛。有商户表示，忙起来时早餐和午餐都没时间吃。</description>
+<pubDate>Mon, 28 Dec 2026 07:50:18 +0800</pubDate>
+</item>
+<item><title>法国巴黎巴诗威百货公司经营170年后关门歇业</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215018.shtml</link><description></description>
+<pubDate>Mon, 28 Dec 2026 07:49:44 +0800</pubDate>
+</item>
+<item><title>最近的新爱好：在人社局上技能培训班（免费）</title><link>https://www.chinanews.com.cn/sh/2026/12-28/10755732.shtml</link><description>
+过去</description>
+<pubDate>Mon, 28 Dec 2026 07:48:54 +0800</pubDate>
+</item>
+<item><title>新疆克州：护边员和民警一起扎根高原 驻守边关</title><link>http://www.chinanews.com.cn/shipin/cns-d/2026/12-28/news1079111.shtml</link><description>
+　　在海拔4500米的新疆克州苏巴什边境派出所木孜库伦边境警务站，一代代柯尔克孜族、塔吉克族护边员和民警一起扎根高原，接力驻守边关。帕米尔盘羊、北山羊、秃鹫赤狐等国家重点保护野生动物与这座边境警务站朝夕相处，繁衍生息。(张杰 制作 刘鹏 视频来源 新疆出入境边防检查总站克州边境管理支队苏巴什边境派出所）</description>
+<pubDate>Mon, 28 Dec 2026 07:46:30 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
