@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>中国-东盟人工智能教育合作迎新窗口期</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756469.shtml</link><description>
+　　中新网北京12月29日电 (记者 刘文文)中国-东盟自贸区3.0版升级议定书于2026年12月1日正式生效，2027年则被确定为“中国-东盟人工智能合作年”。一个侧重制度型开放，一个聚焦人工智能应用，两个时间节点前后衔接，把中国-东盟人工智能合作推入新的窗口期。</description>
+<pubDate>Tue, 29 Dec 2026 11:23:39 +0800</pubDate>
+</item>
+<item><title>传承优秀传统文化 涵养优良家风家教——民进吉林省直工委举办“开明家庭教育指导”专题报告会</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756471.shtml</link><description>
+
+　　12月25日，民进吉林省直工委举办“开明家庭教育指导”专题报告会，民进吉林省委会专职副主委张景元，民进吉林省直工委主委王洪义，副主委袁立平、王昆，以及省直150余名会员参加报告会，会议由王昆主持。</description>
+<pubDate>Tue, 29 Dec 2026 11:23:29 +0800</pubDate>
+</item>
+<item><title>广东多举措抓好烟花爆竹安全监管</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756460.shtml</link><description>
+　　中新网广州12月29日电 (记者 王坚)据广东省应急管理厅29日消息，岁末年初各类安全风险交织叠加，历来是烟花爆竹事故高发、非法违法多发时段，广东省安委会28日举行专题会议，分析全省岁末年初烟花爆竹安全监管形势，指出各地各部门要深刻认识抓好烟花爆竹安全监管的极端重要性，以“时时放心不下”的责任感，强化责任担当，守牢安全底线。</description>
+<pubDate>Tue, 29 Dec 2026 11:22:59 +0800</pubDate>
+</item>
+<item><title>高铁入滇10年 3.2亿人次见证变迁</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756475.shtml</link><description>
+　　2016年12月28日，沪昆高铁、南昆客专通车运营，云南正式接入全国高铁网、迈入高铁时代。2026年12月28日，云南高铁迎来通车运营10周年的日子。</description>
+<pubDate>Tue, 29 Dec 2026 11:22:07 +0800</pubDate>
+</item>
+<item><title>云岭动态第七十二期</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756468.shtml</link><description>
+　　1.12月29日，第三届“一带一路”老-中合作论坛在老挝首都万象举行，玉溪市以论坛“中国主宾市”身份举办专场城市推介会。</description>
+<pubDate>Tue, 29 Dec 2026 11:21:13 +0800</pubDate>
+</item>
+<item><title>“跨年寒潮”蓄势待发 中国中东部大部将现大风降温天气</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756467.shtml</link><description>
+　　中新社北京12月29日电 (记者 陈溯)记者12月29日从中国气象局获悉，12月31日起，新一轮寒潮天气将影响中国，中东部大部地区将出现大风降温天气。</description>
+<pubDate>Tue, 29 Dec 2026 11:21:03 +0800</pubDate>
+</item>
+<item><title>云南乡土文化能人相聚抚仙湖畔同台献艺展风采</title><link>https://www.chinanews.com.cn/tp/2026/12-29/10756440.shtml</link><description>
+
+12月28日晚，滇乡潮匠·我就是“民星”——“乐起云南”云南乡土文化能人文艺汇演在云南玉溪澄江市抚仙湖畔开演。来自昆明、昭通、曲靖和玉溪的百余名乡土文化能人、非遗代表性传承人和基层民间文艺团队登台献艺。中新社记者 刘冉阳 摄
+
+12月28日晚，滇乡潮匠·我就是“民星”——“乐起云南”云南乡土文化能人文艺汇演在云南玉溪澄江市抚仙湖畔开演。来自昆明、昭通、曲靖和玉溪的百余名乡土文化能人、非遗代表性传承人和基层民间文艺团队登台献艺。中新社记者 刘冉阳 摄
+
+12月28日晚，滇乡潮匠·我就是“民星”——“乐起云南”云南乡土文化能人文艺汇演在云南玉溪澄江市抚仙湖畔开演。来自昆明、昭通、曲靖和玉溪的百余名乡土文化能人、非遗代表性传承人和基层民间文艺团队登台献艺。中新社记者 刘冉阳 摄
+
+12月28日晚，滇乡潮匠·我就是“民星”——“乐起云南”云南乡土文化能人文艺汇演在云南玉溪澄江市抚仙湖畔开演。来自昆明、昭通、曲靖和玉溪的百余名乡土文化能人、非遗代表性传承人和基层民间文艺团队登台献艺。中新社记者 刘冉阳 摄
+
+12月28日晚，滇乡潮匠·我就是“民星”——“乐起云南”云南乡土文化能人文艺汇演在云南玉溪澄江市抚仙湖畔开演。来自昆明、昭通、曲靖和玉溪的百余名乡土文化能人、非遗代表性传承人和基层民间文艺团队登台献艺。中新社记者 刘冉阳 摄
+
+12月28日晚，滇乡潮匠·我就是“民星”——“乐起云南”云南乡土文化能人文艺汇演在云南玉溪澄江市抚仙湖畔开演。来自昆明、昭通、曲靖和玉溪的百余名乡土文化能人、非遗代表性传承人和基层民间文艺团队登台献艺。中新社记者 刘冉阳 摄
+
+12月28日晚，滇乡潮匠·我就是“民星”——“乐起云南”云南乡土文化能人文艺汇演在云南玉溪澄江市抚仙湖畔开演。来自昆明、昭通、曲靖和玉溪的百余名乡土文化能人、非遗代表性传承人和基层民间文艺团队登台献艺。中新社记者 刘冉阳 摄
+
+12月28日晚，滇乡潮匠·我就是“民星”——“乐起云南”云南乡土文化能人文艺汇演在云南玉溪澄江市抚仙湖畔开演。来自昆明、昭通、曲靖和玉溪的百余名乡土文化能人、非遗代表性传承人和基层民间文艺团队登台献艺。中新社记者 刘冉阳 摄</description>
+<pubDate>Tue, 29 Dec 2026 11:19:50 +0800</pubDate>
+</item>
+<item><title>大连市长海县召开党外代表人士座谈交流会</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756461.shtml</link><description>
+　　12月25日，长海县委统战部召开专题会议向党外人士传达学习中共二十届五中全会精神，并组织全县党外代表人士就“如何解放思想，拥抱大桥时代”进行座谈交流。县委常委、统战部部长邹红锦，县政协副主席程瑶参加会议。</description>
+<pubDate>Tue, 29 Dec 2026 11:16:56 +0800</pubDate>
+</item>
+<item><title>大连市统一战线理论研究会（大连外国语大学）研究基地正式成立</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756464.shtml</link><description>
+　　12月25日，大连市统一战线理论研究会(大连外国语大学)研究基地成立大会在大连外国语大学举办。校党委副书记苏健致辞，大连市委统战部副部长王明亮参加会议并讲话，校党委常委、党委统战部部长李辉主持会议。全市统战理论专家、研究会会员及该校师生代表参会。</description>
+<pubDate>Tue, 29 Dec 2026 11:16:50 +0800</pubDate>
+</item>
+<item><title>多国民众抗议美国对古巴军事行动</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215145.shtml</link><description></description>
+<pubDate>Tue, 29 Dec 2026 11:15:16 +0800</pubDate>
+</item>
+<item><title>聚焦业务平台、数据管理 两项物流数字化国家标准发布</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756462.shtml</link><description>
+　　记者今天了解到，市场监管总局近日批准发布《物流企业数字化 第2部分：业务平台要求》《物流企业数字化 第3部分：数据管理要求》两项国家标准，将自2027年6月1日起正式实施。</description>
+<pubDate>Tue, 29 Dec 2026 11:14:48 +0800</pubDate>
+</item>
+<item><title>【中新画报】2026，年度流行词照进现实</title><link>http://www.chinanews.com.cn/shipin/2026/12-29/news1079217.shtml</link><description>
+　　2026年，“中国人能飞”“闪身步”“大结果”“夯爆了”等在网络上爆火。一个个流行词，串联起一整年的网络记忆，一次次刷屏，我们共同经历、见证的时刻，成为网络热度之外真实可感的瞬间。</description>
+<pubDate>Tue, 29 Dec 2026 11:09:55 +0800</pubDate>
+</item>
+<item><title>这3个“睡大觉”误区，小心让你越睡越累</title><link>https://www.chinanews.com.cn/jk/2026/12-29/10756458.shtml</link><description>
+　　“黄金睡眠时长”真不是8小时</description>
+<pubDate>Tue, 29 Dec 2026 11:02:49 +0800</pubDate>
+</item>
+<item><title>同饮一江水，命运紧相连：澜湄合作的10年答卷</title><link>https://www.chinanews.com.cn/gn/2026/12-29/10756438.shtml</link><description>
+　　在老挝北部琅勃拉邦省哈克村，村民们如今最习以为常的一个动作，是走到家门口的集中取水点，拧开水龙头，看清澈的自来水哗哗流出。就在几年前，旱季缺水、水质浑浊还是困扰全村人的“心头病”。随着澜湄合作专项基金支持的农村供水示范项目建成投用，哈克村不仅告别了肩挑背扛取水的历史，村民们还借着稳定的水源发展起庭院种植与小规模养殖，村容村貌焕然一新。</description>
+<pubDate>Tue, 29 Dec 2026 11:01:23 +0800</pubDate>
+</item>
+<item><title>重庆沙坪坝张治中旧居获民革中央命名民革党史教育基地</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756457.shtml</link><description>
+　　近日，民革中央印发文件，决定命名重庆市沙坪坝区张治中旧居为民革党史教育基地。</description>
+<pubDate>Tue, 29 Dec 2026 10:59:37 +0800</pubDate>
+</item>
+<item><title>退烧后又发热，不一定是流感“反复”，专家提醒</title><link>https://www.chinanews.com.cn/jk/2026/12-29/10756456.shtml</link><description>
+　　退烧后又发热，不一定是流感“反复”</description>
+<pubDate>Tue, 29 Dec 2026 10:55:47 +0800</pubDate>
+</item>
+<item><title>广东·翁源兰花促销大会：兰韵迎新促产销</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756455.shtml</link><description>
+　　中新网韶关12月29日电 (记者 王坚)海内外兰友、采购客商、行业专家28日齐聚广东韶关，在2026广东·翁源兰花促销大会上，赏精品兰、看新品首发、谈产销合作，一场集展示展销、商贸对接、文化体验于一体的兰花盛会如约而至。</description>
+<pubDate>Tue, 29 Dec 2026 10:54:05 +0800</pubDate>
+</item>
+<item><title>中国生物产业大会2026生物制造创新创业大赛在广州举行</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756454.shtml</link><description>
+　　中新网广州12月29日电 (记者 张璐)记者29日获悉，“中国生物产业大会2026生物制造创新创业大赛”总决赛近日在广州举办。</description>
+<pubDate>Tue, 29 Dec 2026 10:52:39 +0800</pubDate>
+</item>
+<item><title>中餐非遗保护传承高层论坛在扬州举行 聚焦“传承、育人与产业”</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756453.shtml</link><description>
+　　中新网扬州12月29日电 (崔佳明 徐珊珊)12月29日，由扬州大学主办的“中餐非遗时代的文化传承、人才培养与产业发展”高层论坛在江苏扬州举行。扬州市委常委、宣传部部长蔡颖蔚在开幕式上表示，中餐非物质文化遗产保护传承，扬州有深厚的历史底蕴，也有重要责任。</description>
+<pubDate>Tue, 29 Dec 2026 10:52:07 +0800</pubDate>
+</item>
+<item><title>嵩山上的“气象哨兵”</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756450.shtml</link><description>
+　　中新网郑州12月29日电 题：嵩山上的“气象哨兵”</description>
+<pubDate>Tue, 29 Dec 2026 10:47:50 +0800</pubDate>
+</item>
+<item><title>2026赛季中国足球女子职业联赛颁奖典礼在沈阳举行</title><link>https://www.chinanews.com.cn/ty/2026/12-29/10756449.shtml</link><description>
+　　中新网沈阳12月29日电 (记者 于海洋)2026赛季中国足球女子职业联赛颁奖典礼28日晚在沈阳举行。现场颁发女超、女甲两级联赛年度个人与集体奖项。</description>
+<pubDate>Tue, 29 Dec 2026 10:46:22 +0800</pubDate>
+</item>
+<item><title>中国电信集团云网运营部原副总经理许洪接受审查调查</title><link>https://www.chinanews.com.cn/gn/2026/12-29/10756451.shtml</link><description>
+　　中新网12月29日电 据中央纪委国家监委驻中国电信纪检监察组、内蒙古自治区纪委监委消息：中国电信集团云网运营部原副总经理许洪涉嫌严重违纪违法，目前正接受中央纪委国家监委驻中国电信纪检监察组纪律审查和内蒙古自治区呼伦贝尔市监察委员会监察调查。</description>
+<pubDate>Tue, 29 Dec 2026 10:45:58 +0800</pubDate>
+</item>
+<item><title>体验消费“火”到仓库里？“淘瓷”成为年轻人的新乐趣</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756452.shtml</link><description>
+　　近日，捡瓷、拼豆等体验式消费在社交平台持续升温，从线上讨论火到线下卖场。</description>
+<pubDate>Tue, 29 Dec 2026 10:44:56 +0800</pubDate>
+</item>
+<item><title>“坚持以上率下”的科学内涵、价值意义与实践要求</title><link>https://www.chinanews.com.cn/ll/2026/12-29/10756441.shtml</link><description>
+　　【学习贯彻党的二十届五中全会精神】</description>
+<pubDate>Tue, 29 Dec 2026 10:42:00 +0800</pubDate>
+</item>
+<item><title>盐碱地里何以长出“世界最佳”？解码三亚博后村的振兴之路</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756444.shtml</link><description>
+　　中新网三亚12月29日电 题：盐碱地里何以长出“世界最佳”？解码三亚博后村的振兴路</description>
+<pubDate>Tue, 29 Dec 2026 10:37:34 +0800</pubDate>
+</item>
+<item><title>涉及电动自行车、童车等领域 35家实验室3C指定资格被注销</title><link>https://www.chinanews.com.cn/gn/2026/12-29/10756443.shtml</link><description>
+　　中新网12月29日电 据国家市场监督管理总局网站消息，近期，为深入实施强制性产品认证(CCC认证)守底线专项行动，市场监管总局对电动自行车、电线电缆、照明电器、玩具、童车类产品等5种CCC认证领域指定实验室组织开展了能力核查，覆盖指定实验室115家、指定资格172项。</description>
+<pubDate>Tue, 29 Dec 2026 10:35:00 +0800</pubDate>
+</item>
+<item><title>聚焦商标民事纠纷等法律适用问题 最高法发布司法解释</title><link>https://www.chinanews.com.cn/fz/2026/12-29/10756436.shtml</link><description>
+　　中新网12月29日电 据最高人民法院微信公众号消息，29日，最高人民法院发布《最高人民法院关于适用〈中华人民共和国商标法〉时间效力的若干规定》(法释〔2026〕22号)。该司法解释于2026年12月21日由最高人民法院审判委员会第1990次全体会议审议通过，自2027年1月1日起施行。</description>
+<pubDate>Tue, 29 Dec 2026 10:33:15 +0800</pubDate>
+</item>
+<item><title>违规收集个人信息、窗口乱跳转……41款APP及SDK被通报</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756433.shtml</link><description>
+　　中新网12月29日电 据“工信微报”微信公众号消息，工业和信息化部信息通信管理局29日发布关于侵害用户权益行为的APP(SDK)通报。</description>
+<pubDate>Tue, 29 Dec 2026 10:31:35 +0800</pubDate>
+</item>
+<item><title>河南省南阳市委原副书记、市政府原市长路红卫被“双开”</title><link>https://www.chinanews.com.cn/gn/2026/12-29/10756423.shtml</link><description>
+　　中新网12月29日电 据河南省纪委监委消息：经中共河南省委批准，河南省纪委监委对河南省南阳市委原副书记、市政府原市长路红卫严重违纪违法问题进行了立案审查调查。</description>
+<pubDate>Tue, 29 Dec 2026 10:30:07 +0800</pubDate>
+</item>
+<item><title>超半数美国人反对军事打击古巴，民众在白宫外举行抗议集会</title><link>https://www.chinanews.com.cn/gj/2026/12-29/10756427.shtml</link><description>
+　　中新网12月29日电 综合外媒报道，当地时间12月28日晚间，在美国对古巴发动军事打击后，抗议者聚集在美国白宫外的拉斐特公园，举行集会抗议美国对古巴动武。</description>
+<pubDate>Tue, 29 Dec 2026 10:27:47 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
