@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>特写：当青春遇见AI，县域如何作答？</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756830.shtml</link><description>
+　　中新网温州12月29日电(傅飞扬 蔡甜甜)“以前总觉得，世界那么大，我想去看看；现在才发现，脚下这片热土，就有很多值得探索的地方。”近日，在浙江温州乐清市政务服务中心“魔鱼空间”，温州理工学院电子与电气工程学院大一学生陈如涵感慨道。</description>
+<pubDate>Tue, 29 Dec 2026 19:53:05 +0800</pubDate>
+</item>
+<item><title>四川成都：汇聚法务力量 畅通涉侨权益保障渠道</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756831.shtml</link><description>
+　　中新网成都12月29日电 (韩金雨)为汇聚法务专业力量，进一步畅通涉侨权益保障渠道，凝聚侨心、汇集侨智、发挥侨力，为成都高质量发展注入坚实侨界法治动能，29日，“法润天府侨心 共绘‘十五五’”助力成都高质量发展侨务交流活动在四川天府新区举行。</description>
+<pubDate>Tue, 29 Dec 2026 19:52:29 +0800</pubDate>
+</item>
+<item><title>天津国资国企前11月增加值、净利润实现双增长</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756808.shtml</link><description>
+　　中新网天津12月29日电 (孙翼飞)记者从天津市政府新闻办29日举行的发布会上获悉，今年1至11月，天津市国资委监管企业实现增加值同比增长1.1%，净利润同比增长1.6%，其中经营类企业净利润实现两位数增速，全员劳动生产率同比增长4.3%，均好于全国平均水平。</description>
+<pubDate>Tue, 29 Dec 2026 19:51:55 +0800</pubDate>
+</item>
+<item><title>第九届全球华语朗诵大赛冰雪文化营在京闭营</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756827.shtml</link><description>
+　　中新网北京12月29日电 (记者 门睿 韩辉)由中国华文教育基金会和北京华文学院联合主办的第九届全球华语朗诵大赛冰雪文化营29日在北京闭营。</description>
+<pubDate>Tue, 29 Dec 2026 19:50:27 +0800</pubDate>
+</item>
+<item><title>美国对古巴动武，金融市场为何反应冷淡</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756775.shtml</link><description>
+　　12月28日，哈瓦那港经历了一个不平静的夜晚。</description>
+<pubDate>Tue, 29 Dec 2026 19:49:57 +0800</pubDate>
+</item>
+<item><title>广东设20亿元“红色金融”专用额度 助老区苏区振兴发展</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756811.shtml</link><description>
+　　中新网广州12月29日电 (记者 许青青)据中国人民银行广东省分行29日介绍，该行在支农支小再贷款项下增设20亿元“红色金融”专用额度，引导地方法人银行加大对老区苏区的金融支持力度。</description>
+<pubDate>Tue, 29 Dec 2026 19:48:38 +0800</pubDate>
+</item>
+<item><title>两代缅籍华裔的中文教育接力</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756806.shtml</link><description>
+　　中新社缅甸仰光12月29日电 题：两代缅籍华裔的中文教育接力</description>
+<pubDate>Tue, 29 Dec 2026 19:48:06 +0800</pubDate>
+</item>
+<item><title>元旦假期深圳口岸日均总出入境量将达106万人次</title><link>https://www.chinanews.com.cn/dwq/2026/12-29/10756813.shtml</link><description>
+　　中新网深圳12月29日电 (记者 索有为)2027年元旦假期将至，深圳边检总站29日发布消息称，2027年元旦假期(2027年1月1日至3日)深圳各口岸将迎来出入境客流高峰，预计深圳各口岸日均出入境人员合计将达106万人次。</description>
+<pubDate>Tue, 29 Dec 2026 19:47:18 +0800</pubDate>
+</item>
+<item><title>山货进城年味浓 辽宁 “品特产 寻年味” 活动在沈阳中街启幕</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756823.shtml</link><description>
+　　中新网沈阳12月29日电 (记者 赵桂华)百年中街张灯结彩，热闹的巡游穿行街巷，琳琅满目的农特产品摆满展台，非物质文化遗产表演、美食品鉴、文旅推介轮番登场。12月29日，辽宁省“品特产 寻年味”农产品消费促进活动暨“山水同源·辽域共兴”沈河区迎新年文旅推介系列活动启幕。</description>
+<pubDate>Tue, 29 Dec 2026 19:46:46 +0800</pubDate>
+</item>
+<item><title>浙江药监“十五五”：安全、发展“双驱动”</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756824.shtml</link><description>
+　　中新网杭州12月29日电(潘沁文)“‘十五五’期间，我们将严格落实最严谨的标准、最严格的监管、最严厉的处罚、最严肃的问责，着力统筹发展和安全，促进高质量发展和高水平安全良性互动。”在29日举行的浙江省“十五五”市场监管现代化规划新闻发布会上，浙江省药品监督管理局副局长周鸿飞回答记者提问时如是表示。</description>
+<pubDate>Tue, 29 Dec 2026 19:46:14 +0800</pubDate>
+</item>
+<item><title>一间老电影院原址重建，牵动“老广”城市记忆</title><link>https://www.chinanews.com.cn/cul/2026/12-29/10756820.shtml</link><description>
+　　中新网广州12月29日电 (程景伟 魏昱含)广州东山电影院影视文化综合体项目29日在越秀区中山二路21号原址开工。该项目总投资估算约2.4亿元，总建筑面积约1.64万平方米，预计2029年完工。</description>
+<pubDate>Tue, 29 Dec 2026 19:45:20 +0800</pubDate>
+</item>
+<item><title>两岸九支合唱团台北同台献艺</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756818.shtml</link><description>
+　　中新网台北12月29日电 2026“新莺出谷·音乐飨宴”近日在台北举行，两岸九支优秀合唱团齐聚台北，以音乐交流情谊，展现青少年艺术风采。</description>
+<pubDate>Tue, 29 Dec 2026 19:44:56 +0800</pubDate>
+</item>
+<item><title>雄安新区“15分钟生活圈”文体场景广泛覆盖</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756810.shtml</link><description>
+　　中新网雄安12月29日电 (李玉素 韩冰)12月29日，河北雄安新区文体事业高质量发展新闻发布会在雄安新区召开。雄安新区党工委委员、宣传网信局局长李华夏表示，新区高标准建设多个大型文体设施，围绕邻里中心、文化活动站、商圈商超等场所布设品牌书店、城市书房等文化空间，常态化开展各类文体活动，“城市—组团—社区”三级公共文化服务体系更加完善，“15分钟生活圈”文体场景广泛覆盖。</description>
+<pubDate>Tue, 29 Dec 2026 19:44:30 +0800</pubDate>
+</item>
+<item><title>探访浙江海宁“无声”烧饼摊：“一只烧饼”温暖冬日</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756809.shtml</link><description>
+　　中新网嘉兴12月29日电(傅飞扬 杨平平 应妮杰)冬日时节，浙江嘉兴海宁市街头新开的一家“无声”烧饼摊火了，回头客一波接着一波。</description>
+<pubDate>Tue, 29 Dec 2026 19:44:00 +0800</pubDate>
+</item>
+<item><title>河北阜城：冬日嫁接西瓜苗 集约育苗助增收</title><link>https://www.chinanews.com.cn/tp/2026/12-29/10756822.shtml</link><description>
+
+12月29日，河北省衡水市阜城县漫河镇的一处育苗大棚里的瓜苗。阜城县西瓜种植历史可追溯至清雍正年间，目前该县西瓜种植面积约6万亩，依托“合作社＋基地＋农户”模式推行集约化育苗，每年育苗5400余万株、产值4000余万元。崔贤飞 摄
+
+12月29日，河北省衡水市阜城县漫河镇的一处育苗大棚，务工人员正在嫁接西瓜苗。阜城县西瓜种植历史可追溯至清雍正年间，目前该县西瓜种植面积约6万亩，依托“合作社＋基地＋农户”模式推行集约化育苗，每年育苗5400余万株、产值4000余万元。崔贤飞 摄      
+
+12月29日，河北省衡水市阜城县漫河镇的一处育苗大棚里的瓜苗。阜城县西瓜种植历史可追溯至清雍正年间，目前该县西瓜种植面积约6万亩，依托“合作社＋基地＋农户”模式推行集约化育苗，每年育苗5400余万株、产值4000余万元。崔贤飞 摄  
+
+12月29日，河北省衡水市阜城县漫河镇的一处育苗大棚，农户正在给瓜苗喷水。阜城县西瓜种植历史可追溯至清雍正年间，目前该县西瓜种植面积约6万亩，依托“合作社＋基地＋农户”模式推行集约化育苗，每年育苗5400余万株、产值4000余万元。崔贤飞 摄
+
+12月29日，河北省衡水市阜城县漫河镇的一处育苗大棚，农户查看瓜苗长势。阜城县西瓜种植历史可追溯至清雍正年间，目前该县西瓜种植面积约6万亩，依托“合作社＋基地＋农户”模式推行集约化育苗，每年育苗5400余万株、产值4000余万元。崔贤飞 摄</description>
+<pubDate>Tue, 29 Dec 2026 19:43:18 +0800</pubDate>
+</item>
+<item><title>（年终特稿）海外设备排队来华“问诊” 中国维修服务拓新赛道</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756816.shtml</link><description>
+　　中新社北京12月29日电 (邸子瀛)2026年临近尾声，中国制造的产品畅销全球之际，海外设备也在排队来华检修。为故障设备“把脉开方”，正成为中国深度融入全球产业链的新景象。</description>
+<pubDate>Tue, 29 Dec 2026 19:42:40 +0800</pubDate>
+</item>
+<item><title>广州港货物吞吐量突破7亿吨 商品汽车出口超120万辆</title><link>https://www.chinanews.com.cn/tp/2026/12-29/10756789.shtml</link><description>
+
+图为汽车滚装码头内等待装船出口的商品汽车。中新社记者 陈骥旻 摄  
+
+图为汽车滚装码头内等待装船出口的商品汽车。中新社记者 陈骥旻 摄  
+
+图为汽车滚装码头内等待装船出口的商品汽车。中新社记者 陈骥旻 摄  
+
+图为出口的商品汽车驶入大型滚装船舶。中新社记者 陈骥旻 摄  </description>
+<pubDate>Tue, 29 Dec 2026 19:37:16 +0800</pubDate>
+</item>
+<item><title>东西问丨专访中亚三记者：如何用影像增进贵州与中亚人文交流？</title><link>https://www.chinanews.com.cn/dxw/2026/12-29/10756797.shtml</link><description>
+　　作者 曾琪男</description>
+<pubDate>Tue, 29 Dec 2026 19:33:12 +0800</pubDate>
+</item>
+<item><title>“榕台同心·工创未来”榕台职工2027年迎新交流活动在福州举行</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756801.shtml</link><description>
+　　中新网福州12月29日电 (郑江洛)29日，由福州市总工会指导、两岸职工(福州)会客厅主办的“榕台同心·工创未来”榕台职工2027年迎新交流活动在福州举行，50名两岸职工欢聚一堂，共迎新年。</description>
+<pubDate>Tue, 29 Dec 2026 19:22:41 +0800</pubDate>
+</item>
+<item><title>美国袭击古巴，就凭几张“航模”照片？</title><link>https://www.chinanews.com.cn/gj/2026/12-29/10756802.shtml</link><description>
+　　中新网12月29日电(记者 刁炜)《纽约时报》称，在28日举行的新闻发布会上，美国总统特朗普为袭击古巴的军事行动辩护，却没有向外界提供多少细节。当被问及古巴武器来源，前者回应“不关你的事”。</description>
+<pubDate>Tue, 29 Dec 2026 19:22:35 +0800</pubDate>
+</item>
+<item><title>吉乌两国落实边界协议  逾千人获新国籍</title><link>https://www.chinanews.com.cn/gj/2026/12-29/10756785.shtml</link><description>
+　　中新社阿斯塔纳12月29日电 据吉尔吉斯斯坦卡巴尔国家通讯社29日消息，随着吉尔吉斯斯坦与乌兹别克斯坦两国边界协议逐步落实，两个由乌方划归吉方的村庄共有逾千名居民获得吉尔吉斯斯坦国籍。</description>
+<pubDate>Tue, 29 Dec 2026 19:22:13 +0800</pubDate>
+</item>
+<item><title>国内首艘LNG动力沥青运输船在扬州成功试航</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756803.shtml</link><description>
+　　中新网扬州12月29日电 (陈菊琴 袁安安)29日，扬州海事部门通报，国内首艘LNG动力沥青运输船“宝盈68”轮近日在仪征捷水道完成航行操作试验，安全回靠江苏圣淘沙船业有限公司码头。该轮试航成功，填补了我国绿色环保沥青船建造领域空白。</description>
+<pubDate>Tue, 29 Dec 2026 19:21:47 +0800</pubDate>
+</item>
+<item><title>潮起之江“绿意”涌动 浙江绿色低碳转型有何“秘诀”？</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756799.shtml</link><description>
+　　中新网杭州12月29日电(周健)冬日暖阳，浙江温岭经济开发区的厂房屋顶上，成片光伏板铺展延伸。绿电在这里“诞生”，顺着“绿色专线”到达同在一个园区的利欧集团浙江泵业有限公司车间。“国际绿色贸易门槛抬升，绿电有绿证支撑，可追溯、可核验，是我们企业开拓海外市场的刚需。”公司生产总监颜灵强说。</description>
+<pubDate>Tue, 29 Dec 2026 19:20:49 +0800</pubDate>
+</item>
+<item><title>北京地铁既有线加装工程首台扶梯在大望路站正式投用</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215192.shtml</link><description>
+</description>
+<pubDate>Tue, 29 Dec 2026 19:19:43 +0800</pubDate>
+</item>
+<item><title>北京冰雪季迎来台湾民众参访交流热潮</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756795.shtml</link><description>
+　　中新网北京12月29日电 岁末寒冬，北京冰雪季大幕拉开。12月以来，已有三百余名台湾民众来到北京，看城市发展、赏北国风光、叙同胞情谊。</description>
+<pubDate>Tue, 29 Dec 2026 19:18:41 +0800</pubDate>
+</item>
+<item><title>一年来北京市人大代表共提出建议1045件 均依法按期办结</title><link>https://www.chinanews.com.cn/gn/2026/12-29/10756793.shtml</link><description>
+　　中新网北京12月29日电(记者  陈杭)一年来，北京市人大代表依照法定程序共提出建议1045件。截至目前，所有建议均依法按期办结并答复代表。北京市人大常委会优化培育生成，推动建议内容质量不断提升，同时深化专项督办效能，推动建议工作与立法监督贯通融合。</description>
+<pubDate>Tue, 29 Dec 2026 19:18:09 +0800</pubDate>
+</item>
+<item><title>广东2027年汛期或提前 前汛期降水将偏多</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756790.shtml</link><description>
+　　中新网广州12月29日电 (记者 王坚)据广东省应急管理厅29日消息，受超强厄尔尼诺事件影响，2027年全省汛期或提前，前汛期降水偏多，“龙舟水”汛情偏重。</description>
+<pubDate>Tue, 29 Dec 2026 19:17:51 +0800</pubDate>
+</item>
+<item><title>丽江激活冬季旅居市场 联合滇川7地共推“大香格里拉环线文旅线路”</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756794.shtml</link><description>
+　　中新网丽江12月29日电(贝文)12月29日，“冬沐暖阳游丽江”2026冬季康养旅居永胜推广体验活动暨大香格里拉文旅线路发布会在云南省丽江市永胜县举行。该市以金沙江干热河谷的“冬日暖阳”激活冬季旅居市场，并联合滇川两省7州市，推出串联起雪山圣境、河谷暖阳等资源的“大香格里拉环线文旅线路”。</description>
+<pubDate>Tue, 29 Dec 2026 19:16:38 +0800</pubDate>
+</item>
+<item><title>香港玛丽医院新临床大楼明年1月启用 增设直升机停机坪</title><link>https://www.chinanews.com.cn/dwq/2026/12-29/10756792.shtml</link><description>
+　　中新网香港12月29日电 (记者 邱兆翔)香港玛丽医院29日宣布，将于2027年1月11日起分阶段将临床服务迁入临床大楼1(下称“新大楼”)。楼内设有急诊室、血液透析中心、成人及儿童深切治疗部等，并配有多台先进治疗设备，可大幅提升危急病人抢救效率。</description>
+<pubDate>Tue, 29 Dec 2026 19:14:50 +0800</pubDate>
+</item>
+<item><title>福建试点进口台湾家用电器及微型计算机产品认证结果采信便利化</title><link>https://www.chinanews.com.cn/gn/2026/12-29/10756784.shtml</link><description>
+　　中新社福州12月29日电 (记者 闫旭)记者从29日于福州举行的新闻发布会上获悉，福建试点实施进口台湾家用电器及微型计算机产品认证结果采信便利化措施，支持台湾企业在平潭综合实验区对台小额商品交易市场销售优势产品。</description>
+<pubDate>Tue, 29 Dec 2026 19:13:28 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
