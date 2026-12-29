@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>这样的“保险”很有风险！警惕几类骗局→</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756954.shtml</link><description>
+　　今日，中国保险行业协会发布关于警惕冒用保险机构及从业人员名义开展非法金融活动的风险提示。</description>
+<pubDate>Wed, 30 Dec 2026 01:40:01 +0800</pubDate>
+</item>
+<item><title>美国AI公司Anthropic遭全球开发者社区抵制</title><link>https://www.chinanews.com.cn/gj/2026/12-30/10756953.shtml</link><description>
+　　近期，美国人工智能公司Anthropic遭遇了一场来自全球开发者社区的抵制。据第三方统计，截至12月28日，在全球知名的一家代码托管平台上，已有超过1.7万个公开代码仓库采用MITNC许可协议。Anthropic及其研发的大模型Claude为何引发了众多开发者抵制？</description>
+<pubDate>Wed, 30 Dec 2026 01:36:50 +0800</pubDate>
+</item>
+<item><title>隔了150公里，斗了67年：美国古巴这对老冤家，怎么又到了悬崖边？</title><link>https://www.chinanews.com.cn/gj/2026/12-30/10756952.shtml</link><description>
+　　离天堂太远，离美国太近。</description>
+<pubDate>Wed, 30 Dec 2026 01:27:28 +0800</pubDate>
+</item>
+<item><title>距今约2700年 我国最早古琴实物修复后首次亮相</title><link>https://www.chinanews.com.cn/cul/2026/12-30/10756951.shtml</link><description>
+　　12月29日，我国考古发现年代最早的古琴实物——旁晨琴完成保护修复，正式亮相湖北省博物馆“大音希声——湖北出土周代曾、楚古琴”展。旁晨琴2016年出土于湖北枣阳，年代为春秋早期，距今约2700年，历经多年修复后首次对公众展出。</description>
+<pubDate>Wed, 30 Dec 2026 00:41:05 +0800</pubDate>
+</item>
+<item><title>“好好吃饭”！饭碗里的新变化：吃饱、吃好、吃放心</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756950.shtml</link><description>
+　　光明网讯中央农村工作会议明确提出“要着力保障粮食等重要农产品稳定供给，统筹保数量、保多样、保质量，做好农资保供稳价，切实抓好农业防灾减灾。”</description>
+<pubDate>Wed, 30 Dec 2026 00:38:41 +0800</pubDate>
+</item>
+<item><title>新华解码｜促发展、惠民生，解读2027年关税调整方案</title><link>https://www.chinanews.com.cn/gn/2026/12-30/10756949.shtml</link><description>
+　　新华社北京12月28日电 题：促发展、惠民生，解读2027年关税调整方案</description>
+<pubDate>Wed, 30 Dec 2026 00:35:55 +0800</pubDate>
+</item>
+<item><title>细节里有温度 2026我们这样走过</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10756948.shtml</link><description>
+　　财经老王丨细节里有温度 2026我们这样走过</description>
+<pubDate>Wed, 30 Dec 2026 00:34:04 +0800</pubDate>
+</item>
+<item><title>企业利润增长14.8%，电子行业利润翻番</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10756947.shtml</link><description>
+　　1至11月，规模以上工业企业利润同比增长14.8%；营业收入利润率为5.68%，同比提高0.41个百分点……国家统计局最新数据显示，前11月，我国工业生产平稳，新动能加快成长壮大。</description>
+<pubDate>Wed, 30 Dec 2026 00:26:22 +0800</pubDate>
+</item>
+<item><title>今年这些民生政策直达家门口 呵护“一老一小”更暖心</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756946.shtml</link><description>
+　　今年，国家推出一系列针对性举措，用心用情办好民生实事，让“一老一小”得到更细致、更温暖的呵护。</description>
+<pubDate>Wed, 30 Dec 2026 00:23:02 +0800</pubDate>
+</item>
+<item><title>风好正扬帆——2026年澳门“三五”开局年终观察</title><link>https://www.chinanews.com.cn/dwq/2026/12-30/10756945.shtml</link><description>
+　　新华社澳门12月29日电 题：风好正扬帆——2026年澳门“三五”开局年终观察</description>
+<pubDate>Wed, 30 Dec 2026 00:16:59 +0800</pubDate>
+</item>
+<item><title>普京与古巴国家主席通话</title><link>https://www.chinanews.com.cn/gj/2026/12-29/10756944.shtml</link><description>
+　　中新社莫斯科12月29日电  俄罗斯总统普京29日同古巴国家主席迪亚斯-卡内尔通电话，表达了对古巴政府和人民的坚定支持。</description>
+<pubDate>Tue, 29 Dec 2026 23:46:37 +0800</pubDate>
+</item>
+<item><title>述评：“同心共富路”是条什么“路”？</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756943.shtml</link><description>
+　　中新网杭州12月29日电 (钱晨菲)“结伴共富·三名结对”“我们的幸福计划”“千个侨团(企)帮千村”……近年来，一个个品牌项目，勾勒出浙江统一战线助力共同富裕的生动图景。相比于短期资金投入、落地项目数量，更引人思考的是“留给了乡村什么”。</description>
+<pubDate>Tue, 29 Dec 2026 23:37:25 +0800</pubDate>
+</item>
+<item><title>江西企业家畅谈社会责任：以实干护民生 以责任促发展</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756942.shtml</link><description>
+　　中新网南昌12月29日电 题：江西企业家畅谈社会责任：以实干护民生 以责任促发展</description>
+<pubDate>Tue, 29 Dec 2026 23:35:05 +0800</pubDate>
+</item>
+<item><title>贵州“村字号”赛事搭台，非遗“唱”了什么戏？</title><link>https://www.chinanews.com.cn/cul/2026/12-29/10756941.shtml</link><description>
+　　中新网贵阳12月29日电 题：贵州“村字号”赛事搭台，非遗“唱”了什么戏？</description>
+<pubDate>Tue, 29 Dec 2026 23:32:37 +0800</pubDate>
+</item>
+<item><title>（经济观察）“运单”变“信用”，郑州外贸企业“有单不敢接”能否破局？</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756940.shtml</link><description>
+　　中新网郑州12月29日电 (陈贵洋)郑州航空港经济综合实验区(以下简称郑州航空港区)近日在全国首发“丝路通达”“丝路通途”两款物流金融产品，尝试将仓单、运单等真实数据转化为银行授信依据。业内认为，此举瞄准的是通道流量持续走高背后的老问题：不少郑州外贸企业长期“有单不敢接”。</description>
+<pubDate>Tue, 29 Dec 2026 23:31:35 +0800</pubDate>
+</item>
+<item><title>2026中国跨境电商行业蓝皮书在深首发</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756939.shtml</link><description>
+　　中新网深圳12月29日电 (记者 索有为)由深圳市跨境电子商务协会(简称“深跨协”)主办的2027跨境电商行业数据报告大会29日在深圳举行，《2026年中国跨境电商行业蓝皮书》在会上正式首发，同时深跨协发布2027年度战略规划。</description>
+<pubDate>Tue, 29 Dec 2026 23:30:12 +0800</pubDate>
+</item>
+<item><title>评论：C919见证9000万人次，广州白云机场写下开放新刻度</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756937.shtml</link><description>
+　　中新网广州12月29日电 (记者 王华)12月29日14时28分，一架身披大美湾区号涂装的国产大飞机C919，降落在广州白云国际机场(简称：白云机场)，见证该机场年旅客吞吐量首次突破9000万人次的历史性时刻。这个数字，标记着该机场作为国际航空枢纽的热度、中国民航跃升的刻度，也彰显中国高水平开放的吸引力。</description>
+<pubDate>Tue, 29 Dec 2026 23:24:32 +0800</pubDate>
+</item>
+<item><title>宁夏电网统调装机突破1亿千瓦 新能源装机占比超65%</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756938.shtml</link><description>
+　　中新网银川12月29日电 (记者 于晶)12月29日，随着中衡直流配套龙轩第一风电场第三批35.75万千瓦风电机组并入电网，宁夏电网统调装机达到10002万千瓦，历史性突破1亿千瓦。</description>
+<pubDate>Tue, 29 Dec 2026 23:24:26 +0800</pubDate>
+</item>
+<item><title>马来西亚警方查获逾300公斤疑似冰毒</title><link>https://www.chinanews.com.cn/gj/2026/12-29/10756936.shtml</link><description>
+　　中新网吉隆坡12月29日电 马来西亚警方29日说，警方日前在该国北部兰卡威附近海域破获一起涉嫌毒品走私案件，查获306.7公斤疑似冰毒，估值约1534万林吉特(约合2461万元人民币)，并逮捕一名嫌疑人。</description>
+<pubDate>Tue, 29 Dec 2026 23:22:52 +0800</pubDate>
+</item>
+<item><title>世界看南昌，春晚只是一个开场</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756935.shtml</link><description>
+　　中新网南昌12月29日电 (记者 刘占昆)2027年中央广播电视总台春晚分会场落户江西南昌。消息发布后，英雄城人民倍感振奋。这一年恰逢建军百年，春晚分会场与英雄城在同一时间节点相遇，让这场相聚多了一层历史意味。一场全民文化盛宴把聚光灯交给南昌，是对这座城市的关注，也是一次让世界重新认识南昌的机会。</description>
+<pubDate>Tue, 29 Dec 2026 23:21:12 +0800</pubDate>
+</item>
+<item><title>黑龙江发布道路结冰预报 多地将出现结冰或积雪</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756934.shtml</link><description>
+　　中新网哈尔滨12月29日电(记者 王妮娜)黑龙江省气象台29日19时50分发布道路结冰预报：预计12月29日夜间至12月31日白天，受降雪影响，大兴安岭、黑河、伊春、齐齐哈尔大部、大庆北部、绥化、哈尔滨、鹤岗、佳木斯、双鸭山、七台河、鸡西、牡丹江将出现对交通有较大影响的道路结冰或积雪。</description>
+<pubDate>Tue, 29 Dec 2026 23:20:44 +0800</pubDate>
+</item>
+<item><title>广西发现大型木生真菌新种35个</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756933.shtml</link><description>
+　　中新网南宁12月29日电 (曾广宇)广西林业部门29日介绍，广西喀斯特区域大型木生真菌资源科考取得重要进展，广西林科院、北京林业大学联合科考团队两年多时间累计发现并正式发表大型木生真菌新种35个、广西新记录种700余种。此次发现使广西已知大型木生真菌由212种增至900余种。</description>
+<pubDate>Tue, 29 Dec 2026 23:19:24 +0800</pubDate>
+</item>
+<item><title>元旦假期好天气 海南跨年度假热度攀升</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756932.shtml</link><description>
+　　中新网海口12月29日电 (尹瑞芝)29日下午，三亚大东海旅游区的沙滩上，游客三三两两踩着水散步、拍照。2027年元旦将近，海南的“跨年+暖冬度假”已经提前热了起来。</description>
+<pubDate>Tue, 29 Dec 2026 23:18:50 +0800</pubDate>
+</item>
+<item><title>浙江力争2030年专利密集型产业增加值占GDP比重达25%</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756931.shtml</link><description>
+　　中新网杭州12月29日电(蓝伊旎)12月29日，浙江省“十五五”市场监管现代化规划新闻发布会在杭州召开。浙江省市场监管局党委书记、局长谢小云在会上表示，浙江将做强质量、标准、品牌、知识产权等支撑，赋能全球先进制造业基地建设。</description>
+<pubDate>Tue, 29 Dec 2026 23:18:48 +0800</pubDate>
+</item>
+<item><title>未来五年海南自贸港“样板间”怎么建？儋州锚定五大方向</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756930.shtml</link><description>
+　　中新网儋州12月29日电 (陈英清)儋州洋浦是海南自贸港建设的“样板间”。儋州市委宣传部29日举行奋力打造海南自贸港“样板间”新闻发布会介绍，未来五年，儋州将聚焦提升开放能级、建设国际枢纽海港、构建现代化产业体系、厚植绿色低碳发展优势、拓展区域协同发展格局五大重点方向攻坚发力， 以重点领域突破带动自贸港“样板间”全局整体跃升。</description>
+<pubDate>Tue, 29 Dec 2026 23:17:10 +0800</pubDate>
+</item>
+<item><title>活力更足支撑更实 浙江聚力打造营商环境“六景”</title><link>https://www.chinanews.com.cn/cj/2026/12-29/10756929.shtml</link><description>
+　　中新网杭州12月29日电(蓝伊旎)12月29日，浙江省“十五五”市场监管现代化规划新闻发布会在杭州召开，会上介绍了浙江省市场监管“十四五”时期的工作成效和“十五五”时期的目标、路径。</description>
+<pubDate>Tue, 29 Dec 2026 23:16:00 +0800</pubDate>
+</item>
+<item><title>中亚媒体看新疆：冰雪运动架起交流新通道</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756928.shtml</link><description>
+　　中新网乌鲁木齐12月29日电 (袁鹏冲)12月24日至28日，“冰雪新疆·山水相连”中亚媒体新疆行参访团先后走进塔城地区和阿勒泰地区，实地走访口岸、湿地湖区、冰雪场馆、特色加工厂，聚焦向西开放、生态保护、冰雪文旅、农产品加工等领域。在阿勒泰市举办的中国新疆—中亚媒体沙龙上，中外媒体代表围绕冰雪文化合作深入交流，用实地见闻搭建新疆与中亚沟通的传播桥梁。</description>
+<pubDate>Tue, 29 Dec 2026 23:15:33 +0800</pubDate>
+</item>
+<item><title>中医出海只能针灸推拿？毛里求斯给出不一样的答案</title><link>https://www.chinanews.com.cn/txy/2026/12-29/10756927.shtml</link><description>
+　　中新网上海12月29日电 题：中医出海只能针灸推拿？毛里求斯给出不一样的答案</description>
+<pubDate>Tue, 29 Dec 2026 23:13:55 +0800</pubDate>
+</item>
+<item><title>联合国安理会就古巴局势举行紧急会议</title><link>https://www.chinanews.com.cn/gj/2026/12-29/10756926.shtml</link><description>
+　　新华社快讯：联合国安理会29日就古巴局势举行紧急会议。</description>
+<pubDate>Tue, 29 Dec 2026 23:10:53 +0800</pubDate>
+</item>
+<item><title>央地合作余热供暖项目意向协议签约 将落地辽宁锦州</title><link>https://www.chinanews.com.cn/sh/2026/12-29/10756925.shtml</link><description>
+　　中新网辽宁锦州12月29日电 (陶思阅)12月29日，央企与地方国企合作余热供暖项目——国投锦石化零碳热源项目意向协议签约仪式在锦州市举行。</description>
+<pubDate>Tue, 29 Dec 2026 23:09:29 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
