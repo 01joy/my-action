@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>【这个城市有点潮】河北藁城：“中国宫灯第一村”以一抹中国红，照见万家迎新</title><link>https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215209.shtml</link><description></description>
+<pubDate>Wed, 30 Dec 2026 09:01:14 +0800</pubDate>
+</item>
+<item><title>特朗普称鲁比奥正与古巴代表谈判</title><link>https://www.chinanews.com.cn/gj/2026/12-30/10756990.shtml</link><description>
+　　新华社华盛顿12月29日电#8195;美国总统特朗普29日称，国务卿鲁比奥正与古巴代表谈判，进展非常顺利。</description>
+<pubDate>Wed, 30 Dec 2026 08:53:46 +0800</pubDate>
+</item>
+<item><title>2027年1月起，这些新规将影响你我生活！</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756988.shtml</link><description>
+</description>
+<pubDate>Wed, 30 Dec 2026 08:44:59 +0800</pubDate>
+</item>
+<item><title>河南新野通报在编教师吃空饷：涉事教师被解聘 两校长被立案</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756985.shtml</link><description>
+　　中新网12月30日电 据河南新野县人民政府网站消息，29日，新野县联合调查组针对媒体报道孙某疑似“吃空饷”问题发布情况通报。经核查，其为河南省新野县王庄镇在编教师，2025年以来先后在该镇张湾学校、第三中心小学任教，期间断续多次因病请假，同时存在无故旷工问题，累计病假105天，旷工58天，相关时段未找人代班顶岗。</description>
+<pubDate>Wed, 30 Dec 2026 08:42:43 +0800</pubDate>
+</item>
+<item><title>AI电子产品有何新特征？如何跨过“尝鲜期”？</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10756987.shtml</link><description>
+　　AI电子产品如何跨过“尝鲜期”</description>
+<pubDate>Wed, 30 Dec 2026 08:41:55 +0800</pubDate>
+</item>
+<item><title>31日起寒潮影响我国中东部大部地区</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756984.shtml</link><description>
+　　中新网12月30日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆、西藏、青海、内蒙古、黑龙江等地出现小雪或雨夹雪。预计30日西藏东部和南部仍有较强降雪，高海拔山区局地有大暴雪，关注强降雪对交通、农牧业、生产生活等的影响；31日起，寒潮将影响我国中东部大部地区，关注降温和低温对能源供应、人体健康等的影响，北方地区和近海海区注意防范大风危害。</description>
+<pubDate>Wed, 30 Dec 2026 08:40:17 +0800</pubDate>
+</item>
+<item><title>银行卡没离手钱却被转走 盗刷的责任该由谁来担？</title><link>https://www.chinanews.com.cn/fz/2026/12-30/10756983.shtml</link><description>
+　　银行卡一直揣在自己身上，卡里的钱却被人一笔笔转走。这样的遭遇，真实发生在上海一位储户丁某身上。日前，上海金融法院把这起案件作为数字金融典型案例予以发布。</description>
+<pubDate>Wed, 30 Dec 2026 08:24:14 +0800</pubDate>
+</item>
+<item><title>中东部今天继续回暖 明起跨年寒潮来袭多地或迎今冬来最冷白天</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756981.shtml</link><description>
+　　中国天气网讯 今明天(12月30日至31日)，中东部雨雪天气将逐渐增多，强度总体不强。明天起，跨年寒潮将逐渐展开影响，中东部多地将迎断崖式降温，东北地区、江南等地局地降温幅度可超14℃，12月31日前后多地或迎今冬来最冷白天，公众需加强保暖，谨防感冒。</description>
+<pubDate>Wed, 30 Dec 2026 08:21:30 +0800</pubDate>
+</item>
+<item><title>英法在安理会反对美国打击古巴 外媒：凸显跨大西洋同盟裂痕</title><link>https://www.chinanews.com.cn/gj/2026/12-30/10756980.shtml</link><description>
+　　中新网12月30日电 据路透社报道，当地时间29日，联合国安理会就古巴局势举行紧急会议，英国、法国在内的多国代表谴责或反对美国此次军事行动。</description>
+<pubDate>Wed, 30 Dec 2026 08:21:10 +0800</pubDate>
+</item>
+<item><title>韩国济州航空空难两周年之际 韩政府发布中期调查报告</title><link>https://www.chinanews.com.cn/gj/2026/12-30/10756979.shtml</link><description>
+　　中新网12月30日电 据韩联社报道，当地时间12月29日，在韩国济州航空“12·29”空难事件两周年之际，韩国航空铁道事故调查委员会(航铁委)发布了事故中期调查报告，但报告未包含对事故主要原因的分析判定。</description>
+<pubDate>Wed, 30 Dec 2026 08:14:59 +0800</pubDate>
+</item>
+<item><title>四类贷款贴息政策的优化调整 将如何惠及企业和居民？</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10756978.shtml</link><description>
+　　财政金融协同促内需政策，是今年创新宏观调控、扩大有效需求的重要举措。财政部、国家发展改革委等六部门昨天(29日)发布通知，明确自明年1月1日起，延续并优化实施财政金融协同促内需政策。根据通知，中小微企业、设备更新、服务业经营主体和个人消费等四类贷款贴息政策延续实施到明年12月31日。同时，增加经办机构，并拓展政策支持范围。持续优化的一揽子举措，将如何惠及企业和居民？</description>
+<pubDate>Wed, 30 Dec 2026 08:12:49 +0800</pubDate>
+</item>
+<item><title>赵乐际同全国人大常委会会议列席代表座谈时强调 围绕大局依法履职 充分发挥代表作用</title><link>https://www.chinanews.com.cn/gn/2026/12-30/10756960.shtml</link><description>
+
+12月29日下午，中共中央政治局常委、全国人大常委会委员长赵乐际同列席十四届全国人大常委会第二十六次会议的全国人大代表座谈交流。新华社记者 庞兴雷 摄    
+
+　　新华社北京12月29日电 中共中央政治局常委、全国人大常委会委员长赵乐际29日下午同列席十四届全国人大常委会第二十六次会议的全国人大代表座谈交流。他强调，人大代表要深入学习贯彻党的二十届五中全会、中央经济工作会议精神，依法履行代表职责，推动人大工作高质量发展。</description>
+<pubDate>Wed, 30 Dec 2026 08:10:59 +0800</pubDate>
+</item>
+<item><title>北京冰场陆续开放 冰面为啥滑？多厚才安全？</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756977.shtml</link><description>
+　　北京今冬第一批冰场最近陆续开门迎客。龙潭中湖公园的人工浇冰区域、团结湖公园冰场、玉渊潭东湖冰场已经开放，北海、陶然亭冰场也将在元旦前后陆续开放。不少人已经摩拳擦掌，准备去冰面上感受一把速度与快乐。</description>
+<pubDate>Wed, 30 Dec 2026 08:02:33 +0800</pubDate>
+</item>
+<item><title>人脑蛋白质研究新发现或为抑郁症治疗提供思路</title><link>https://www.chinanews.com.cn/jk/2026/12-30/10756976.shtml</link><description>
+　　英国牛津大学日前发布公报说，该校牵头的研究发现，抑郁症患者大脑中两种关键蛋白质的组合方式与非抑郁症患者存在明显差异，这有望为开发更有效的抗抑郁药物及开展个性化治疗提供新思路。</description>
+<pubDate>Wed, 30 Dec 2026 08:00:43 +0800</pubDate>
+</item>
+<item><title>“以旧换新”新目录来了！看看哪些能省钱？</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10756975.shtml</link><description>
+　　2027年“两新”政策29日发布，“以旧换新 设备更新”有了新目录。明年，哪些商品纳入了补贴范围，可以帮咱们老百姓省钱？</description>
+<pubDate>Wed, 30 Dec 2026 07:56:52 +0800</pubDate>
+</item>
+<item><title>规则藏在小字里、清零不提醒 消费积分到底谁说了算？</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10756974.shtml</link><description>
+　　又到年底，很多人正盘点这一整年的消费，它们为生活带来了实实在在的新体验，也可能以另一种形式藏在大家不常留意的角落，就像消费积分。消费积分是商家对消费者“鼓励性消费”的一种奖励，通常来讲，在达到一定使用条件后，有些积分可以兑换指定产品或服务，有些积分还能实现现金抵扣。近些年，线下商场、酒店之外，各大电商平台，包括一些银行、运营商、航空公司的App等，也相继推出积分政策，用来提升客户黏性、增加复购频率。</description>
+<pubDate>Wed, 30 Dec 2026 07:55:42 +0800</pubDate>
+</item>
+<item><title>关税调整从哪些方面惠及产业和居民？</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10756973.shtml</link><description>
+　　2027年1月1日起我国调整部分商品关税税率税目——</description>
+<pubDate>Wed, 30 Dec 2026 07:53:24 +0800</pubDate>
+</item>
+<item><title>党的二十届五中全会主要文件外文版和民族文版出版发行</title><link>https://www.chinanews.com.cn/gn/2026/12-30/10756972.shtml</link><description>
+　　新华社北京12月29日电 《中国共产党第二十届中央委员会第五次全体会议公报》《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》《关于〈中共中央关于持之以恒推进全面从严治党若干重大问题的决定〉的说明》的英文、法文、西班牙文、日文、俄文、德文、阿拉伯文、葡萄牙文、越南文、老挝文等10种外文版已由中央编译出版社、外文出版社出版，即日起向国内外公开发行。</description>
+<pubDate>Wed, 30 Dec 2026 07:51:52 +0800</pubDate>
+</item>
+<item><title>元旦要冻透，雨雪冻雨冰粒落区看这里→</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756971.shtml</link><description>
+　　今天，全国继续“雨雪稀少、晴朗升温”的天气格局。到了明天，最高气温10°C线会一路往北，抬至河南中部-山东南部一带，最高气温5°C线北抬到东北地区南部，中东部大部回归到较常年同期偏暖的状态。</description>
+<pubDate>Wed, 30 Dec 2026 07:47:56 +0800</pubDate>
+</item>
+<item><title>普京与古巴国家主席通话：俄方坚定支持古巴政府和人民</title><link>https://www.chinanews.com.cn/gn/2026/12-30/10756970.shtml</link><description>
+　　中新网12月30日电 据俄罗斯卫星通讯社报道，当地时间29日，俄罗斯总统普京同古巴国家主席迪亚斯-卡内尔通电话，表达了对古巴政府和人民的坚定支持。</description>
+<pubDate>Wed, 30 Dec 2026 07:47:28 +0800</pubDate>
+</item>
+<item><title>外媒：两架美F-16战机在机场发生碰撞并起火</title><link>https://www.chinanews.com.cn/gj/2026/12-30/10756969.shtml</link><description>
+　　中新网12月30日电 综合美国广播公司(ABC)、路透社等外媒报道，当地时间12月29日，两架美国空军F-16战斗机在亚利桑那州图森国际机场滑行时发生碰撞，随后起火，两名飞行员均及时逃离，未见明显受伤。</description>
+<pubDate>Wed, 30 Dec 2026 07:46:24 +0800</pubDate>
+</item>
+<item><title>今明天北京有大风降温天气 今夜部分地区或现弱降雪</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756968.shtml</link><description>
+　　中国天气网讯 今天(12月30日)白天，北京以多云为主，最高气温将有所下降；夜间部分地区有弱降雪，风力会明显增强。明天最高气温将降至-3℃，最低气温-12℃，并伴有大风天气，风寒效应明显，需注意保暖。</description>
+<pubDate>Wed, 30 Dec 2026 07:43:29 +0800</pubDate>
+</item>
+<item><title>人这一辈子，一定要去一趟悦己的海口！</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756967.shtml</link><description>
+超140位艺人齐聚的星光大赏</description>
+<pubDate>Wed, 30 Dec 2026 07:43:03 +0800</pubDate>
+</item>
+<item><title>冰雪游、跨境游持续升温 中转组合航线机票或有“捡漏”机会</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10756966.shtml</link><description>
+　　北方冰雪季如约而至，深圳机场迎来大批“追雪旅客”。不少市民打包好羽绒服、雪地靴，奔赴哈尔滨、雪乡、长白山、崇礼、阿勒泰等冰雪目的地，冰雪航线成为近期航司运营亮点之一。</description>
+<pubDate>Wed, 30 Dec 2026 07:39:11 +0800</pubDate>
+</item>
+<item><title>香港飞鹅山塌坡夺命案，工人被活埋当场死亡，17人被捕</title><link>https://www.chinanews.com.cn/fz/2026/12-30/10756965.shtml</link><description>
+　　香港飞鹅山道芙蓉泌村一处私人斜坡护土墙维修工程28日下午发生山泥倾泻，一名男工人被活埋。救援人员救出工人时，发现其已昏迷，经救护人员检查，证实当场死亡。</description>
+<pubDate>Wed, 30 Dec 2026 07:38:15 +0800</pubDate>
+</item>
+<item><title>2027年“国补”政策来了！买哪些消费品有补贴？</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10756964.shtml</link><description>
+　　12月29日，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，明确2027年“两新”政策的支持范围、补助标准、实施方式等。2027年“两新”政策突出精准化精细化要求，加快更新影响生产生活安全和质量的老旧设备产品，改善居民生活品质，加快绿色低碳转型，提升产业发展质效，提高安全保障能力。</description>
+<pubDate>Wed, 30 Dec 2026 07:34:27 +0800</pubDate>
+</item>
+<item><title>联合国安理会举行古巴局势紧急公开会</title><link>http://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215207.shtml</link><description></description>
+<pubDate>Wed, 30 Dec 2026 07:30:16 +0800</pubDate>
+</item>
+<item><title>2026年度字词 为何指向“人工智能”？</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10756962.shtml</link><description>
+　　新闻1＋1丨2026年度字词 为何指向“人工智能”？</description>
+<pubDate>Wed, 30 Dec 2026 07:29:41 +0800</pubDate>
+</item>
+<item><title>国家高等教育智慧教育平台2.0正式发布</title><link>https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml</link><description>
+　　昨天(29日)，教育部正式发布国家高等教育智慧教育平台2.0，为高等教育人才培养模式改革提供有力数智支撑。</description>
+<pubDate>Wed, 30 Dec 2026 07:26:22 +0800</pubDate>
+</item>
+<item><title>第三届中国记协新闻道德委员会成立</title><link>https://www.chinanews.com.cn/gn/2026/12-30/10756959.shtml</link><description>
+　　昨天(29日)，第三届中华全国新闻工作者协会新闻道德委员会会议在京召开。</description>
+<pubDate>Wed, 30 Dec 2026 07:20:18 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
