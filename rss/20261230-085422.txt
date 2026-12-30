@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>2026 不容易 了不起丨养老新赛道 青春大有可为</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10757293.shtml</link><description>
+　　2026年，技术进步、产业升级和社会需求的变化，催生了不少新的职业，也给年轻人带来了更多选择。不过，新的赛道，也有需要自己摸索的路。一个行业有前景，怎样才能把它变成自己的前途？在北京通州，22岁的辛家旭，今年正式成为一名养老服务专员，来看看他的2026年。</description>
+<pubDate>Wed, 30 Dec 2026 16:45:31 +0800</pubDate>
+</item>
+<item><title>中国展现出宝贵的稳定性与务实感</title><link>https://www.chinanews.com.cn/gj/2026/12-30/10757287.shtml</link><description>
+　　中国展现出宝贵的稳定性与务实感(我眼中的中国)</description>
+<pubDate>Wed, 30 Dec 2026 16:44:31 +0800</pubDate>
+</item>
+<item><title>光影迎新春！2026贺岁档2027元旦档电影片单发布</title><link>https://www.chinanews.com.cn/cul/2026/12-30/10757274.shtml</link><description>
+　　12月28日，“电影，这一年”2026贺岁档2027元旦档电影片单发布会在北京举行。发布活动由国家电影局主办，电影频道节目中心、中央广播电视总台总编室综合频道、中央广播电视总台财经节目中心、中央广播电视总台新闻新媒体中心、中国电影博物馆承办。</description>
+<pubDate>Wed, 30 Dec 2026 16:41:45 +0800</pubDate>
+</item>
+<item><title>浙江：互助性养老探索照见共同富裕“温度”</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10757367.shtml</link><description>
+　　中新网杭州12月30日电(鲍梦妮)“远亲不如近邻近，过年我要给她包个红包表达感谢。”说起这一年邻里互助员任小萍给予自己的帮助，家住杭州市西湖区北山街道的张燮烽就停不下来。</description>
+<pubDate>Wed, 30 Dec 2026 16:40:29 +0800</pubDate>
+</item>
+<item><title>2026年以来广东民事一审网上立案177.49万件</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10757369.shtml</link><description>
+　　中新网广州12月30日电 (方伟彬 陈虹伶 钟锦华)广东省高级人民法院30日发布一批民事案件诉权保护典型案例。</description>
+<pubDate>Wed, 30 Dec 2026 16:40:15 +0800</pubDate>
+</item>
+<item><title>开放的中国永远充满机遇</title><link>https://www.chinanews.com.cn/gn/2026/12-30/10757267.shtml</link><description>
+　　开放的中国永远充满机遇(大国小家这一年)</description>
+<pubDate>Wed, 30 Dec 2026 16:39:11 +0800</pubDate>
+</item>
+<item><title>元旦假期全国大部以晴为主 中东部有大风降温</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10757371.shtml</link><description>
+　　中国气象局今天表示，元旦假期三天，我国大部地区天气以晴为主，降水稀少，但受寒潮影响，中东部地区有大风降温，公众外出需防寒保暖。</description>
+<pubDate>Wed, 30 Dec 2026 16:38:09 +0800</pubDate>
+</item>
+<item><title>土防长告知美防长：俄制S-400防空系统已被运出土耳其</title><link>https://www.chinanews.com.cn/gj/2026/12-30/10757366.shtml</link><description>
+　　中新网12月30日电 据路透社报道，土耳其国防部当地时间30日表示，该国的俄制S-400防空系统已被运出境。土耳其国防部长已就此次转移事宜致信美国国防部长赫格塞思。</description>
+<pubDate>Wed, 30 Dec 2026 16:35:47 +0800</pubDate>
+</item>
+<item><title>【好评中国】我们的2026|科技向上向善，生活向新向好</title><link>https://www.chinanews.com.cn/ll/2026/12-30/10757252.shtml</link><description>
+　　【编者按】</description>
+<pubDate>Wed, 30 Dec 2026 16:34:23 +0800</pubDate>
+</item>
+<item><title>国家卫生健康委：全国能够提供儿科诊疗服务的基层机构占比超95%</title><link>https://www.chinanews.com.cn/jk/2026/12-30/10757343.shtml</link><description>
+　　中新网12月30日电 国家卫生健康委30日举行新闻发布会，介绍2026年为民服务实事进展成效。</description>
+<pubDate>Wed, 30 Dec 2026 16:32:59 +0800</pubDate>
+</item>
+<item><title>理响中国·一笔一画｜算好“三本账”，激活文艺创新创造澎湃动能</title><link>https://www.chinanews.com.cn/cul/2026/12-30/10757250.shtml</link><description>
+
+　　监制：翟亚菲、杨璐</description>
+<pubDate>Wed, 30 Dec 2026 16:28:14 +0800</pubDate>
+</item>
+<item><title>文旅新探｜2026新探：山河有信，阅见中国</title><link>https://www.chinanews.com.cn/cul/2026/12-30/10757246.shtml</link><description>
+
+　　头冰破水，冰碴在晨光里发亮。“冰把头”抬手示意，工人下锯，整块头冰从江面切出。镜头贴着冰面低角度定格“冰把头”沉稳的手势，也收进冰体开裂脆响的瞬间。第二十八届哈尔滨冰雪大世界如约而至，冰雪顶流再度回归。</description>
+<pubDate>Wed, 30 Dec 2026 16:26:30 +0800</pubDate>
+</item>
+<item><title>受厄尔尼诺影响 今冬明春中国多地阶段性强降温、强降雪偏多</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10757342.shtml</link><description>
+　　中新社北京12月30日电 (记者 陈溯)记者12月30日从中国气象局获悉，受超强厄尔尼诺影响，今冬明春中国多地阶段性强降温、强降雪过程偏多。</description>
+<pubDate>Wed, 30 Dec 2026 16:25:16 +0800</pubDate>
+</item>
+<item><title>贵州县域特色产业加速出海</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10757341.shtml</link><description>
+　　中新社贵阳12月30日电 (曾琪男)2026年1月至11月，贵州88个县级行政区中已有87个实现外贸实绩，县域外贸占比稳步提升，外贸发展由依赖中心城市向多点支撑转变。贵阳海关关长龙卫东12月30日在“做强县域外贸，助力‘黔货’出海”主题在线访谈中作上述介绍。</description>
+<pubDate>Wed, 30 Dec 2026 16:25:12 +0800</pubDate>
+</item>
+<item><title>美国费城男童合唱团艺术总监：冀以音乐为媒促美中友谊</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10757339.shtml</link><description>
+　　中新社北京12月30日电 (刘梦青 周昕)“音乐是世界通用的语言。”美国费城男童合唱团艺术总监兼指挥杰弗里·史密斯12月29日在北京表示，希望美中青少年以歌声为媒促进两国民间友谊。</description>
+<pubDate>Wed, 30 Dec 2026 16:24:20 +0800</pubDate>
+</item>
+<item><title>中国西域研究中心派员参加“千年丝路·睦邻友好：历史视域下的中哈命运共同体构建”国际研讨会</title><link>https://www.chinanews.com.cn/txy/2026/12-30/10757355.shtml</link><description>
+　　12月23日，“千年丝路·睦邻友好：历史视域下的中哈命运共同体构建”国际研讨会在陕西西安召开。来自中国、哈萨克斯坦两国高校和科研机构的50余位专家学者参加研讨交流。</description>
+<pubDate>Wed, 30 Dec 2026 16:22:42 +0800</pubDate>
+</item>
+<item><title>雄安城市文化广场正式启幕</title><link>https://www.chinanews.com.cn/sh/2026/12-30/10757349.shtml</link><description>
+　　中新网雄安12月30日电 (李玉素 韩冰)12月30日，河北雄安新区重要城市级公共文化设施——雄安城市文化广场正式启幕。</description>
+<pubDate>Wed, 30 Dec 2026 16:22:34 +0800</pubDate>
+</item>
+<item><title>聚焦智能原生  业界探索共建智能经济新生态</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10757347.shtml</link><description>
+　　中新网北京12月30日电 (记者 刘亮)2027中国信通院深度观察报告会华东分会场暨静安AI创新生态共建活动近日在上海静安 JIC静投中心举办。活动由上海市静安区人民政府指导，中国信息通信研究院主办，中国信通院华东分院承办。</description>
+<pubDate>Wed, 30 Dec 2026 16:21:56 +0800</pubDate>
+</item>
+<item><title>（经济观察）从“建工程”转向“育能力” 央地协同如何培育水利新质生产力？</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10757346.shtml</link><description>
+　　中新网重庆12月30日电 题：从“建工程”转向“育能力” 央地协同如何培育水利新质生产力？</description>
+<pubDate>Wed, 30 Dec 2026 16:21:10 +0800</pubDate>
+</item>
+<item><title>江西靖安：乡友回村 青山变“靠山”</title><link>https://www.chinanews.com.cn/txy/2026/12-30/10757348.shtml</link><description>
+　　日前，走进江西省靖安县璪都镇港背村，北潦河穿村而过，近10公里水路两岸古树参天。这个225户682人的山村，山林面积4.9万亩，其中3.5万亩划入九岭山国家级自然保护区，森林覆盖率95.7%。从“砍树吃山”到“养山富山”，港背村的转变，离不开统一战线凝聚起来的乡贤力量。</description>
+<pubDate>Wed, 30 Dec 2026 16:20:32 +0800</pubDate>
+</item>
+<item><title>樟树市民营经济高质量发展培训班顺利举办</title><link>https://www.chinanews.com.cn/txy/2026/12-30/10757344.shtml</link><description>
+　　为深入学习贯彻党的二十届五中全会精神，牢牢把握促进“两个健康”工作主题，进一步坚定发展信心、提升履职能力，12月24日至25日，樟树市民营经济高质量发展培训班在靖安县委党校举办。全市民营企业家代表约45人参加培训。</description>
+<pubDate>Wed, 30 Dec 2026 16:19:52 +0800</pubDate>
+</item>
+<item><title>中国建设银行关于个人消费贷款（含信用卡分期）财政贴息政策客户关注问题解答</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10757340.shtml</link><description>
+　　为深入贯彻落实中央经济工作会议精神，加力提振消费和扩大内需，根据《关于印发lt;个人消费贷款财政贴息政策实施方案gt;的通知》(财金〔2025〕80号)、《关于优化实施个人消费贷款财政贴息政策有关事项的通知》(财金〔2026〕1号)、《关于进一步做好财政金融协同促内需政策有关工作的通知》(财金〔2026〕71号)、《关于延续并优化实施财政金融协同促内需政策有关工作的通知》(财金〔2026〕165号)等相关规定，我行积极组织落实财政贴息服务。现将客户关注问题解答如下：</description>
+<pubDate>Wed, 30 Dec 2026 16:18:28 +0800</pubDate>
+</item>
+<item><title>大陆渔民救起6名遇险台湾船员  国台办：展现两岸手足情谊</title><link>https://www.chinanews.com.cn/gn/2026/12-30/10757314.shtml</link><description>
+　　中新社北京12月30日电 (记者 张晓曦 陈建新)一艘台湾宜兰渔船近日在海上突发火情，船上6名船员被大陆渔民救起。国务院台办发言人朱凤莲12月30日在北京应询表示，这展现了两岸同胞守望相助、两岸一家的手足情谊。</description>
+<pubDate>Wed, 30 Dec 2026 16:16:38 +0800</pubDate>
+</item>
+<item><title>山西左权县一体构建全域水电气“三网”建设</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10757337.shtml</link><description>
+　　中新网晋中12月30日电 (高雨晴)山西省左权县委副书记、县长郭丰慧30日在“启航晋中新征程——晋中市‘十五五’系列主题新闻发布会”上表示，“十五五”时期，左权县将一体构建安全可靠、支撑有力的全域水网、电网、气网，通过补短强弱、提能升级，为左权长远发展筑牢根基。</description>
+<pubDate>Wed, 30 Dec 2026 16:15:40 +0800</pubDate>
+</item>
+<item><title>进一步整治“心机商标”等乱象 新修订的商标法明年施行</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10757353.shtml</link><description>
+　　新修订的《中华人民共和国商标法》将于2027年1月1日起施行，这是我国商标法自1983年施行以来首次全面修订，进一步加大对“心机商标”、恶意抢注、囤积商标牟利等乱象的整治力度。</description>
+<pubDate>Wed, 30 Dec 2026 16:14:38 +0800</pubDate>
+</item>
+<item><title>“同心奋进，共话未来”第四届宜春民建企业家研讨会顺利召开</title><link>https://www.chinanews.com.cn/txy/2026/12-30/10757332.shtml</link><description>
+　　12月26日，民建宜春市委会召开“同心奋进，共话未来”第四届宜春民建企业家研讨会，宜春市政协副主席、民建宜春市委会主委谢慧出席会议并讲话，30余位企业家代表参加研讨会。</description>
+<pubDate>Wed, 30 Dec 2026 16:12:11 +0800</pubDate>
+</item>
+<item><title>天津新增绿电通道 海晶盐光互补项目500千伏线路送电</title><link>https://www.chinanews.com.cn/cj/2026/12-30/10757336.shtml</link><description>
+　　中新网天津12月30日电 (记者 周亚强)记者30日从国网天津市电力公司获悉，随着最后一道合闸指令执行，天津国电海晶1000兆瓦盐光互补光伏项目500千伏线路正式送电。</description>
+<pubDate>Wed, 30 Dec 2026 16:11:55 +0800</pubDate>
+</item>
+<item><title>长春大冬会火炬传递1月1日启动 双城同步接力</title><link>https://www.chinanews.com.cn/ty/2026/12-30/10757324.shtml</link><description>
+　　中新网长春12月30日电 (谭伟旗  金乔)长春2027第33届世界大学生冬季运动会(下称“长春大冬会”)采用长春市、吉林市双赛区办赛模式，本次火炬传递也以此为基础进行了创新优化：通过分段运行、隔点推进的实施方式，实现两地同步启动、交叉衔接、联动接力，构建起“长春启航、双城接力、吉林收火”的完整传递链条。</description>
+<pubDate>Wed, 30 Dec 2026 16:09:23 +0800</pubDate>
+</item>
+<item><title>“时代长安——陕西油画百年研究展”在陕西省美术博物馆开幕</title><link>https://www.chinanews.com.cn/cul/2026/12-30/10757331.shtml</link><description>
+　　中新网西安12月30日电 (记者 阿琳娜)由陕西省文化和旅游厅指导、陕西省美术家协会支持、陕西省美术博物馆主办的“时代长安——陕西油画百年研究展”29日在陕西省美术博物馆开幕。本次展览是“时代长安”系列继人物画、山水画、花鸟画研究展之后的第四届展览。</description>
+<pubDate>Wed, 30 Dec 2026 16:08:27 +0800</pubDate>
+</item>
+<item><title>民建宜春市委会举办“同心思源·我在宜春有棵树”助农公益活动</title><link>https://www.chinanews.com.cn/txy/2026/12-30/10757329.shtml</link><description>
+　　12月26日，民建宜春市委会举办“同心思源·我在宜春有棵树”助农公益活动，宜春市政协副主席、民建宜春市委会主委谢慧出席活动，中共袁州区委统战部常务副部长李安玲应邀参加活动。</description>
+<pubDate>Wed, 30 Dec 2026 16:06:57 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
