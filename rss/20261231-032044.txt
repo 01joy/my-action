@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>2026中国经济回眸｜激活“大”的潜能</title><link>https://www.chinanews.com.cn/cj/2026/12-31/10757754.shtml</link><description>
+　　“我国是有14亿多人口的超大规模市场，多层次差异化的需求潜力巨大。随着经济的持续发展和人民生活水平的提高，商品和服务供给的不断优化，新业态新场景持续涌现，我国消费市场的潜力有望逐步释放。”国家统计局新闻发言人王冠华在国新办10月19日举行的新闻发布会上回答记者提问时这样说。</description>
+<pubDate>Thu, 31 Dec 2026 11:10:09 +0800</pubDate>
+</item>
+<item><title>家中霉菌或诱发肺炎 这些高发区域要重点防范</title><link>https://www.chinanews.com.cn/life/2026/12-31/10757789.shtml</link><description>
+　　健康中国丨家中霉菌或诱发肺炎 这些高发区域要重点防范</description>
+<pubDate>Thu, 31 Dec 2026 11:09:25 +0800</pubDate>
+</item>
+<item><title>罗成任重庆市副市长</title><link>https://www.chinanews.com.cn/gn/2026/12-31/10757788.shtml</link><description>
+重庆市人民代表大会常务委员会公告〔六届〕第182号</description>
+<pubDate>Thu, 31 Dec 2026 11:09:15 +0800</pubDate>
+</item>
+<item><title>2027年“两新”政策发布 首批资金已经下达</title><link>https://www.chinanews.com.cn/gn/2026/12-31/10757735.shtml</link><description>
+　　央视网消息(新闻联播)：国家发展改革委和财政部日前联合发布2027年大规模设备更新和消费品以旧换新政策，明确“两新”政策支持范围、补助标准和实施方式，目前，首批资金已经下达。</description>
+<pubDate>Thu, 31 Dec 2026 11:06:59 +0800</pubDate>
+</item>
+<item><title>【好评中国】我们的2026|文化潮涌，汇入热气腾腾的时代</title><link>https://www.chinanews.com.cn/ll/2026/12-31/10757750.shtml</link><description>
+　　【编者按】</description>
+<pubDate>Thu, 31 Dec 2026 11:05:33 +0800</pubDate>
+</item>
+<item><title>5000架无人机点亮香港夜空 展现“中华文化瑰宝”</title><link>https://www.chinanews.com.cn/dwq/2026/12-31/10757779.shtml</link><description>
+　　中新网香港12月31日电 (记者 张语洽)由紫荆杂志社主办的“声耀维港·福启嘉年”跨界民族音乐暨无人机光影盛会30日在香港红磡新海滨举行。活动将民族音乐、流行音乐与科技光影相结合，为香港市民及旅客带来一场特色的新年文化盛会。</description>
+<pubDate>Thu, 31 Dec 2026 11:05:31 +0800</pubDate>
+</item>
+<item><title>沙漠边上的“绿色工厂”：民勤冬闲不“闲” 大棚“生金”</title><link>https://www.chinanews.com.cn/sh/2026/12-31/10757778.shtml</link><description>
+　　中新网兰州12月31日电 (马爱彬)“这茬人参果熟得正好，摘完赶紧分拣装箱，赶在节前上市。”2027年元旦将至，甘肃省武威市民勤县大坝镇城西村温室大棚内，人参果植株长势旺盛，村民魏芳和同伴穿梭垄间，采摘、分拣、装筐，各项工序井然有序。当地农民依托设施大棚抢抓农时、错季生产，大力发展棚室经济，让“冬闲”成为“增收季”。</description>
+<pubDate>Thu, 31 Dec 2026 11:04:01 +0800</pubDate>
+</item>
+<item><title>人民论坛网评|练就干事创业的过硬本领</title><link>https://www.chinanews.com.cn/ll/2026/12-31/10757747.shtml</link><description>
+　　干事创业，本领为先。党的二十届五中全会提出，“增强干部干事创业本领。”当前，我国改革发展稳定任务艰巨繁重，干部本领是否过硬，直接关系党中央决策部署能否落地见效。</description>
+<pubDate>Thu, 31 Dec 2026 11:03:59 +0800</pubDate>
+</item>
+<item><title>金观平：发展新质生产力关键在因地制宜</title><link>https://www.chinanews.com.cn/ll/2026/12-31/10757744.shtml</link><description>
+　　中央经济工作会议提出，要因地制宜发展新质生产力，加快建设现代化产业体系。因地制宜，是正确政绩观，也是科学方法论。各地区应找准在全国发展大局中的功能定位，立足自身资源禀赋、产业基础发展经济。这既是尊重经济规律的必然选择，也是避免低水平同质化竞争、推动新质生产力整体跃升的关键所在。</description>
+<pubDate>Thu, 31 Dec 2026 11:01:56 +0800</pubDate>
+</item>
+<item><title>商务部新闻发言人就调整对加拿大反歧视措施答记者问</title><link>https://www.chinanews.com.cn/cj/2026/12-31/10757786.shtml</link><description>
+　　问：我们注意到，近日加拿大延长和扩大了对华部分钢铝产品加征关税豁免措施，随后商务部也发布了调整对加拿大反歧视措施的公告。能否介绍相关情况？</description>
+<pubDate>Thu, 31 Dec 2026 11:00:56 +0800</pubDate>
+</item>
+<item><title>合上日历，拓开新途</title><link>https://www.chinanews.com.cn/ll/2026/12-31/10757741.shtml</link><description>
+　　合上日历，拓开新途(金台随笔)</description>
+<pubDate>Thu, 31 Dec 2026 11:00:16 +0800</pubDate>
+</item>
+<item><title>中越运动员齐聚云南文山开展民族体育交流赛</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-31/10757776.shtml</link><description>
+　　中新网昆明12月31日电 (记者 韩帅南)记者12月30日从云南省文山壮族苗族自治州人民政府外事办公室获悉，12月29日，2026年云南省建设面向南亚东南亚辐射中心体育交流大赛——中国(云南)·越南(宣光)第四届民族体育交流赛在文山州民族体育馆开幕。赛事持续至12月31日，双方运动员将竞逐吹枪、陀螺、象棋等6个项目。</description>
+<pubDate>Thu, 31 Dec 2026 10:58:36 +0800</pubDate>
+</item>
+<item><title>深化澜湄环境合作 共绘绿色发展新篇章</title><link>https://www.chinanews.com.cn/gj/2026/12-31/10757736.shtml</link><description>
+　　今年是澜沧江—湄公河合作首次领导人会议召开10周年。10年来，澜湄流域六国秉持睦邻友好、命运与共的初心，推动合作从搭框架、拓领域的建设期迈向强机制、重实效的深耕期，成长为最具活力和潜力的区域合作“金色样板”。在生态环境合作领域，两期澜湄环境合作战略相继落地，“绿色澜湄计划”稳步推进。低碳示范区、环境监测站、污水垃圾治理等一批示范项目惠及6万余民众，澜湄环境合作中心与域内外200余家机构建立合作网络，构建起战略引领、务实落地、多元联动的治理体系，为流域可持续发展筑牢生态根基。</description>
+<pubDate>Thu, 31 Dec 2026 10:58:36 +0800</pubDate>
+</item>
+<item><title>商务部公布调整对加拿大反歧视措施</title><link>https://www.chinanews.com.cn/cj/2026/12-31/10757784.shtml</link><description>
+　　中新网12月31日电 据商务部网站消息，商务部31日发布公告，公布调整对加拿大反歧视措施。2025年3月8日，商务部(以下称调查机关)发布2025年第11号公告，公布就加拿大对华相关限制措施进行反歧视调查的裁定并采取反歧视措施。鉴于目前情况发生变化，调查机关决定对反歧视措施进行调整。现将有关事项公告如下：</description>
+<pubDate>Thu, 31 Dec 2026 10:57:10 +0800</pubDate>
+</item>
+<item><title>北京今日晚高峰 社会车辆可借用公交专用车道</title><link>https://www.chinanews.com.cn/sh/2026/12-31/10757780.shtml</link><description>
+　　中新网12月31日电 据北京市交通委员会官方微博消息，12月31日(周四)是元旦前最后一个工作日，受通勤、通学、聚会购物、假期提前出行等因素影响，预计晚间出行高峰提前至16时左右开始，17时至19时路网压力较大。为有效提升道路通行效率，服务市民顺利出行，北京市交通部门将于今日17时至24时，临时开放公交专用车道供社会车辆通行。</description>
+<pubDate>Thu, 31 Dec 2026 10:56:48 +0800</pubDate>
+</item>
+<item><title>高速电子收费车道配套新标准发布 2027年6月1日起实施</title><link>https://www.chinanews.com.cn/cj/2026/12-31/10757763.shtml</link><description>
+　　中新网12月31日电 据国家市场监督管理总局网站消息，近日，市场监管总局(国家标准委)批准发布《电子收费 车道配套设施技术要求》国家标准(GB/T 28968—2026)，将自2027年6月1日起实施。</description>
+<pubDate>Thu, 31 Dec 2026 10:56:20 +0800</pubDate>
+</item>
+<item><title>郑庆华任北京理工大学党委书记</title><link>https://www.chinanews.com.cn/edu/2026/12-31/10757760.shtml</link><description>
+　　中新网12月31日电 据“北京理工大学”微信公众号消息，日前，中央批准：郑庆华同志任北京理工大学党委书记，不再担任同济大学党委书记职务。12月31日，北京理工大学召开教师干部会议。受中央组织部领导同志委派，中央组织部有关干部局负责同志到会宣布中央决定并讲话，工业和信息化部党组成员、副部长谢远生同志，北京市委常委、组织部部长李成林同志出席会议并讲话。北京理工大学校长姜澜同志主持会议。</description>
+<pubDate>Thu, 31 Dec 2026 10:56:10 +0800</pubDate>
+</item>
+<item><title>“兴”当选2027年“新年甲骨文字”</title><link>https://www.chinanews.com.cn/cul/2026/12-31/10757774.shtml</link><description>
+　　中新社河南安阳12月31日电 (记者 王宇)2027年“新年甲骨文字”揭晓盛典2026年12月30日晚间在“甲骨文之乡”河南安阳举行，“兴”当选为2027年“新年甲骨文字”。</description>
+<pubDate>Thu, 31 Dec 2026 10:55:12 +0800</pubDate>
+</item>
+<item><title>将宏阔气韵讲给世界听</title><link>https://www.chinanews.com.cn/ll/2026/12-31/10757734.shtml</link><description>
+　　将宏阔气韵讲给世界听(人民时评)</description>
+<pubDate>Thu, 31 Dec 2026 10:54:36 +0800</pubDate>
+</item>
+<item><title>以“轻”零迎轻盈 青岛轻干「清零·重启站」陪你奔赴2027</title><link>https://www.chinanews.com.cn/cj/2026/12-31/10757765.shtml</link><description>
+　　每到年末，人们总想做一件事：把不要的东西清出去。</description>
+<pubDate>Thu, 31 Dec 2026 10:53:54 +0800</pubDate>
+</item>
+<item><title>印尼爪哇岛南部海域发生6.0级地震</title><link>https://www.chinanews.com.cn/gj/2026/12-31/10757782.shtml</link><description>
+　　中国地震台网正式测定：12月31日10时17分，在印尼爪哇岛南部海域(南纬9.45度，东经111.75度)发生6.0级地震，震源深度80公里。</description>
+<pubDate>Thu, 31 Dec 2026 10:51:40 +0800</pubDate>
+</item>
+<item><title>比亚迪天神之眼C 城市领航（视觉版）重磅发布，海洋网多款车型OTA</title><link>https://www.chinanews.com.cn/cj/2026/12-31/10757759.shtml</link><description>
+　　12月27日，比亚迪智能化发布会正式召开，宣布为搭载天神之眼C的全系车型升级城市领航(视觉版)，并承诺天神之眼C软件及功能终身免费。比亚迪海洋网旗下搭载天神之眼 C的车型，均将迎来智慧体验升级，升级后，辅助驾驶的应用场景将从高速公路、城市快速路延伸至更多城区道路，海鸥、海豚、海狮05、海狮06、海豹06、海豹07等多款重磅车型，都将陆续获得这一能力。</description>
+<pubDate>Thu, 31 Dec 2026 10:51:36 +0800</pubDate>
+</item>
+<item><title>A股三大指数集体翻红，超3400只个股上涨</title><link>https://www.chinanews.com.cn/cj/2026/12-31/10757781.shtml</link><description>
+　　31日，A股三大指数低开高走集体翻红。全市超3400只个股上涨。</description>
+<pubDate>Thu, 31 Dec 2026 10:49:56 +0800</pubDate>
+</item>
+<item><title>两部门督导车企规范账期 助力供应商及时回款</title><link>https://www.chinanews.com.cn/gn/2026/12-31/10757777.shtml</link><description>
+　　针对汽车企业存在的账期过长、变相拖欠供应商账款等问题，最近，工业和信息化部、市场监管总局联合开展了汽车行业优化账期督导调研行动，督促解决拖欠账款问题，破解企业回款难题。</description>
+<pubDate>Thu, 31 Dec 2026 10:48:50 +0800</pubDate>
+</item>
+<item><title>中越职业教育标准研讨会暨合作成果发布会在南宁举行</title><link>https://www.chinanews.com.cn/aseaninfo/2026/12-31/10757770.shtml</link><description>
+　　中新网南宁12月31日电(黄艳梅 潘宇)中越职业教育标准研讨会暨合作成果发布会近日在广西南宁举行。会议聚焦中越职业教育标准对接、跨境人才培养、产教协同创新等议题，吸引中越百所院校260名代表参加。</description>
+<pubDate>Thu, 31 Dec 2026 10:47:16 +0800</pubDate>
+</item>
+<item><title>甘肃定西冬日温度：燃冰雪激情 享温泉康养</title><link>https://www.chinanews.com.cn/sh/2026/12-31/10757769.shtml</link><description>
+　　中新网兰州12月31日电 (刘薛梅)岁末寒冬，漫步洮河之畔，畅游渭河源头，沐浴通渭温泉，甘肃定西市把冰雪、温泉资源转化为优质文旅产品，迎远客，启冬游。</description>
+<pubDate>Thu, 31 Dec 2026 10:46:11 +0800</pubDate>
+</item>
+<item><title>中消协发布助听器比较试验结果 五成样品关键参数标注不全</title><link>https://www.chinanews.com.cn/sh/2026/12-31/10757773.shtml</link><description>
+　　中国消费者协会今天(31日)发布助听器比较试验结果显示，20款样品在音质清晰度、内部噪声等测试中表现较好；在满档声增益测试项目中，有4款样品数值不在允许偏差范围内，数值过高易引发反馈啸叫、声音刺耳失真，造成听觉疲劳，影响聆听舒适度，数值偏低说明助听器声音放大能力不足，无法满足消费者的使用需求；此外，有10款样品说明书存在关键性能指标标称值不同程度缺失的问题。</description>
+<pubDate>Thu, 31 Dec 2026 10:45:31 +0800</pubDate>
+</item>
+<item><title>陕西推进黄河流域生态保护和高质量发展民主监督工作落地见效</title><link>https://www.chinanews.com.cn/gn/2026/12-31/10757757.shtml</link><description>
+　　中新网西安12月31日电 (记者 阿琳娜)陕西省政府新闻办28日举办“筑牢黄河生态屏障 推动流域高质量发展”新闻发布会。中共陕西省委统一战线工作部副部长虞浩桂介绍了该省推进黄河流域生态保护和高质量发展民主监督工作落地见效有关情况。</description>
+<pubDate>Thu, 31 Dec 2026 10:45:03 +0800</pubDate>
+</item>
+<item><title>广东省继教项目《儿童脑机接口临床应用中的伦理规范》培训班在深圳蓝生脑科医院举办</title><link>https://www.chinanews.com.cn/cj/2026/12-31/10757768.shtml</link><description>
+　　12月20日，广东省继续医学教育推荐项目“儿童脑机接口临床应用中的伦理规范培训班”在深圳蓝生脑科医院举办。培训班由深圳市儿童医院主办、深圳蓝生脑科医院承办，围绕儿童脑机接口临床应用中的伦理审查、知情同意、数据治理与风险防控设置课程，邀请北京、深圳两地专家授课。深圳市各级医疗机构学员参加培训。</description>
+<pubDate>Thu, 31 Dec 2026 10:44:49 +0800</pubDate>
+</item>
+<item><title>从一代人的尝鲜到几代人的日常，肯德基餐厅里的消费变迁</title><link>https://www.chinanews.com.cn/cj/2026/12-31/10757771.shtml</link><description>
+　　2026年，“情绪价值”成为餐饮消费领域备受关注的话题。随着餐饮供给日益丰富，竞争日趋激烈，消费者对一顿饭的期待，正从口味、价格延伸至用餐环境、服务体验和情感需求。</description>
+<pubDate>Thu, 31 Dec 2026 10:43:59 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
