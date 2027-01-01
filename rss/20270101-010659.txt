@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>医疗保障法今天正式施行 这部新法将如何影响你的就医保障</title><link>https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml</link><description>
+　　今天起，医疗保障法正式施行。这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有效的医保制度上升为法律，明确公民依法参加基本医疗保险的权利和义务，夯实多层次医疗保障体系，也为长期护理保险制度提供了法律支撑。从基本医保参保到失能人员长期护理保障，从灵活就业人员参保到异地就医结算，法律的施行将给群众的医疗保障带来哪些新变化？</description>
+<pubDate>Fri, 1 Jan 2027 08:56:27 +0800</pubDate>
+</item>
+<item><title>逾5万枚烟花在香港维港绽放 迎接2027年</title><link>http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215359.shtml</link><description></description>
+<pubDate>Fri, 1 Jan 2027 08:55:03 +0800</pubDate>
+</item>
+<item><title>70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年</title><link>https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml</link><description>
+　　中新网1月1日电 2027年已在世界各地次第启幕，有人在漫天烟花中迎来零点的钟声，有人在诚挚的期许中告别旧年……</description>
+<pubDate>Fri, 1 Jan 2027 08:40:58 +0800</pubDate>
+</item>
+<item><title>轻体育带动“顺便消费”</title><link>https://www.chinanews.com.cn/cj/2027/01-01/10758303.shtml</link><description>
+　　当FISE上海站选手们在上海徐汇西岸梦中心坡道上飞舞时，这里没有检票口、没有围挡；它们与上海宝山校园里翻飞的彩绳、上海静安大宁公园罗马广场上的三人篮球，共同指向一个赛道——轻体育正在成为城市消费的新入口。它不靠大型场馆的重资产投入，而是把赛事、运动体验嵌入滨水、商圈、校园和社区，让“顺便运动”的人群成为“顺便消费”的人群。</description>
+<pubDate>Fri, 1 Jan 2027 08:35:25 +0800</pubDate>
+</item>
+<item><title>2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？</title><link>https://www.chinanews.com.cn/gj/2027/01-01/10758301.shtml</link><description>
+　　中新网1月1日电(管娜 甘甜)过去一年，世界多地硝烟四起，动荡不断。美国总统特朗普下令对伊朗、古巴等8个国家实施军事行动；全球超1亿人仍处于离开家园、流离失所的状态；日本政府通过2027财年预算，防卫费案再创新高引民众抗议……</description>
+<pubDate>Fri, 1 Jan 2027 08:29:21 +0800</pubDate>
+</item>
+<item><title>送单路上突发车辆故障，谁来为骑手提供稳定应急救援？</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758299.shtml</link><description>
+　　既要处理待送订单，也要寻找维修渠道</description>
+<pubDate>Fri, 1 Jan 2027 08:26:45 +0800</pubDate>
+</item>
+<item><title>千亿消费补贴“续费”，如何释放更大效能？</title><link>https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml</link><description>
+　　以旧换新撬动万亿销售，新一年政策实施将进一步优化</description>
+<pubDate>Fri, 1 Jan 2027 08:21:39 +0800</pubDate>
+</item>
+<item><title>AI，让养老更有“智”感</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758297.shtml</link><description>
+　　科技助老 服务暖心</description>
+<pubDate>Fri, 1 Jan 2027 08:18:18 +0800</pubDate>
+</item>
+<item><title>在旅途中迎接新年</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758296.shtml</link><description>
+　　2027首个出游高峰来临——</description>
+<pubDate>Fri, 1 Jan 2027 08:13:32 +0800</pubDate>
+</item>
+<item><title>2026年小船偷渡抵英人数降至六年新低</title><link>https://www.chinanews.com.cn/gj/2027/01-01/10758295.shtml</link><description>
+　　中新社伦敦12月31日电 (记者 欧阳开宇)英国政府12月31日发布数据显示，2026年经英吉利海峡搭乘小型船只偷渡抵达英国的非法移民共计25636人，全年人数有望创下六年来新低。</description>
+<pubDate>Fri, 1 Jan 2027 07:55:49 +0800</pubDate>
+</item>
+<item><title>1月1日新闻早报</title><link>https://www.chinanews.com.cn/iframe/2027/01-01/10758294.shtml</link><description></description>
+<pubDate>Fri, 1 Jan 2027 06:58:53 +0800</pubDate>
+</item>
+<item><title>5个健康提醒转给家人 出现这些症状需警惕</title><link>https://www.chinanews.com.cn/jk/2027/01-01/10758293.shtml</link><description>
+　　冬春季是流感等急性呼吸道传染病、诺如病毒胃肠炎、食源性疾病、一氧化碳中毒及低温相关健康风险的高发期。以下从五方面提示主要表现和防护建议。</description>
+<pubDate>Fri, 1 Jan 2027 05:30:38 +0800</pubDate>
+</item>
+<item><title>美国30年期贷款利率升至7.25% 创6周来最高值</title><link>https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml</link><description>
+　　中新社华盛顿12月31日电 (记者 沙晗汀)美国住房金融机构房地美(Freddie Mac)当地时间12月31日公布数据显示，美国30年期固定抵押贷款平均利率升至7.25%，是自11月19日以来的最高值。该数据已经连续15周维持在7%以上。</description>
+<pubDate>Fri, 1 Jan 2027 05:19:47 +0800</pubDate>
+</item>
+<item><title>特写：璀璨烟花映维港 香港跨年启新章</title><link>https://www.chinanews.com.cn/dwq/2027/01-01/10758290.shtml</link><description>
+　　中新社香港1月1日电 题：璀璨烟花映维港 香港跨年启新章</description>
+<pubDate>Fri, 1 Jan 2027 05:19:01 +0800</pubDate>
+</item>
+<item><title>德总理默茨呼吁民众以信心和耐心迎接2027年</title><link>https://www.chinanews.com.cn/gj/2027/01-01/10758289.shtml</link><description>
+　　中新社柏林12月31日电 (记者 马秀秀)德国总理默茨12月31日晚发表新年致辞表示，当前世界形势充满挑战，德国国内情况也尚未达到人们所期望的状态。他呼吁民众保持信心，并对政府多一些耐心和信任。</description>
+<pubDate>Fri, 1 Jan 2027 05:18:01 +0800</pubDate>
+</item>
+<item><title>博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml</link><description>
+　　上海博物馆“大音希声：八大山人诞辰四百周年书画艺术大展”爆了！开展三天，展览日均参观者超过1.5万人次。</description>
+<pubDate>Fri, 1 Jan 2027 05:13:05 +0800</pubDate>
+</item>
+<item><title>2027年的第一篇推文，写给你</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758288.shtml</link><description>
+　　现在是1月1日0时，崭新的2027年如约而至。</description>
+<pubDate>Fri, 1 Jan 2027 00:54:17 +0800</pubDate>
+</item>
+<item><title>2027，幸会~</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758287.shtml</link><description>
+
+　　作者：袁汝晶 刘思伟 徐梦文</description>
+<pubDate>Fri, 1 Jan 2027 00:53:42 +0800</pubDate>
+</item>
+<item><title>直播外链：天安门广场举行2027年元旦升国旗仪式</title><link>https://www.chinanews.com.cn/iframe/2027/01-01/10758286.shtml</link><description></description>
+<pubDate>Fri, 1 Jan 2027 00:44:36 +0800</pubDate>
+</item>
+<item><title>前瞻2027：党的二十一大召开 人民军队迎建军百年</title><link>https://www.chinanews.com.cn/gn/2027/01-01/10758278.shtml</link><description>
+　　中新网北京1月1日电(记者 李京统)2027年的大幕今日拉开。这一年，党的二十一大将要召开，一些特殊时间节点也值得铭记。</description>
+<pubDate>Fri, 1 Jan 2027 00:24:07 +0800</pubDate>
+</item>
+<item><title>2027，来签到！</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758283.shtml</link><description>
+
+</description>
+<pubDate>Fri, 1 Jan 2027 00:22:13 +0800</pubDate>
+</item>
+<item><title>国际媒体热议习近平主席新年贺词：传递中华文化“光彩熠熠”的魅力</title><link>https://www.chinanews.com.cn/gj/2027/01-01/10758284.shtml</link><description>
+　　中新网1月1日电 新年前夕，中国国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。多家国际媒体高度关注，报道聚焦中国2026年多领域发展成就，指出中华文化正“光彩熠熠”。</description>
+<pubDate>Fri, 1 Jan 2027 00:21:55 +0800</pubDate>
+</item>
+<item><title>赶大集、观花灯、赏冰雪……新年氛围浓 文旅“热气腾腾”尽显澎湃活力</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758281.shtml</link><description>
+　　央视网消息：2027年1月1日就是元旦假期，新年的氛围这几天持续升温。赶大集、观花灯、看舞狮、赏冰雪，人们在多样的活动中迎接新的一年。</description>
+<pubDate>Fri, 1 Jan 2027 00:09:02 +0800</pubDate>
+</item>
+<item><title>全国已建成覆盖城乡的老年助餐点超8万个——助老食堂里三笔民生账</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758280.shtml</link><description>
+　　“到2026年底，全国城乡社区老年助餐服务覆盖率进一步提升”，2023年10月，民政部等11部门联合印发《积极发展老年助餐服务行动方案》提出工作目标。</description>
+<pubDate>Fri, 1 Jan 2027 00:06:20 +0800</pubDate>
+</item>
+<item><title>从这些数字，看2026年健康“账本”里的民生温度</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758279.shtml</link><description>
+　　原标题：新华视点·2026年度盘点｜从这些数字，看2026年健康“账本”里的民生温度</description>
+<pubDate>Fri, 1 Jan 2027 00:02:49 +0800</pubDate>
+</item>
+<item><title>（近观中国）习近平新年贺词里的中国科技创新“长跑”</title><link>https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml</link><description>
+　　中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”</description>
+<pubDate>Fri, 1 Jan 2027 00:01:33 +0800</pubDate>
+</item>
+<item><title>回眸2026 中国人的文化生活蒸蒸日上</title><link>https://www.chinanews.com.cn/cul/2026/12-31/10758276.shtml</link><description>
+　　2026年，中国人的生活里充盈着文化之美，烟火日常里有诗，也有远方。从文博场馆到影院剧院，从家门口的文化馆到旅途中的目的地，这一年，中国人的文化生活正从观看走向深度参与、亲身体验。一起跟随总台央视记者曹岩，去感受2026年文化生活的新气象。</description>
+<pubDate>Thu, 31 Dec 2026 23:31:11 +0800</pubDate>
+</item>
+<item><title>中国人民解放军驻香港部队完成第二十八批军官轮换</title><link>https://www.chinanews.com.cn/dwq/2026/12-31/10758275.shtml</link><description>
+　　中新社香港12月31日电 根据《中华人民共和国香港特别行政区驻军法》规定，经中央军委批准，中国人民解放军驻香港部队(简称“驻香港部队”)于2026年12月31日组织第二十八批军官轮换，轮换出港的200多名陆海空部队军官惜别香港，返回内地部队工作。</description>
+<pubDate>Thu, 31 Dec 2026 23:24:29 +0800</pubDate>
+</item>
+<item><title>李家超展望2027：推进香港第一个五年规划落实到位 巩固发展动能</title><link>https://www.chinanews.com.cn/dwq/2026/12-31/10758274.shtml</link><description>
+　　中新社香港12月31日电 香港特区行政长官李家超12月31日晚在社交平台发布视频表示，2026年，香港经济稳步向好、国际影响力持续提升、交通基建再添突破；2027年，将推进香港第一个五年规划各目标落实到位，巩固发展动能，提升民生福祉。</description>
+<pubDate>Thu, 31 Dec 2026 23:24:27 +0800</pubDate>
+</item>
+<item><title>国产商用飞机C909和C919载客超5000万人次</title><link>https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml</link><description>
+　　2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。国产商用飞机C909和C919累计载客已超5000万人次，正在走进越来越多普通人的出行清单。</description>
+<pubDate>Thu, 31 Dec 2026 23:21:27 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
