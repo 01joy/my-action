@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>耶路撒冷响起防空警报</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758804.shtml</link><description>
+　　新华社快讯：耶路撒冷2日凌晨响起防空警报。</description>
+<pubDate>Sat, 2 Jan 2027 07:05:59 +0800</pubDate>
+</item>
+<item><title>美国纽约曼哈顿一货车爆炸致8人受伤</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml</link><description>
+　　中新社纽约1月1日电 美国纽约曼哈顿当地时间1月1日发生一起货车爆炸事件，造成8人受伤。警方在现场发现一台便携式丙烷炉具，并已拘留使用该炉具的人员。</description>
+<pubDate>Sat, 2 Jan 2027 07:01:04 +0800</pubDate>
+</item>
+<item><title>法国遭遇冬季风暴袭击 导致交通受阻40万户家庭停电</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758795.shtml</link><description>
+　　中新社巴黎1月1日电 (记者 李洋)冬季风暴“埃里克”当地时间1日袭击法国，导致多个地区交通受阻，民众的元旦假期出行受到干扰。风暴还造成全法40万户家庭停电。</description>
+<pubDate>Sat, 2 Jan 2027 06:59:54 +0800</pubDate>
+</item>
+<item><title>印尼中苏拉威西省洪灾致5人遇难 约12人失踪</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758794.shtml</link><description>
+　　中新社雅加达1月1日电 (记者 李志全)印度尼西亚中苏拉威西省帕里吉莫乌通县发生洪灾。截至1月1日，灾害已造成5人遇难，约12人失踪。</description>
+<pubDate>Sat, 2 Jan 2027 06:59:28 +0800</pubDate>
+</item>
+<item><title>2027伦敦元旦大巡游举行 华社方阵展亮眼风景</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758796.shtml</link><description>
+　　中新社伦敦1月1日电 (记者 欧阳开宇)2027年元旦，伦敦市中心锣鼓喧天，一年一度的伦敦元旦大巡游热闹上演，以多彩演出共迎新年。伦敦华埠商会组织的华人方阵亮相巡游队伍，这也是商会连续第十年参与这项城市盛事。</description>
+<pubDate>Sat, 2 Jan 2027 06:58:56 +0800</pubDate>
+</item>
+<item><title>美媒称美以对伊朗境内多个目标发动了袭击</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758803.shtml</link><description>
+　　新华社快讯：据美国阿克西奥斯新闻网站1月1日报道，美国和以色列官员称，美以军队当天对伊朗境内多个目标发动了袭击。</description>
+<pubDate>Sat, 2 Jan 2027 06:57:28 +0800</pubDate>
+</item>
+<item><title>伊朗首都德黑兰传出爆炸声</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758802.shtml</link><description>
+　　新华社快讯：新华社记者2日凌晨在伊朗首都德黑兰听见爆炸声。</description>
+<pubDate>Sat, 2 Jan 2027 06:55:04 +0800</pubDate>
+</item>
+<item><title>消息人士称特朗普下令对伊朗发动新一轮大规模空袭</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758801.shtml</link><description>
+　　央视记者当地时间1月1日获悉，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。(央视记者 许弢)</description>
+<pubDate>Sat, 2 Jan 2027 06:50:42 +0800</pubDate>
+</item>
+<item><title>“忽悠人”的医疗保健品广告真假难辨 律师建议：用AI等技术加强监测</title><link>https://www.chinanews.com.cn/sh/2027/01-02/10758800.shtml</link><description>
+　　伪造权威认证、谎称拥有专利、宣称10W+人已购买</description>
+<pubDate>Sat, 2 Jan 2027 06:41:45 +0800</pubDate>
+</item>
+<item><title>“沉浸式访古”“考据式旅游”成为出游新选项 为何年轻人热衷与古人“对话”？</title><link>https://www.chinanews.com.cn/cj/2027/01-02/10758799.shtml</link><description>
+　　前不久，在浙江湖州的赵孟頫墓前，访古爱好者孙骏从包里拿出一枚自己根据《我侬词》设计的书法书签，拍照定格下一场跨越时空的相逢。孙骏是“访古游”的常客，上大学以来的6年间，她已经到访过90多座城市的古迹。</description>
+<pubDate>Sat, 2 Jan 2027 06:32:51 +0800</pubDate>
+</item>
+<item><title>这些常见药千万别随便乱吃！严重时可能危及生命</title><link>https://www.chinanews.com.cn/jk/2027/01-02/10758798.shtml</link><description>
+　　“抗菌药物=消炎药”吗？</description>
+<pubDate>Sat, 2 Jan 2027 06:30:02 +0800</pubDate>
+</item>
+<item><title>长安一杆启新岁 斯诺克赛事东风渐盛</title><link>https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml</link><description>
+　　中新社西安1月1日电 (记者 张一辰)2027西安斯诺克大师挑战赛1日在陕西省体育馆开赛。奥沙利文、特鲁姆普、塞尔比、威廉姆斯、威尔逊等顶尖选手齐聚古城，在新年首日上演巅峰对决。胜负之外，亦展现出斯诺克在东方市场的发展态势，以及中国西部城市打造体育赛事名片的探索。</description>
+<pubDate>Fri, 1 Jan 2027 23:59:34 +0800</pubDate>
+</item>
+<item><title>最大回撤约39%！2027年金价怎么走？最新研判→</title><link>https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml</link><description>
+　　2026年12月31日收盘，纽商所2027年2月交割的黄金期货价格报每盎司3596.70美元，上涨1.79%。但从全年看，2026年国际金价累计下跌约17%，创2013年以来最大年度跌幅，并终结了自2023年以来连续三年上涨的势头。</description>
+<pubDate>Fri, 1 Jan 2027 23:48:13 +0800</pubDate>
+</item>
+<item><title>军属电子凭证让优待服务和实惠触手可及</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml</link><description>
+　　为贯彻落实《中华人民共和国军人地位和权益保障法》有关要求，从今天(1月1日)开始，正式启用军人家属证。</description>
+<pubDate>Fri, 1 Jan 2027 23:39:40 +0800</pubDate>
+</item>
+<item><title>特朗普称在古巴问题上不排除任何选项 包括派遣地面部队</title><link>https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml</link><description>
+　　据美国方面1月1日消息，美国总统特朗普2026年12月31日晚在佛罗里达州海湖庄园表示，美方在古巴问题上不排除任何选项，包括向古巴派遣地面部队。</description>
+<pubDate>Fri, 1 Jan 2027 23:32:54 +0800</pubDate>
+</item>
+<item><title>习言道｜2027，一起出发</title><link>http://www.chinanews.com.cn/gn/shipin/2027/01-01/news1079690.shtml</link><description>
+　　伴随着习近平主席的新年贺词，2026年“十五五”开局良好，2027年新程再启。这一年，航母官兵在远海大洋刷新纪录，飞行员逐梦蓝天，居民搬进新居，骑手在“小哥驿站”喝上热水，新农人把粮食种好……你的2026，收获了怎样的改变？2027，又怀抱着怎样的期待？</description>
+<pubDate>Fri, 1 Jan 2027 22:47:18 +0800</pubDate>
+</item>
+<item><title>习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年</title><link>https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml</link><description>
+　　中新网1月1日电 题：习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年</description>
+<pubDate>Fri, 1 Jan 2027 22:27:06 +0800</pubDate>
+</item>
+<item><title>（走进中国乡村）飞天鳌鱼带火古村夜游 安徽唐模留住八方游客</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758784.shtml</link><description>
+　　中新社安徽黄山1月1日电 题：飞天鳌鱼带火古村夜游  安徽唐模留住八方游客</description>
+<pubDate>Fri, 1 Jan 2027 22:19:01 +0800</pubDate>
+</item>
+<item><title>四十载灯火映长安 西安城墙新春灯会启幕</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758785.shtml</link><description>
+　　中新社西安1月1日电 (记者 杨英琦 梅镱泷)2027年1月1日晚，随着2027长安灯会亮灯仪式举行，西安城墙、西安大唐芙蓉园两处的数十组花灯次第点亮，有600多年历史的西安明城墙迎来第四十届新春灯会。</description>
+<pubDate>Fri, 1 Jan 2027 22:18:07 +0800</pubDate>
+</item>
+<item><title>两名中国游客在尼泊尔费瓦湖落水 一人遇难</title><link>https://www.chinanews.com.cn/hr/2027/01-01/10758778.shtml</link><description>
+　　中新社加德满都1月1日电 (记者 崔楠)中国驻尼泊尔大使馆1月1日向中新社记者证实，当天凌晨5时许，两名中国游客在尼泊尔博克拉费瓦湖自行划船返回酒店途中不慎落水，其中一人遇难。</description>
+<pubDate>Fri, 1 Jan 2027 22:12:07 +0800</pubDate>
+</item>
+<item><title>加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响</title><link>https://www.chinanews.com.cn/gn/2027/01-01/10758756.shtml</link><description>
+
+　　中国国际电视台(CGTN)开播10周年之际，习近平总书记致信祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候，并对加强国际传播能力建设提出殷切期望。总书记的贺信在中央广播电视总台广大干部职工和外国专家、友人中引发热烈反响。</description>
+<pubDate>Fri, 1 Jan 2027 21:59:30 +0800</pubDate>
+</item>
+<item><title>足迹·2026</title><link>https://www.chinanews.com.cn/gn/2027/01-01/10758746.shtml</link><description>
+
+　　让我们循着习近平总书记的足迹，回顾2026年“十五五”开局起步的精彩画卷，团结一心、拼搏进取，带着热爱和期许，一起奔赴2027。</description>
+<pubDate>Fri, 1 Jan 2027 21:59:14 +0800</pubDate>
+</item>
+<item><title>学习手记·聆听新年贺词｜“新新三样”擦亮中国名片</title><link>https://www.chinanews.com.cn/gn/2027/01-01/10758748.shtml</link><description>
+
+　　“‘新新三样’擦亮中国名片”，在2027年新年贺词里，习近平总书记点赞以人工智能、机器人、创新药为代表的中国创新产业。</description>
+<pubDate>Fri, 1 Jan 2027 21:58:40 +0800</pubDate>
+</item>
+<item><title>广州元旦结婚登记量创历年单日新高</title><link>https://www.chinanews.com.cn/sh/2027/01-01/10758777.shtml</link><description>
+　　中新社广州1月1日电 (记者 蔡敏婕)2027年1月1日，广州各民政局婚姻登记处迎来领证高峰。截至当天19时，广州共办理结婚登记2662对，刷新广州历年单日结婚登记量纪录。</description>
+<pubDate>Fri, 1 Jan 2027 21:56:34 +0800</pubDate>
+</item>
+<item><title>2026年，习近平总书记带领我们开局起步</title><link>https://www.chinanews.com.cn/gn/2027/01-01/10758745.shtml</link><description>
+
+　　时代滚滚向前，正是砥砺实干、勇毅担当，让一个个关键时刻化为镌刻征程的历史坐标。</description>
+<pubDate>Fri, 1 Jan 2027 21:56:26 +0800</pubDate>
+</item>
+<item><title>中欧班列（合肥）累计开行超6600列</title><link>https://www.chinanews.com.cn/ydyl/2027/01-01/10758776.shtml</link><description>
+　　中新社合肥1月1日电 (记者 赵强)合肥国际内陆港发展有限公司2027年1月1日发布消息称，截至当日，中欧班列(合肥)累计开行超6600列(自然列，即实际发车趟数)，通达23个国家的192个国际站点；货源结构持续向高附加值产品优化。</description>
+<pubDate>Fri, 1 Jan 2027 21:56:06 +0800</pubDate>
+</item>
+<item><title>福州：百年银杏披金甲吸引民众</title><link>https://www.chinanews.com.cn/tp/2027/01-01/10758769.shtml</link><description>
+
+1月1日，位于福州烟台山历史风貌区的石厝教堂外，百年银杏树披上华丽的盛装，吸引不少市民和游客前来观赏拍照。石厝教堂始建于1856年，是一座由青石砌成、哥特式复兴风格的建筑。教堂前的银杏树至今有超过百年的历史，为一级古树名木。中新社记者 张斌 摄
+
+1月1日，位于福州烟台山历史风貌区的石厝教堂外，百年银杏树披上华丽的盛装，吸引不少市民和游客前来观赏拍照。石厝教堂始建于1856年，是一座由青石砌成、哥特式复兴风格的建筑。教堂前的银杏树至今有超过百年的历史，为一级古树名木。中新社记者 张斌 摄</description>
+<pubDate>Fri, 1 Jan 2027 21:53:14 +0800</pubDate>
+</item>
+<item><title>冷空气袭粤 深圳市民添衣出行</title><link>https://www.chinanews.com.cn/tp/2027/01-01/10758768.shtml</link><description>
+
+1月1日，受冷空气影响，广东深圳出现明显降温，市民戴围巾保暖。广东省气象局表示，元旦假期广东省气温逐日下降，粤北市县有5℃以下低温天气，高寒山区局地有冰（霜）冻，要注意做好防寒保暖工作。中新社记者 陈楚红 摄  
+
+1月1日，受冷空气影响，广东深圳出现明显降温，市民游客户外观看表演时添衣保暖。广东省气象局表示，元旦假期广东省气温逐日下降，粤北市县有5℃以下低温天气，高寒山区局地有冰（霜）冻，要注意做好防寒保暖工作。中新社记者 陈楚红 摄  
+
+1月1日，受冷空气影响，广东深圳出现明显降温，市民游客户外观看表演时添衣保暖。广东省气象局表示，元旦假期广东省气温逐日下降，粤北市县有5℃以下低温天气，高寒山区局地有冰（霜）冻，要注意做好防寒保暖工作。中新社记者 陈楚红 摄  </description>
+<pubDate>Fri, 1 Jan 2027 21:53:04 +0800</pubDate>
+</item>
+<item><title>上海：游客在黄浦江畔体验冰雪乐趣</title><link>https://www.chinanews.com.cn/tp/2027/01-01/10758765.shtml</link><description>
+
+2027年1月1日，游客在北外滩国客中心江上冰场溜冰，感受户外冰雪乐趣。据悉，这块场地是上海唯一一处建在黄浦江驳船上的400平方米真冰场。中新社记者 殷立勤 摄  
+
+2027年1月1日，游客在北外滩国客中心江上冰场溜冰，感受户外冰雪乐趣。据悉，这块场地是上海唯一一处建在黄浦江驳船上的400平方米真冰场。中新社记者 殷立勤 摄  
+
+2027年1月1日，游客在北外滩国客中心江上冰场溜冰，感受户外冰雪乐趣。据悉，这块场地是上海唯一一处建在黄浦江驳船上的400平方米真冰场。中新社记者 殷立勤 摄  
+
+2027年1月1日，游客在北外滩国客中心江上冰场溜冰，感受户外冰雪乐趣。据悉，这块场地是上海唯一一处建在黄浦江驳船上的400平方米真冰场。中新社记者 殷立勤 摄  
+
+2027年1月1日，游客在北外滩国客中心江上冰场溜冰，感受户外冰雪乐趣。据悉，这块场地是上海唯一一处建在黄浦江驳船上的400平方米真冰场。中新社记者 殷立勤 摄  
+
+2027年1月1日，游客在北外滩国客中心江上冰场溜冰，感受户外冰雪乐趣。据悉，这块场地是上海唯一一处建在黄浦江驳船上的400平方米真冰场。中新社记者 殷立勤 摄  
+
+2027年1月1日，游客在北外滩国客中心江上冰场溜冰，感受户外冰雪乐趣。据悉，这块场地是上海唯一一处建在黄浦江驳船上的400平方米真冰场。中新社记者 殷立勤 摄  </description>
+<pubDate>Fri, 1 Jan 2027 21:52:00 +0800</pubDate>
+</item>
+<item><title>厦金“小三通”客运航线2026年客流量超217万人次 创25年来单年最高纪录</title><link>https://www.chinanews.com.cn/tp/2027/01-01/10758764.shtml</link><description>
+
+资料图为2026年6月11日，搭乘厦金“小三通”前往金门的旅客在厦门五通客运码头办理相关手续。中新社记者 张斌 摄
+
+图为2026年6月11日，厦门五通客运码头搭乘“小三通”前往金门的旅客排队等候登船。中新社记者 张斌 摄</description>
+<pubDate>Fri, 1 Jan 2027 21:51:10 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
