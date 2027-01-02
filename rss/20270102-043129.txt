@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="rsstyle.css"?>
+<rss version="2.0">
+<channel>
+<title>中新网即时新闻</title>
+<image>
+  <title>中新网即时新闻</title>
+  <link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+  <url>https://www.chinanews.com/images/images1/logo2.gif</url>
+</image>
+<description></description>
+<link>https://www.chinanews.com.cn/scroll-news/news1.html</link>
+<language>zh-cn</language>
+<item><title>团结一心拼搏进取 走好新的长征路——习近平主席二〇二七年新年贺词引发热烈反响</title><link>https://www.chinanews.com.cn/gn/2027/01-02/10758883.shtml</link><description>
+
+　　央视网消息(新闻联播)：新年前夕，习近平主席发表二〇二七年新年贺词，回顾过去一年的不平凡历程，深情点赞“千万奋斗者的奉献”，激励全国各族人民团结一心、拼搏进取，走好新的长征路。广大干部群众表示，新征程上，要更加紧密地团结在以习近平同志为核心的党中央周围，扎扎实实做好各项工作，奋力将中国式现代化宏伟蓝图变成美好现实。</description>
+<pubDate>Sat, 2 Jan 2027 12:26:11 +0800</pubDate>
+</item>
+<item><title>近镜头｜团结一心 拼搏进取</title><link>https://www.chinanews.com.cn/gn/2027/01-02/10758881.shtml</link><description>
+
+　　“2027年将召开党的二十一大”“人民军队还将迎来百年华诞”，聆听习近平总书记发表新年贺词，2027年的两件大事引人瞩目。</description>
+<pubDate>Sat, 2 Jan 2027 12:25:49 +0800</pubDate>
+</item>
+<item><title>一见·平陆运河，新年贺词为何提到这项工程</title><link>https://www.chinanews.com.cn/gn/2027/01-02/10758880.shtml</link><description>
+　　“平陆运河通江达海”。</description>
+<pubDate>Sat, 2 Jan 2027 12:25:37 +0800</pubDate>
+</item>
+<item><title>时政微纪录丨直抵人心的声音2027</title><link>https://www.chinanews.com.cn/gn/2027/01-02/10758873.shtml</link><description>
+　　新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。</description>
+<pubDate>Sat, 2 Jan 2027 12:25:21 +0800</pubDate>
+</item>
+<item><title>全球跨入2027 世界各地民众有什么新年愿望？</title><link>https://www.chinanews.com.cn/sh/2027/01-02/10758886.shtml</link><description>
+　　视频丨全球跨入2027 世界各地民众有什么新年愿望？</description>
+<pubDate>Sat, 2 Jan 2027 12:17:28 +0800</pubDate>
+</item>
+<item><title>伊朗伊斯兰革命卫队：摧毁以色列国防部建筑</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758901.shtml</link><description>
+　　中新网1月2日电 据法新社最新消息，伊朗伊斯兰革命卫队表示，已对中东地区的美军基地以及以色列国防部建筑发动了打击，袭击了位于以色列、科威特、沙特阿拉伯、卡塔尔和阿联酋的相关目标。</description>
+<pubDate>Sat, 2 Jan 2027 12:15:44 +0800</pubDate>
+</item>
+<item><title>外媒：伊朗最高国家安全委员会副秘书阿里·巴盖里身亡</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758899.shtml</link><description>
+　　中新网1月2日电 综合伊朗媒体2日报道，伊朗最高国家安全委员会副秘书阿里·巴盖里在美以对伊朗的新一轮空袭中丧生。</description>
+<pubDate>Sat, 2 Jan 2027 12:11:56 +0800</pubDate>
+</item>
+<item><title>三部门联合印发《网络交易小程序平台合规经营指引》</title><link>https://www.chinanews.com.cn/cj/2027/01-02/10758877.shtml</link><description>
+　　中新网1月2日电 据“市说新语”微信公众号消息，日前，市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》(以下简称《指引》)，为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。</description>
+<pubDate>Sat, 2 Jan 2027 12:09:30 +0800</pubDate>
+</item>
+<item><title>伊朗最高国家安全委员会副秘书阿里·巴盖里身亡</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758898.shtml</link><description>
+　　伊朗方面消息称，伊朗最高国家安全委员会副秘书阿里·巴盖里在袭击中身亡。</description>
+<pubDate>Sat, 2 Jan 2027 12:09:06 +0800</pubDate>
+</item>
+<item><title>中使馆紧急提醒在以色列中国公民切实加强安全防范</title><link>https://www.chinanews.com.cn/hr/2027/01-02/10758852.shtml</link><description>
+　　中新网1月2日电 1月2日，中华人民共和国驻以色列大使馆领事部在其官方微信公众号“以馆为家”发布提醒称，2027年1月2日凌晨，美国和以色列对伊朗发动军事打击，伊朗随后连续向以色列发射弹道导弹，以色列政府已发布全国预警，领空已经关闭，当地安全形势极为严峻。</description>
+<pubDate>Sat, 2 Jan 2027 12:08:46 +0800</pubDate>
+</item>
+<item><title>伊朗称打击中东多国美军基地</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758897.shtml</link><description>
+　　伊朗伊斯兰革命卫队2日发表声明称，伊朗打击了位于科威特、沙特阿拉伯、卡塔尔和阿联酋的美军基地。</description>
+<pubDate>Sat, 2 Jan 2027 12:06:03 +0800</pubDate>
+</item>
+<item><title>法国北部跨年夜篝火活动发生爆炸致30余人受伤</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml</link><description>
+　　中新网巴黎1月2日电 法国北部瓦兹省在跨年夜举行的一场篝火活动发生爆炸，目前造成30余人受伤，其中6人伤势严重。</description>
+<pubDate>Sat, 2 Jan 2027 11:49:28 +0800</pubDate>
+</item>
+<item><title>尼泊尔国有乳业公司涉腐案50人被起诉</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758866.shtml</link><description>
+　　中新网加德满都1月2日电 (记者 崔楠)尼泊尔《加德满都邮报》1月1日报道称，尼泊尔国有乳业发展公司前总经理桑吉夫·贾等50人近日被提起公诉。检方指控，涉案人员涉嫌通过虚报牛奶收购数量、篡改牛奶质量检测数据等手段，造成该公司约2.46亿尼泊尔卢比(约合165万美元)的经济损失。</description>
+<pubDate>Sat, 2 Jan 2027 11:48:52 +0800</pubDate>
+</item>
+<item><title>法国2026年新车销量增长6.55%</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758842.shtml</link><description>
+　　中新网巴黎1月2日电  (龚梦婷)据法国媒体报道，当地时间1日公布的统计数据显示，受电动汽车销售增长拉动，经历多年下滑的法国新车市场在2026年实现反弹，全年销量同比增长6.55%。</description>
+<pubDate>Sat, 2 Jan 2027 11:48:02 +0800</pubDate>
+</item>
+<item><title>美以对伊朗发动新一轮军事打击</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml</link><description>
+　　中新社华盛顿1月1日电 美东时间2027年1月1日晚，美国总统特朗普在社交媒体上发表声明称，美国对伊朗发动新一轮导弹和无人机打击。以色列军方亦证实，以国防军与美军针对伊朗境内目标发起联合军事打击。</description>
+<pubDate>Sat, 2 Jan 2027 11:46:52 +0800</pubDate>
+</item>
+<item><title>台胞扎根厦门同安 一株“发光草”探路农业新赛道</title><link>https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml</link><description>
+　　中新社厦门1月2日电 题：台胞扎根厦门同安 一株“发光草”探路农业新赛道</description>
+<pubDate>Sat, 2 Jan 2027 11:41:02 +0800</pubDate>
+</item>
+<item><title>亚洲最大专业货运机场开通直飞迪拜货运航线</title><link>https://www.chinanews.com.cn/ydyl/2027/01-02/10758887.shtml</link><description>
+　　中新社湖北鄂州1月2日电 (武一力 刘小进 王星予)一架满载货物的航班2027年1月2日7时许从亚洲最大专业货运机场——湖北鄂州花湖国际机场起飞，前往阿拉伯联合酋长国迪拜阿勒马克图姆机场，标志着“鄂州—阿联酋迪拜”国际货运航线正式开通。</description>
+<pubDate>Sat, 2 Jan 2027 11:29:59 +0800</pubDate>
+</item>
+<item><title>亲属证实伊斯兰革命领袖高级顾问贾利利及家人遭袭身亡</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758889.shtml</link><description>
+　　据伊朗方面2日消息，伊斯兰革命领袖高级顾问赛义德·贾利利的亲属已证实，贾利利及其妻子和儿子在美以袭击中遇难。</description>
+<pubDate>Sat, 2 Jan 2027 11:25:37 +0800</pubDate>
+</item>
+<item><title>伊朗媒体称伊朗福尔多核设施遭美以袭击</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758884.shtml</link><description>
+　　新华社快讯：伊朗媒体2日称，伊朗福尔多核设施遭美以袭击。</description>
+<pubDate>Sat, 2 Jan 2027 11:14:30 +0800</pubDate>
+</item>
+<item><title>美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758882.shtml</link><description>
+　　新华社快讯：美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，但尚无法确认。</description>
+<pubDate>Sat, 2 Jan 2027 11:07:30 +0800</pubDate>
+</item>
+<item><title>（经济观察）国际美妆品牌入华 海南试点辟新路</title><link>https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml</link><description>
+　　中新社海口1月2日电 (记者 王子谦)自2027年1月1日起，海南自贸港开展为期两年的优化离岛免税进口化妆品注册备案试点。业内人士认为，此举为国际美妆品牌进入中国市场开辟新路径，也释放出海南加速培育首发经济的强烈信号。</description>
+<pubDate>Sat, 2 Jan 2027 10:52:21 +0800</pubDate>
+</item>
+<item><title>伊朗媒体称发布红色网络警报应对可能发生的网络安全事件</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758879.shtml</link><description>
+　　新华社快讯：伊朗媒体2日报道称，伊朗当天发布红色网络警报，以应对可能发生的网络安全事件。</description>
+<pubDate>Sat, 2 Jan 2027 10:52:17 +0800</pubDate>
+</item>
+<item><title>元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴</title><link>https://www.chinanews.com.cn/sh/2027/01-02/10758876.shtml</link><description>
+　　中新网南昌1月2日电 题：元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴</description>
+<pubDate>Sat, 2 Jan 2027 10:37:50 +0800</pubDate>
+</item>
+<item><title>宋涛致台湾同胞新年寄语：乘势而上 阔步向前</title><link>https://www.chinanews.com.cn/gn/2027/01-02/10758875.shtml</link><description>
+　　中共中央台办、国务院台办主任宋涛在2027年第1期《台湾工作通讯》杂志发表题为《乘势而上 阔步向前》的新年寄语，向广大台湾同胞致以新年祝福和诚挚问候。</description>
+<pubDate>Sat, 2 Jan 2027 10:37:06 +0800</pubDate>
+</item>
+<item><title>特朗普：美国和以色列对伊朗发动的军事行动“远未结束”</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758874.shtml</link><description>
+　　当地时间1月1日晚，美国总统特朗普在接受采访时表示，美国和以色列对伊朗发动的军事行动“远未结束”，并称此次军事行动将持续很长时间，“无论付出什么代价”。</description>
+<pubDate>Sat, 2 Jan 2027 10:28:25 +0800</pubDate>
+</item>
+<item><title>东西问｜朱炳仁：中国古老铜雕技艺如何叩开世界市场大门？</title><link>https://www.chinanews.com.cn/dxw/2027/01-02/10758864.shtml</link><description>
+　　中新社记者 蔡敏婕</description>
+<pubDate>Sat, 2 Jan 2027 10:25:21 +0800</pubDate>
+</item>
+<item><title>特朗普：对伊朗的打击“十分成功”，将召开新闻发布会</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758872.shtml</link><description>
+　　中新网1月2日电 美国总统特朗普1日在社交媒体上宣称，对伊朗的打击“十分成功”，将于美国东部时间2日早上9时在海湖庄园召开新闻发布会。</description>
+<pubDate>Sat, 2 Jan 2027 10:21:55 +0800</pubDate>
+</item>
+<item><title>以官员称以方正在评估伊朗最高领袖是否在袭击中死亡</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758870.shtml</link><description>
+　　美国《纽约时报》援引两名国防官员的话报道说，以色列正在评估伊朗最高领袖穆杰塔巴·哈梅内伊是否在美以首轮打击中死亡。</description>
+<pubDate>Sat, 2 Jan 2027 10:16:51 +0800</pubDate>
+</item>
+<item><title>伊朗媒体：伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡</title><link>https://www.chinanews.com.cn/gj/2027/01-02/10758867.shtml</link><description>
+　　中新网1月2日电 据伊朗媒体报道，伊斯兰革命领袖高级顾问赛义德·贾利利及其家人在美国和以色列的袭击中死亡。</description>
+<pubDate>Sat, 2 Jan 2027 10:12:34 +0800</pubDate>
+</item>
+<item><title>四川泸州市泸县发生4.2级地震 暂未收到伤损报告</title><link>https://www.chinanews.com.cn/sh/2027/01-02/10758865.shtml</link><description>
+　　中新社成都1月2日电 (记者 岳依桐)2027年1月2日7时45分，四川省泸州市泸县发生4.2级地震。据泸县县委宣传部消息，目前当地暂未收到伤损报告，民众生活一切如常。</description>
+<pubDate>Sat, 2 Jan 2027 10:12:30 +0800</pubDate>
+</item>
+
+</channel>
+</rss>
